@@ -1,4 +1,3 @@
-%%writefile naive_mat_mul.cu
 #include <iostream>
 #include <cuda_runtime.h>
 
@@ -17,6 +16,7 @@ __global__ void mat_mul(const float* a, const float* b, float* c, int M, int K, 
 
 __global__ void matmul_tiled(const float *A, const float *B, float *C, int M, int N, int K) {
     //TODO
+    
 }
 
 void fill_random(float *mat, int size) {
