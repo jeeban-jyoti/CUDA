@@ -1,0 +1,33 @@
+# config   : atm_modeglobal_tb1_backoff0_accounts1024_tpb1024
+# command  : cd '/home/jeevan/cuda/btp_apps/Application Codes/build/atm' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 3600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/atm_modeglobal_tb1_backoff0_accounts1024_tpb1024/report' --target-processes all --set full '/home/jeevan/cuda/btp_apps/Application Codes/build/atm/atm-90.bin' --mode global --total-thread-blocks 1 --total-accounts 1024 --threads-per-block 1024
+# host     : jeevan@10.10.68.102
+# gpu      : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# collected: 2026-10-05 22:04:28
+
+## host: JB   started: 2026-10-05 21:03:17
+## GPU before profiling:
+## index, name, utilization.gpu [%], memory.used [MiB], memory.total [MiB]
+## 1, NVIDIA RTX PRO 4000 Blackwell, 0 %, 68 MiB, 24467 MiB
+
+ATM Microbenchmark
+--mode global
+--total-accounts 1024
+--threads-per-block 1024
+--total-thread-blocks 1
+--total-transactions 1000000
+--cluster-dim-x 1
+--cluster-dim-y 1
+--cluster-dim-z 1
+Transactions per thread (lower bound): 976
+Running benchmark on CPU for comparison data ...
+Running benchmark on CPU for comparison data ... done!
+==PROF== Connected to process 475111 (/home/jeevan/cuda/btp_apps/Application Codes/build/atm/atm-90.bin)
+Running benchmark with '--mode global' on GPU ...
+==PROF== Profiling "atmKernel_globalMem" - 0: 0%..
+==WARNING== Launching the workload is taking more time than expected. If this continues to hang, terminate the profile and re-try by profiling the range of all related launches using '--replay-mode range'. See https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#replay for more details.
+==PROF== Trying to shutdown target application
+==ERROR== Failed to profile "atmKernel_globalMem" in process 475111
+==PROF== Trying to shutdown target application
+==ERROR== An error occurred while trying to profile.
+
+# exit code: 124   profile time: 3600 s   status: TIMEOUT   timed out

@@ -1,0 +1,39 @@
+# config   : mm_N2048_tile64_block16
+# command  : cd '/home/jeevan/cuda/btp_apps/Application Codes/build/mm' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 3600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/mm_N2048_tile64_block16/report' --target-processes all --set full '/home/jeevan/cuda/btp_apps/Application Codes/build/mm/mm.bin' 2048 64 16
+# host     : jeevan@10.10.68.102
+# gpu      : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# collected: 2026-10-05 18:45:13
+
+## host: JB   started: 2026-10-05 18:43:33
+## GPU before profiling:
+## index, name, utilization.gpu [%], memory.used [MiB], memory.total [MiB]
+## 1, NVIDIA RTX PRO 4000 Blackwell, 0 %, 100 MiB, 24467 MiB
+
+==PROF== Connected to process 375115 (/home/jeevan/cuda/btp_apps/Application Codes/build/mm/mm.bin)
+==PROF== Profiling "matmul_global_naive" - 0: 0%....50%....100% - 41 passes
+==PROF== Profiling "matmul_global" - 1: 0%....50%....100% - 41 passes
+==PROF== Profiling "matmul_baseline" - 2: 0%....50%....100% - 41 passes
+==PROF== Profiling "matmul_dsm_pull" - 3: 0%....50%....100% - 41 passes
+==PROF== Profiling "matmul_dsm_push" - 4: 0%....50%....100% - 41 passes
+Configuration: N=2048, TILE_SIZE=64, BLOCK_SIZE=16x16, TILE_K=32
+Memory: 0.05 GB
+GPU: NVIDIA RTX PRO 4000 Blackwell (SM 12.0)
+  N=2048, TILE_SIZE=64, BLOCK_SIZE=16, TILE_K=32
+Running Global naive (1×1/thread)
+  7710.5972 ms, 2.23 GFLOPS
+
+Running Global coarsened (64×64 tiles, 4×4/thread)
+  3250.2651 ms, 5.29 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+
+Running BASELINE (shared memory, 64×64 tiles, 4×4/thread)
+  2124.3875 ms, 8.09 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+
+Running DSM PULL (64×64 tiles, 2×2 cluster)...
+  4207.6611 ms, 4.08 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+
+Running DSM PUSH (64×64 tiles, 2×2 cluster)...
+  2422.0620 ms, 7.09 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+==PROF== Disconnected from process 375115
+==PROF== Report: /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/mm_N2048_tile64_block16/report.ncu-rep
+
+# exit code: 0   profile time: 21 s   status: OK

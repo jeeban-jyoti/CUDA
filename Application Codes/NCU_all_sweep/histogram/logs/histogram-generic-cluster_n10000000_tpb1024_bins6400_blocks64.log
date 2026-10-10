@@ -1,0 +1,18 @@
+# config   : histogram-generic-cluster_n10000000_tpb1024_bins6400_blocks64
+# command  : cd '/home/jeevan/cuda/btp_apps/Application Codes/build/histogram' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/histogram-generic-cluster_n10000000_tpb1024_bins6400_blocks64/report' --target-processes all --set full --launch-count 100 '/home/jeevan/cuda/btp_apps/Application Codes/build/histogram/histogram-generic-cluster.bin' --Array_Size=10000000 --Number_of_Bins=6400 --Number_of_Blocks=64 --Threads_per_Block=1024
+# host     : jeevan@10.10.68.102
+# gpu      : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# collected: 2026-10-09 00:56:28
+
+## host: JB   started: 2026-10-09 00:55:07
+## GPU before profiling:
+## index, name, utilization.gpu [%], memory.used [MiB], memory.total [MiB]
+## 1, NVIDIA RTX PRO 4000 Blackwell, 0 %, 56 MiB, 24467 MiB
+
+==PROF== Connected to process 796957 (/home/jeevan/cuda/btp_apps/Application Codes/build/histogram/histogram-generic-cluster.bin)
+==PROF== Profiling "Hist_kernel" - 0 (1/100): 0%....50%....100% - 41 passes
+Histograms are the same
+==PROF== Disconnected from process 796957
+==PROF== Report: /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/histogram-generic-cluster_n10000000_tpb1024_bins6400_blocks64/report.ncu-rep
+
+# exit code: 0   profile time: 4 s   status: OK

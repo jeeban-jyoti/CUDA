@@ -1,0 +1,12 @@
+# command : fft/fft-generic-cluster.bin --FFT_size=16384
+# date    : 2026-10-04 11:33:58
+# gpu     : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# host    : JB
+
+
+start fft on gpu for size 16384
+CASE 1
+  FFT test:[1;31mFAILED[0m
+Number of Errors: 16375 / 16384
+
+# exit code: 1   wall time: 0.460 s   status: FAIL

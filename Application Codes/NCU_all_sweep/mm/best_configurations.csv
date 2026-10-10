@@ -1,0 +1,21 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+mm,mm,matmul_baseline,N=1024,6,mm_N1024_tile128_block32,N=1024 tile=128 block=32,0.28240000,2.53353600,8.9714,7604.4039
+mm,mm,matmul_baseline,N=2048,6,mm_N2048_tile64_block16,N=2048 tile=64 block=16,1.96396800,24.40694400,12.4274,8747.5301
+mm,mm,matmul_baseline,N=4096,6,mm_N4096_tile128_block32,N=4096 tile=128 block=32,16.94924800,184.14547200,10.8645,8108.8526
+mm,mm,matmul_baseline,N=8192,6,mm_N8192_tile128_block32,N=8192 tile=128 block=32,136.69190400,1548.12390400,11.3256,8043.7217
+mm,mm,matmul_dsm_pull,N=1024,6,mm_N1024_tile64_block16,N=1024 tile=64 block=16,2.32550400,8.63913600,3.7150,923.4487
+mm,mm,matmul_dsm_pull,N=2048,6,mm_N2048_tile64_block16,N=2048 tile=64 block=16,16.10547200,68.56992000,4.2576,1066.7101
+mm,mm,matmul_dsm_pull,N=4096,6,mm_N4096_tile64_block16,N=4096 tile=64 block=16,132.89574400,547.61030400,4.1206,1034.1863
+mm,mm,matmul_dsm_pull,N=8192,6,mm_N8192_tile64_block16,N=8192 tile=64 block=16,1053.55523200,4373.89504000,4.1516,1043.6203
+mm,mm,matmul_dsm_push,N=1024,6,mm_N1024_tile128_block32,N=1024 tile=128 block=32,0.55219200,2.85158400,5.1641,3889.0162
+mm,mm,matmul_dsm_push,N=2048,6,mm_N2048_tile128_block32,N=2048 tile=128 block=32,4.18992000,22.04182400,5.2607,4100.2857
+mm,mm,matmul_dsm_push,N=4096,6,mm_N4096_tile128_block32,N=4096 tile=128 block=32,32.42204800,170.26480000,5.2515,4239.0584
+mm,mm,matmul_dsm_push,N=8192,6,mm_N8192_tile128_block32,N=8192 tile=128 block=32,255.65318400,1362.64492800,5.3301,4300.7938
+mm,mm,matmul_global,N=1024,6,mm_N1024_tile64_block16,N=1024 tile=64 block=16,0.44176000,1.22819200,2.7802,4861.1999
+mm,mm,matmul_global,N=2048,6,mm_N2048_tile128_block16,N=2048 tile=128 block=16,2.57158400,9.29600000,3.6149,6680.6564
+mm,mm,matmul_global,N=4096,6,mm_N4096_tile128_block16,N=4096 tile=128 block=16,22.16140800,115.13452800,5.1953,6201.7248
+mm,mm,matmul_global,N=8192,6,mm_N8192_tile128_block16,N=8192 tile=128 block=16,171.84537600,965.64096000,5.6192,6398.2614
+mm,mm,matmul_global_naive,N=1024,6,mm_N1024_tile128_block16,N=1024 tile=128 block=16,0.98048000,0.99798400,1.0179,2190.2371
+mm,mm,matmul_global_naive,N=2048,6,mm_N2048_tile64_block32,N=2048 tile=64 block=32,7.62076800,7.66416000,1.0057,2254.3488
+mm,mm,matmul_global_naive,N=4096,6,mm_N4096_tile64_block16,N=4096 tile=64 block=16,67.27862400,79.18752000,1.1770,2042.8324
+mm,mm,matmul_global_naive,N=8192,6,mm_N8192_tile32_block16,N=8192 tile=32 block=16,610.44553600,665.05187200,1.0895,1801.1625

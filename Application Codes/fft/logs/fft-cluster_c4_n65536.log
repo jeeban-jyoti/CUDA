@@ -1,0 +1,13 @@
+# command : fft/fft-cluster.bin --FFT_size=65536 --ClusterSize=4
+# date    : 2026-10-04 11:34:00
+# gpu     : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# host    : JB
+
+FFTsize 65536, dataSize 524288
+hwinfos sms 70 maxmem 25153044480 shared_mem_pb 49152, shared_mem_psm 102400 maxtpb 1024, maxtpsm 1536
+blocks_this_round 16 num_blocks_used 16
+checkpoint2checkpoint2checkpoint2checkpoint2checkpoint2checkpoint2checkpoint2checkpoint2checkpoint2checkpoint2checkpoint2checkpoint2checkpoint2checkpoint20 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+  FFT test:[1;31mFAILED[0m
+Number of Errors: 120 / 65536
+
+# exit code: 1   wall time: 0.214 s   status: FAIL

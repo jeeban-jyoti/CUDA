@@ -1,0 +1,25 @@
+# command : mm/mm.bin 8192 128 32
+# date    : 2026-10-04 11:33:38
+# gpu     : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# host    : JB
+
+Configuration: N=8192, TILE_SIZE=128, BLOCK_SIZE=32x32, TILE_K=32
+Memory: 0.75 GB
+GPU: NVIDIA RTX PRO 4000 Blackwell (SM 12.0)
+  N=8192, TILE_SIZE=128, BLOCK_SIZE=32, TILE_K=32
+Running Global naive (1×1/thread)
+  653.2762 ms, 1683.07 GFLOPS
+
+Running Global coarsened (128×128 tiles, 4×4/thread)
+  249.4044 ms, 4408.55 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+
+Running BASELINE (shared memory, 128×128 tiles, 4×4/thread)
+  137.0174 ms, 8024.61 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+
+Running DSM PULL (128×128 tiles, 2×2 cluster)...
+  1128.2576 ms, 974.52 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+
+Running DSM PUSH (128×128 tiles, 2×2 cluster)...
+  255.5290 ms, 4302.88 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+
+# exit code: 0   wall time: 3.995 s   status: OK

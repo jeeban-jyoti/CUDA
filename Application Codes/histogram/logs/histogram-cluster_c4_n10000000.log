@@ -1,0 +1,8 @@
+# command : histogram/histogram-cluster.bin --Array_Size=10000000 --Blocks_per_Cluster=4
+# date    : 2026-10-04 11:33:48
+# gpu     : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# host    : JB
+
+Histograms are the same
+
+# exit code: 0   wall time: 0.287 s   status: OK

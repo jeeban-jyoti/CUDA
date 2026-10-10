@@ -1,0 +1,22 @@
+# command : atm/atm-90.bin --mode cluster-centralized --total-thread-blocks 16 --cluster-dim-x 16
+# date    : 2026-10-04 11:33:45
+# gpu     : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# host    : JB
+
+ATM Microbenchmark
+--mode cluster-centralized
+--total-accounts 1024
+--threads-per-block 1024
+--total-thread-blocks 16
+--total-transactions 1000000
+--cluster-dim-x 16
+--cluster-dim-y 1
+--cluster-dim-z 1
+Transactions per thread (lower bound): 61
+Running benchmark on CPU for comparison data ...
+Running benchmark on CPU for comparison data ... done!
+Running benchmark with '--mode cluster-centralized' on GPU ...
+Running benchmark with '--mode cluster-centralized' on GPU ... done!
+Account value mismatch - benchmark produced incorrect results.
+
+# exit code: 1   wall time: 0.206 s   status: FAIL

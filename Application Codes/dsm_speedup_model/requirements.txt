@@ -1,0 +1,8 @@
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+scikit-learn>=1.2
+matplotlib>=3.6
+joblib>=1.2
+# optional - adds an XGBoost candidate to step 3 (on macOS also needs: brew install libomp)
+# xgboost>=1.7

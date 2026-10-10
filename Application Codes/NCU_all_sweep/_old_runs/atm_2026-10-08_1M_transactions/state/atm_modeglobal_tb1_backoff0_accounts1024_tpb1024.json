@@ -1,0 +1,26 @@
+{
+ "tag": "atm_modeglobal_tb1_backoff0_accounts1024_tpb1024",
+ "app": "atm",
+ "variant": "atm",
+ "params": {
+  "mode": "global",
+  "tb": 1,
+  "backoff": 0,
+  "accounts": 1024,
+  "tpb": 1024
+ },
+ "status": "TIMEOUT",
+ "exit_code": 124,
+ "profile_s": 3600,
+ "report_bytes": null,
+ "report": "",
+ "csv": false,
+ "launches": 0,
+ "kernels": "",
+ "fingerprint": "65175837db496544",
+ "gpu": "[1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84",
+ "host": "jeevan@10.10.68.102",
+ "command": "cd '/home/jeevan/cuda/btp_apps/Application Codes/build/atm' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 3600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/atm_modeglobal_tb1_backoff0_accounts1024_tpb1024/report' --target-processes all --set full '/home/jeevan/cuda/btp_apps/Application Codes/build/atm/atm-90.bin' --mode global --total-thread-blocks 1 --total-accounts 1024 --threads-per-block 1024",
+ "note": "",
+ "finished": "2026-10-05T22:04:28"
+}

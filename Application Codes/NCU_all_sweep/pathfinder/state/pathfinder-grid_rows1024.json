@@ -1,0 +1,22 @@
+{
+ "tag": "pathfinder-grid_rows1024",
+ "app": "pathfinder",
+ "variant": "pathfinder-grid",
+ "params": {
+  "rows": 1024
+ },
+ "status": "OK",
+ "exit_code": 0,
+ "profile_s": 4,
+ "report_bytes": 4947851,
+ "report": "",
+ "csv": true,
+ "launches": 1,
+ "kernels": "dynproc_kernel",
+ "fingerprint": "cfac3e40b0f11a75",
+ "gpu": "[1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84",
+ "host": "jeevan@10.10.68.102",
+ "command": "cd '/home/jeevan/cuda/btp_apps/Application Codes/build/pathfinder' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/pathfinder-grid_rows1024/report' --target-processes all --set full --launch-count 100 '/home/jeevan/cuda/btp_apps/Application Codes/build/pathfinder/pathfinder-grid.bin' --rows=1024",
+ "note": "",
+ "finished": "2026-10-09T01:06:39"
+}

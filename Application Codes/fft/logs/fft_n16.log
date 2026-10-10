@@ -1,0 +1,11 @@
+# command : fft/fft.bin --FFT_size=16
+# date    : 2026-10-04 11:33:52
+# gpu     : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# host    : JB
+
+
+start fft on gpu for size 16
+CASE 3
+  FFT test:[1;32mPASSED[0m
+
+# exit code: 0   wall time: 0.190 s   status: OK

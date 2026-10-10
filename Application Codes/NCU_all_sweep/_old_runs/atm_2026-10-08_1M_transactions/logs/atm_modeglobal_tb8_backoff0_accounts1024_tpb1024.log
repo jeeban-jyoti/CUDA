@@ -1,0 +1,32 @@
+# config   : atm_modeglobal_tb8_backoff0_accounts1024_tpb1024
+# command  : cd '/home/jeevan/cuda/btp_apps/Application Codes/build/atm' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 3600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/atm_modeglobal_tb8_backoff0_accounts1024_tpb1024/report' --target-processes all --set full '/home/jeevan/cuda/btp_apps/Application Codes/build/atm/atm-90.bin' --mode global --total-thread-blocks 8 --total-accounts 1024 --threads-per-block 1024
+# host     : jeevan@10.10.68.102
+# gpu      : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# collected: 2026-10-06 00:45:52
+
+## host: JB   started: 2026-10-06 00:44:26
+## GPU before profiling:
+## index, name, utilization.gpu [%], memory.used [MiB], memory.total [MiB]
+## 1, NVIDIA RTX PRO 4000 Blackwell, 0 %, 56 MiB, 24467 MiB
+
+ATM Microbenchmark
+--mode global
+--total-accounts 1024
+--threads-per-block 1024
+--total-thread-blocks 8
+--total-transactions 1000000
+--cluster-dim-x 1
+--cluster-dim-y 1
+--cluster-dim-z 1
+Transactions per thread (lower bound): 122
+Running benchmark on CPU for comparison data ...
+Running benchmark on CPU for comparison data ... done!
+==PROF== Connected to process 575672 (/home/jeevan/cuda/btp_apps/Application Codes/build/atm/atm-90.bin)
+Running benchmark with '--mode global' on GPU ...
+==PROF== Profiling "atmKernel_globalMem" - 0: 0%....50%....100% - 41 passes
+Running benchmark with '--mode global' on GPU ... done!
+Benchmark finished successfully.
+==PROF== Disconnected from process 575672
+==PROF== Report: /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/atm_modeglobal_tb8_backoff0_accounts1024_tpb1024/report.ncu-rep
+
+# exit code: 0   profile time: 5 s   status: OK

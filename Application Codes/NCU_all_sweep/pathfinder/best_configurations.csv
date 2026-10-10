@@ -1,0 +1,9 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+pathfinder,pathfinder,dynproc_kernel,rows=1024,4,pathfinder_rows1024_ph1,rows=1024 ph=1,0.00352128,0.00859040,2.4396,
+pathfinder,pathfinder-batch,dynproc_kernel,num_grids=1 rows=8,1,pathfinder-batch_num_grids1_rows8_cols4088,num_grids=1 rows=8 cols=4088,0.00320914,0.00320914,1.0000,
+pathfinder,pathfinder-batch,dynproc_kernel,num_grids=2 rows=8,1,pathfinder-batch_num_grids2_rows8_cols4088,num_grids=2 rows=8 cols=4088,0.00319543,0.00319543,1.0000,
+pathfinder,pathfinder-batch,dynproc_kernel,num_grids=4 rows=8,1,pathfinder-batch_num_grids4_rows8_cols4088,num_grids=4 rows=8 cols=4088,0.00325486,0.00325486,1.0000,
+pathfinder,pathfinder-batch,dynproc_kernel,num_grids=8 rows=8,1,pathfinder-batch_num_grids8_rows8_cols4088,num_grids=8 rows=8 cols=4088,0.00336457,0.00336457,1.0000,
+pathfinder,pathfinder-batch-cluster,dynproc_kernel,num_grids=4 rows=8,3,pathfinder-batch-cluster_cluster2_num_grids4_rows8_cols4096,cluster=2 num_grids=4 rows=8 cols=4096,0.01580800,0.01644800,1.0405,
+pathfinder,pathfinder-cluster,dynproc_kernel,rows=1024,3,pathfinder-cluster_cluster2_rows1024,cluster=2 rows=1024,1.21532800,1.26076800,1.0374,
+pathfinder,pathfinder-grid,dynproc_kernel,rows=1024,1,pathfinder-grid_rows1024,rows=1024,2.09612800,2.09612800,1.0000,

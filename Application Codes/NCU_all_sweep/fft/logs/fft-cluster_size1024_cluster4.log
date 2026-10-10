@@ -1,0 +1,22 @@
+# config   : fft-cluster_size1024_cluster4
+# command  : cd '/home/jeevan/cuda/btp_apps/Application Codes/build/fft' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/fft-cluster_size1024_cluster4/report' --target-processes all --set full --launch-count 100 '/home/jeevan/cuda/btp_apps/Application Codes/build/fft/fft-cluster.bin' --FFT_size=1024 --ClusterSize=4
+# host     : jeevan@10.10.68.102
+# gpu      : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# collected: 2026-10-09 01:12:42
+
+## host: JB   started: 2026-10-09 01:11:21
+## GPU before profiling:
+## index, name, utilization.gpu [%], memory.used [MiB], memory.total [MiB]
+## 1, NVIDIA RTX PRO 4000 Blackwell, 0 %, 114 MiB, 24467 MiB
+
+==PROF== Connected to process 835818 (/home/jeevan/cuda/btp_apps/Application Codes/build/fft/fft-cluster.bin)
+==PROF== Profiling "KERNAL_CLUSTER" - 0 (1/100): 0%....50%....100% - 41 passes
+FFTsize 1024, dataSize 8192
+hwinfos sms 70 maxmem 25153044480 shared_mem_pb 49152, shared_mem_psm 102400 maxtpb 1024, maxtpsm 1536
+blocks_this_round 4 num_blocks_used 4
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+  FFT test:[1;32mPASSED[0m
+==PROF== Disconnected from process 835818
+==PROF== Report: /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/fft-cluster_size1024_cluster4/report.ncu-rep
+
+# exit code: 0   profile time: 4 s   status: OK

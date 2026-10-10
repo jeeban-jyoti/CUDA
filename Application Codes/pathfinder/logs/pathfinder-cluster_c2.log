@@ -1,0 +1,14 @@
+# command : pathfinder/pathfinder-cluster.bin --ClusterSize=2
+# date    : 2026-10-04 11:33:51
+# gpu     : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# host    : JB
+
+pyramidHeight: 1
+gridSize: [32704]
+border:[1]
+blockSize: 1024
+blockGrid:[32]
+targetBlock:[1022]
+Result is wrong
+
+# exit code: 1   wall time: 0.464 s   status: FAIL

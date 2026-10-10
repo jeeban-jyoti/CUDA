@@ -1,0 +1,2 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+atm,atm,atmKernel_globalMem,accounts=1024,8,atm_modeglobal_tb8_backoff1_accounts1024_tpb1024,mode=global tb=8 backoff=1 accounts=1024 tpb=1024,8.42934400,16.93177600,2.0087,

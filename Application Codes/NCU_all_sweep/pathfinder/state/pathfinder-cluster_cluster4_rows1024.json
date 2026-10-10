@@ -1,0 +1,23 @@
+{
+ "tag": "pathfinder-cluster_cluster4_rows1024",
+ "app": "pathfinder",
+ "variant": "pathfinder-cluster",
+ "params": {
+  "cluster": 4,
+  "rows": 1024
+ },
+ "status": "WRONG",
+ "exit_code": 1,
+ "profile_s": 4,
+ "report_bytes": 5456209,
+ "report": "",
+ "csv": true,
+ "launches": 1,
+ "kernels": "dynproc_kernel",
+ "fingerprint": "f5ea7e06c3710f92",
+ "gpu": "[1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84",
+ "host": "jeevan@10.10.68.102",
+ "command": "cd '/home/jeevan/cuda/btp_apps/Application Codes/build/pathfinder' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/pathfinder-cluster_cluster4_rows1024/report' --target-processes all --set full --launch-count 100 '/home/jeevan/cuda/btp_apps/Application Codes/build/pathfinder/pathfinder-cluster.bin' --ClusterSize=4 --rows=1024",
+ "note": "",
+ "finished": "2026-10-09T01:07:11"
+}

@@ -1,0 +1,32 @@
+# config   : atm_modecluster-centralized_tb4_backoff0_accounts1024_tpb1024_tx131072
+# command  : cd '/home/jeevan/cuda/btp_apps/Application Codes/build/atm' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 300 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/atm_modecluster-centralized_tb4_backoff0_accounts1024_tpb1024_tx131072/report' --target-processes all --set full --launch-count 100 '/home/jeevan/cuda/btp_apps/Application Codes/build/atm/atm-90.bin' --mode cluster-centralized --total-thread-blocks 4 --total-accounts 1024 --threads-per-block 1024 --total-transactions 131072 --cluster-dim-x 4
+# host     : jeevan@10.10.68.102
+# gpu      : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# collected: 2026-10-09 00:40:07
+
+## host: JB   started: 2026-10-09 00:38:47
+## GPU before profiling:
+## index, name, utilization.gpu [%], memory.used [MiB], memory.total [MiB]
+## 1, NVIDIA RTX PRO 4000 Blackwell, 100 %, 108 MiB, 24467 MiB
+
+ATM Microbenchmark
+--mode cluster-centralized
+--total-accounts 1024
+--threads-per-block 1024
+--total-thread-blocks 4
+--total-transactions 131072
+--cluster-dim-x 4
+--cluster-dim-y 1
+--cluster-dim-z 1
+Transactions per thread (lower bound): 32
+Running benchmark on CPU for comparison data ...
+Running benchmark on CPU for comparison data ... done!
+==PROF== Connected to process 779588 (/home/jeevan/cuda/btp_apps/Application Codes/build/atm/atm-90.bin)
+Running benchmark with '--mode cluster-centralized' on GPU ...
+==PROF== Profiling "atmKernel_clusterCentralized" - 0 (1/100): 0%....50%....100% - 41 passes
+Running benchmark with '--mode cluster-centralized' on GPU ... done!
+Benchmark finished successfully.
+==PROF== Disconnected from process 779588
+==PROF== Report: /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/atm_modecluster-centralized_tb4_backoff0_accounts1024_tpb1024_tx131072/report.ncu-rep
+
+# exit code: 0   profile time: 4 s   status: OK

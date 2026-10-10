@@ -1,0 +1,698 @@
+[2026-10-05 18:41:48] ===== 121 configurations (level=default) -> /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep =====
+[2026-10-05 18:41:48] connecting to jeevan@10.10.68.102 (a password prompt may appear once) ...
+[2026-10-05 18:41:52] host jeevan@10.10.68.102: GPU [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+[2026-10-05 18:41:52] build dir /home/jeevan/cuda/btp_apps/Application Codes/build; job dir /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs
+[2026-10-05 18:41:52] ===== mm: 24 configuration(s) =====
+[2026-10-05 18:41:52] [1/121] mm_N1024_tile32_block16: profiling
+[2026-10-05 18:42:08] [1/121] mm_N1024_tile32_block16: OK (5 kernel launches, 10 s, report 54.3 MB)
+[2026-10-05 18:42:08] [2/121] mm_N1024_tile32_block32: profiling
+[2026-10-05 18:42:23] [2/121] mm_N1024_tile32_block32: OK (5 kernel launches, 12 s, report 88.5 MB)
+[2026-10-05 18:42:24] [3/121] mm_N1024_tile64_block16: profiling
+[2026-10-05 18:42:39] [3/121] mm_N1024_tile64_block16: OK (5 kernel launches, 10 s, report 36.1 MB)
+[2026-10-05 18:42:39] [4/121] mm_N1024_tile64_block32: profiling
+[2026-10-05 18:42:55] [4/121] mm_N1024_tile64_block32: OK (5 kernel launches, 10 s, report 54.0 MB)
+[2026-10-05 18:42:55] [5/121] mm_N1024_tile128_block16: profiling
+[2026-10-05 18:43:11] [5/121] mm_N1024_tile128_block16: OK (5 kernel launches, 13 s, report 76.6 MB)
+[2026-10-05 18:43:11] [6/121] mm_N1024_tile128_block32: profiling
+[2026-10-05 18:43:26] [6/121] mm_N1024_tile128_block32: OK (5 kernel launches, 9 s, report 35.7 MB)
+[2026-10-05 18:43:26] [7/121] mm_N2048_tile32_block16: profiling
+[2026-10-05 18:43:57] [7/121] mm_N2048_tile32_block16: OK (5 kernel launches, 27 s, report 255.7 MB)
+[2026-10-05 18:43:57] [8/121] mm_N2048_tile32_block32: profiling
+[2026-10-05 18:44:43] [8/121] mm_N2048_tile32_block32: OK (5 kernel launches, 36 s, report 322.3 MB)
+[2026-10-05 18:44:43] [9/121] mm_N2048_tile64_block16: profiling
+[2026-10-05 18:45:13] [9/121] mm_N2048_tile64_block16: OK (5 kernel launches, 21 s, report 200.8 MB)
+[2026-10-05 18:45:14] [10/121] mm_N2048_tile64_block32: profiling
+[2026-10-05 18:45:44] [10/121] mm_N2048_tile64_block32: OK (5 kernel launches, 25 s, report 246.3 MB)
+[2026-10-05 18:45:44] [11/121] mm_N2048_tile128_block16: profiling
+[2026-10-05 18:46:30] [11/121] mm_N2048_tile128_block16: OK (5 kernel launches, 32 s, report 387.8 MB)
+[2026-10-05 18:46:30] [12/121] mm_N2048_tile128_block32: profiling
+[2026-10-05 18:47:01] [12/121] mm_N2048_tile128_block32: OK (5 kernel launches, 21 s, report 196.8 MB)
+[2026-10-05 18:47:01] [13/121] mm_N4096_tile32_block16: profiling
+[2026-10-05 18:49:32] [13/121] mm_N4096_tile32_block16: OK (5 kernel launches, 144 s, report 494.1 MB)
+[2026-10-05 18:49:32] [14/121] mm_N4096_tile32_block32: profiling
+[2026-10-05 18:53:19] [14/121] mm_N4096_tile32_block32: OK (5 kernel launches, 221 s, report 586.4 MB)
+[2026-10-05 18:53:19] [15/121] mm_N4096_tile64_block16: profiling
+[2026-10-05 18:55:05] [15/121] mm_N4096_tile64_block16: OK (5 kernel launches, 97 s, report 502.2 MB)
+[2026-10-05 18:55:05] [16/121] mm_N4096_tile64_block32: profiling
+[2026-10-05 18:57:36] [16/121] mm_N4096_tile64_block32: OK (5 kernel launches, 139 s, report 460.2 MB)
+[2026-10-05 18:57:36] [17/121] mm_N4096_tile128_block16: profiling
+[2026-10-05 19:00:22] [17/121] mm_N4096_tile128_block16: OK (5 kernel launches, 156 s, report 534.2 MB)
+[2026-10-05 19:00:22] [18/121] mm_N4096_tile128_block32: profiling
+[2026-10-05 19:02:08] [18/121] mm_N4096_tile128_block32: OK (5 kernel launches, 95 s, report 447.9 MB)
+[2026-10-05 19:02:08] [19/121] mm_N8192_tile32_block16: profiling
+[2026-10-05 19:07:10] [19/121] mm_N8192_tile32_block16: still profiling (5 min)
+[2026-10-05 19:12:11] [19/121] mm_N8192_tile32_block16: still profiling (10 min)
+[2026-10-05 19:17:12] [19/121] mm_N8192_tile32_block16: still profiling (15 min)
+[2026-10-05 19:20:13] [19/121] mm_N8192_tile32_block16: OK (5 kernel launches, 1068 s, report 503.7 MB)
+[2026-10-05 19:20:13] [20/121] mm_N8192_tile32_block32: profiling
+[2026-10-05 19:25:15] [20/121] mm_N8192_tile32_block32: still profiling (5 min)
+[2026-10-05 19:30:16] [20/121] mm_N8192_tile32_block32: still profiling (10 min)
+[2026-10-05 19:35:17] [20/121] mm_N8192_tile32_block32: still profiling (15 min)
+[2026-10-05 19:40:18] [20/121] mm_N8192_tile32_block32: still profiling (20 min)
+[2026-10-05 19:45:20] [20/121] mm_N8192_tile32_block32: still profiling (25 min)
+[2026-10-05 19:48:06] [20/121] mm_N8192_tile32_block32: OK (5 kernel launches, 1656 s, report 519.9 MB)
+[2026-10-05 19:48:06] [21/121] mm_N8192_tile64_block16: profiling
+[2026-10-05 19:53:07] [21/121] mm_N8192_tile64_block16: still profiling (5 min)
+[2026-10-05 19:58:08] [21/121] mm_N8192_tile64_block16: still profiling (10 min)
+[2026-10-05 19:59:54] [21/121] mm_N8192_tile64_block16: OK (5 kernel launches, 700 s, report 505.6 MB)
+[2026-10-05 19:59:54] [22/121] mm_N8192_tile64_block32: profiling
+[2026-10-05 20:04:56] [22/121] mm_N8192_tile64_block32: still profiling (5 min)
+[2026-10-05 20:09:57] [22/121] mm_N8192_tile64_block32: still profiling (10 min)
+[2026-10-05 20:14:58] [22/121] mm_N8192_tile64_block32: still profiling (15 min)
+[2026-10-05 20:16:59] [22/121] mm_N8192_tile64_block32: OK (5 kernel launches, 1009 s, report 466.7 MB)
+[2026-10-05 20:16:59] [23/121] mm_N8192_tile128_block16: profiling
+[2026-10-05 20:22:00] [23/121] mm_N8192_tile128_block16: still profiling (5 min)
+[2026-10-05 20:26:27] connection problem with jeevan@10.10.68.102 (mux_client_request_session: read from master failed: Broken pipe
+ssh: connect to host 10.10.68.102 port 22: Operation timed out); retrying for up to 1800 s
+[2026-10-05 20:52:59] interrupted
+[2026-10-05 20:52:59] stopping the running job mm_N8192_tile128_block16 on jeevan@10.10.68.102 ...
+[2026-10-05 20:53:00] could not stop it (jeevan@10.10.68.102: jeevan@10.10.68.102: Permission denied (publickey,password).); the next run waits for it or cleans it up
+[2026-10-05 20:53:00] mm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/mm
+[2026-10-05 20:53:03] ===== 121 configurations (level=default) -> /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep =====
+[2026-10-05 20:53:03] connecting to jeevan@10.10.68.102 (a password prompt may appear once) ...
+[2026-10-05 20:53:08] host jeevan@10.10.68.102: GPU [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+[2026-10-05 20:53:08] build dir /home/jeevan/cuda/btp_apps/Application Codes/build; job dir /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs
+[2026-10-05 20:53:08] 22 configuration(s) already finished earlier will be skipped
+[2026-10-05 20:53:08] ===== mm: 24 configuration(s) =====
+[2026-10-05 20:53:08] [1/121] mm_N1024_tile32_block16: already done (OK), skipped
+[2026-10-05 20:53:08] [2/121] mm_N1024_tile32_block32: already done (OK), skipped
+[2026-10-05 20:53:08] [3/121] mm_N1024_tile64_block16: already done (OK), skipped
+[2026-10-05 20:53:08] [4/121] mm_N1024_tile64_block32: already done (OK), skipped
+[2026-10-05 20:53:08] [5/121] mm_N1024_tile128_block16: already done (OK), skipped
+[2026-10-05 20:53:08] [6/121] mm_N1024_tile128_block32: already done (OK), skipped
+[2026-10-05 20:53:08] [7/121] mm_N2048_tile32_block16: already done (OK), skipped
+[2026-10-05 20:53:08] [8/121] mm_N2048_tile32_block32: already done (OK), skipped
+[2026-10-05 20:53:08] [9/121] mm_N2048_tile64_block16: already done (OK), skipped
+[2026-10-05 20:53:08] [10/121] mm_N2048_tile64_block32: already done (OK), skipped
+[2026-10-05 20:53:08] [11/121] mm_N2048_tile128_block16: already done (OK), skipped
+[2026-10-05 20:53:08] [12/121] mm_N2048_tile128_block32: already done (OK), skipped
+[2026-10-05 20:53:08] [13/121] mm_N4096_tile32_block16: already done (OK), skipped
+[2026-10-05 20:53:08] [14/121] mm_N4096_tile32_block32: already done (OK), skipped
+[2026-10-05 20:53:08] [15/121] mm_N4096_tile64_block16: already done (OK), skipped
+[2026-10-05 20:53:08] [16/121] mm_N4096_tile64_block32: already done (OK), skipped
+[2026-10-05 20:53:08] [17/121] mm_N4096_tile128_block16: already done (OK), skipped
+[2026-10-05 20:53:08] [18/121] mm_N4096_tile128_block32: already done (OK), skipped
+[2026-10-05 20:53:08] [19/121] mm_N8192_tile32_block16: already done (OK), skipped
+[2026-10-05 20:53:08] [20/121] mm_N8192_tile32_block32: already done (OK), skipped
+[2026-10-05 20:53:08] [21/121] mm_N8192_tile64_block16: already done (OK), skipped
+[2026-10-05 20:53:08] [22/121] mm_N8192_tile64_block32: already done (OK), skipped
+[2026-10-05 20:53:08] [23/121] mm_N8192_tile128_block16: collecting a job that finished during an earlier run
+[2026-10-05 20:53:08] [23/121] mm_N8192_tile128_block16: OK (5 kernel launches, 1135 s, report 533.6 MB)
+[2026-10-05 20:53:08] [24/121] mm_N8192_tile128_block32: profiling
+[2026-10-05 20:58:10] [24/121] mm_N8192_tile128_block32: still profiling (5 min)
+[2026-10-05 21:03:11] [24/121] mm_N8192_tile128_block32: still profiling (10 min)
+[2026-10-05 21:04:27] [24/121] mm_N8192_tile128_block32: OK (5 kernel launches, 673 s, report 456.4 MB)
+[2026-10-05 21:04:27] mm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/mm
+[2026-10-05 21:04:27] ===== atm: 28 configuration(s) =====
+[2026-10-05 21:04:27] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: profiling
+[2026-10-05 21:09:29] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: still profiling (5 min)
+[2026-10-05 21:14:30] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: still profiling (10 min)
+[2026-10-05 21:17:17] connection problem with jeevan@10.10.68.102 (mux_client_request_session: read from master failed: Broken pipe
+jeevan@10.10.68.102: Permission denied (publickey,password).); retrying for up to 1800 s
+[2026-10-05 21:17:42] interrupted
+[2026-10-05 21:17:42] stopping the running job atm_modeglobal_tb1_backoff0_accounts1024_tpb1024 on jeevan@10.10.68.102 ...
+[2026-10-05 21:17:42] could not stop it (jeevan@10.10.68.102: jeevan@10.10.68.102: Permission denied (publickey,password).); the next run waits for it or cleans it up
+[2026-10-05 21:17:43] ===== 121 configurations (level=default) -> /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep =====
+[2026-10-05 21:17:43] connecting to jeevan@10.10.68.102 (a password prompt may appear once) ...
+[2026-10-05 21:17:47] host jeevan@10.10.68.102: GPU [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+[2026-10-05 21:17:47] build dir /home/jeevan/cuda/btp_apps/Application Codes/build; job dir /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs
+[2026-10-05 21:17:47] 24 configuration(s) already finished earlier will be skipped
+[2026-10-05 21:17:47] ===== mm: 24 configuration(s) =====
+[2026-10-05 21:17:47] [1/121] mm_N1024_tile32_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [2/121] mm_N1024_tile32_block32: already done (OK), skipped
+[2026-10-05 21:17:47] [3/121] mm_N1024_tile64_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [4/121] mm_N1024_tile64_block32: already done (OK), skipped
+[2026-10-05 21:17:47] [5/121] mm_N1024_tile128_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [6/121] mm_N1024_tile128_block32: already done (OK), skipped
+[2026-10-05 21:17:47] [7/121] mm_N2048_tile32_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [8/121] mm_N2048_tile32_block32: already done (OK), skipped
+[2026-10-05 21:17:47] [9/121] mm_N2048_tile64_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [10/121] mm_N2048_tile64_block32: already done (OK), skipped
+[2026-10-05 21:17:47] [11/121] mm_N2048_tile128_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [12/121] mm_N2048_tile128_block32: already done (OK), skipped
+[2026-10-05 21:17:47] [13/121] mm_N4096_tile32_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [14/121] mm_N4096_tile32_block32: already done (OK), skipped
+[2026-10-05 21:17:47] [15/121] mm_N4096_tile64_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [16/121] mm_N4096_tile64_block32: already done (OK), skipped
+[2026-10-05 21:17:47] [17/121] mm_N4096_tile128_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [18/121] mm_N4096_tile128_block32: already done (OK), skipped
+[2026-10-05 21:17:47] [19/121] mm_N8192_tile32_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [20/121] mm_N8192_tile32_block32: already done (OK), skipped
+[2026-10-05 21:17:47] [21/121] mm_N8192_tile64_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [22/121] mm_N8192_tile64_block32: already done (OK), skipped
+[2026-10-05 21:17:47] [23/121] mm_N8192_tile128_block16: already done (OK), skipped
+[2026-10-05 21:17:47] [24/121] mm_N8192_tile128_block32: already done (OK), skipped
+[2026-10-05 21:17:48] mm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/mm
+[2026-10-05 21:17:48] ===== atm: 28 configuration(s) =====
+[2026-10-05 21:17:48] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: waiting for its job still running from an earlier run
+[2026-10-05 21:22:49] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: still profiling (18 min)
+[2026-10-05 21:27:50] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: still profiling (23 min)
+[2026-10-05 21:32:51] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: still profiling (28 min)
+[2026-10-05 21:37:52] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: still profiling (33 min)
+[2026-10-05 21:42:53] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: still profiling (38 min)
+[2026-10-05 21:47:54] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: still profiling (43 min)
+[2026-10-05 21:52:55] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: still profiling (48 min)
+[2026-10-05 21:57:56] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: still profiling (53 min)
+[2026-10-05 22:02:57] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: still profiling (58 min)
+[2026-10-05 22:04:28] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: TIMEOUT (0 kernel launches, 3600 s)
+[2026-10-05 22:04:28] [26/121] atm_modeglobal_tb1_backoff1_accounts1024_tpb1024: profiling
+[2026-10-05 22:04:43] [26/121] atm_modeglobal_tb1_backoff1_accounts1024_tpb1024: OK (1 kernel launches, 5 s, report 17.9 MB)
+[2026-10-05 22:04:43] [27/121] atm_modeglobal_tb2_backoff0_accounts1024_tpb1024: profiling
+[2026-10-05 22:04:59] [27/121] atm_modeglobal_tb2_backoff0_accounts1024_tpb1024: OK (1 kernel launches, 5 s, report 13.3 MB)
+[2026-10-05 22:04:59] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024: profiling
+[2026-10-05 22:10:01] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024: still profiling (5 min)
+[2026-10-05 22:15:02] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024: still profiling (10 min)
+[2026-10-05 22:20:03] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024: still profiling (15 min)
+[2026-10-05 22:25:04] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024: still profiling (20 min)
+[2026-10-05 22:30:05] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024: still profiling (25 min)
+[2026-10-05 22:35:06] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024: still profiling (30 min)
+[2026-10-05 22:37:35] connection problem with jeevan@10.10.68.102 (mux_client_request_session: read from master failed: Broken pipe
+jeevan@10.10.68.102: Permission denied (publickey,password).); retrying for up to 1800 s
+[2026-10-06 00:44:59] interrupted
+[2026-10-06 00:44:59] stopping the running job atm_modeglobal_tb2_backoff1_accounts1024_tpb1024 on jeevan@10.10.68.102 ...
+[2026-10-06 00:44:59] could not stop it (jeevan@10.10.68.102: jeevan@10.10.68.102: Permission denied (publickey,password).); the next run waits for it or cleans it up
+[2026-10-06 00:44:59] atm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/atm
+[2026-10-06 00:45:00] ===== 121 configurations (level=default) -> /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep =====
+[2026-10-06 00:45:00] connecting to jeevan@10.10.68.102 (a password prompt may appear once) ...
+[2026-10-06 00:45:03] host jeevan@10.10.68.102: GPU [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+[2026-10-06 00:45:03] build dir /home/jeevan/cuda/btp_apps/Application Codes/build; job dir /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs
+[2026-10-06 00:45:03] 27 configuration(s) already finished earlier will be skipped
+[2026-10-06 00:45:03] ===== mm: 24 configuration(s) =====
+[2026-10-06 00:45:03] [1/121] mm_N1024_tile32_block16: already done (OK), skipped
+[2026-10-06 00:45:03] [2/121] mm_N1024_tile32_block32: already done (OK), skipped
+[2026-10-06 00:45:03] [3/121] mm_N1024_tile64_block16: already done (OK), skipped
+[2026-10-06 00:45:03] [4/121] mm_N1024_tile64_block32: already done (OK), skipped
+[2026-10-06 00:45:03] [5/121] mm_N1024_tile128_block16: already done (OK), skipped
+[2026-10-06 00:45:03] [6/121] mm_N1024_tile128_block32: already done (OK), skipped
+[2026-10-06 00:45:03] [7/121] mm_N2048_tile32_block16: already done (OK), skipped
+[2026-10-06 00:45:03] [8/121] mm_N2048_tile32_block32: already done (OK), skipped
+[2026-10-06 00:45:03] [9/121] mm_N2048_tile64_block16: already done (OK), skipped
+[2026-10-06 00:45:03] [10/121] mm_N2048_tile64_block32: already done (OK), skipped
+[2026-10-06 00:45:03] [11/121] mm_N2048_tile128_block16: already done (OK), skipped
+[2026-10-06 00:45:03] [12/121] mm_N2048_tile128_block32: already done (OK), skipped
+[2026-10-06 00:45:03] [13/121] mm_N4096_tile32_block16: already done (OK), skipped
+[2026-10-06 00:45:03] [14/121] mm_N4096_tile32_block32: already done (OK), skipped
+[2026-10-06 00:45:03] [15/121] mm_N4096_tile64_block16: already done (OK), skipped
+[2026-10-06 00:45:03] [16/121] mm_N4096_tile64_block32: already done (OK), skipped
+[2026-10-06 00:45:03] [17/121] mm_N4096_tile128_block16: already done (OK), skipped
+[2026-10-06 00:45:03] [18/121] mm_N4096_tile128_block32: already done (OK), skipped
+[2026-10-06 00:45:03] [19/121] mm_N8192_tile32_block16: already done (OK), skipped
+[2026-10-06 00:45:03] [20/121] mm_N8192_tile32_block32: already done (OK), skipped
+[2026-10-06 00:45:03] [21/121] mm_N8192_tile64_block16: already done (OK), skipped
+[2026-10-06 00:45:04] [22/121] mm_N8192_tile64_block32: already done (OK), skipped
+[2026-10-06 00:45:04] [23/121] mm_N8192_tile128_block16: already done (OK), skipped
+[2026-10-06 00:45:04] [24/121] mm_N8192_tile128_block32: already done (OK), skipped
+[2026-10-06 00:45:04] mm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/mm
+[2026-10-06 00:45:04] ===== atm: 28 configuration(s) =====
+[2026-10-06 00:45:04] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: already done (TIMEOUT), skipped
+[2026-10-06 00:45:04] [26/121] atm_modeglobal_tb1_backoff1_accounts1024_tpb1024: already done (OK), skipped
+[2026-10-06 00:45:04] [27/121] atm_modeglobal_tb2_backoff0_accounts1024_tpb1024: already done (OK), skipped
+[2026-10-06 00:45:04] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024: collecting a job that finished during an earlier run
+[2026-10-06 00:45:04] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024: TIMEOUT (0 kernel launches, 3600 s)
+[2026-10-06 00:45:04] [29/121] atm_modeglobal_tb4_backoff0_accounts1024_tpb1024: profiling
+[2026-10-06 00:45:20] [29/121] atm_modeglobal_tb4_backoff0_accounts1024_tpb1024: OK (1 kernel launches, 4 s, report 13.6 MB)
+[2026-10-06 00:45:20] [30/121] atm_modeglobal_tb4_backoff1_accounts1024_tpb1024: profiling
+[2026-10-06 00:45:36] [30/121] atm_modeglobal_tb4_backoff1_accounts1024_tpb1024: OK (1 kernel launches, 4 s, report 15.2 MB)
+[2026-10-06 00:45:36] [31/121] atm_modeglobal_tb8_backoff0_accounts1024_tpb1024: profiling
+[2026-10-06 00:45:52] [31/121] atm_modeglobal_tb8_backoff0_accounts1024_tpb1024: OK (1 kernel launches, 5 s, report 22.1 MB)
+[2026-10-06 00:45:52] [32/121] atm_modeglobal_tb8_backoff1_accounts1024_tpb1024: profiling
+[2026-10-06 00:46:08] [32/121] atm_modeglobal_tb8_backoff1_accounts1024_tpb1024: OK (1 kernel launches, 4 s, report 16.1 MB)
+[2026-10-06 00:46:08] [33/121] atm_modeglobal_tb16_backoff0_accounts1024_tpb1024: profiling
+[2026-10-06 00:46:23] [33/121] atm_modeglobal_tb16_backoff0_accounts1024_tpb1024: OK (1 kernel launches, 5 s, report 29.6 MB)
+[2026-10-06 00:46:23] [34/121] atm_modeglobal_tb16_backoff1_accounts1024_tpb1024: profiling
+[2026-10-06 00:46:39] [34/121] atm_modeglobal_tb16_backoff1_accounts1024_tpb1024: OK (1 kernel launches, 5 s, report 22.5 MB)
+[2026-10-06 00:46:39] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: profiling
+[2026-10-06 00:51:41] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: still profiling (5 min)
+[2026-10-06 00:56:42] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: still profiling (10 min)
+[2026-10-06 01:01:43] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: still profiling (15 min)
+[2026-10-06 01:06:44] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: still profiling (20 min)
+[2026-10-06 01:11:46] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: still profiling (25 min)
+[2026-10-06 01:16:47] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: still profiling (30 min)
+[2026-10-06 01:21:48] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: still profiling (35 min)
+[2026-10-06 01:26:49] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: still profiling (40 min)
+[2026-10-06 01:31:51] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: still profiling (45 min)
+[2026-10-06 01:36:52] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: still profiling (50 min)
+[2026-10-06 01:41:53] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: still profiling (55 min)
+[2026-10-06 01:46:40] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: TIMEOUT (0 kernel launches, 3600 s)
+[2026-10-06 01:46:40] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: profiling
+[2026-10-06 01:51:42] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (5 min)
+[2026-10-06 01:56:43] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (10 min)
+[2026-10-06 02:01:44] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (15 min)
+[2026-10-06 02:06:46] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (20 min)
+[2026-10-06 02:11:47] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (25 min)
+[2026-10-06 02:12:14] interrupted
+[2026-10-06 02:12:14] stopping the running job atm_modeshared_tb1_backoff1_accounts1024_tpb1024 on jeevan@10.10.68.102 ...
+[2026-10-06 02:12:15] stopped
+[2026-10-06 02:12:16] atm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/atm
+[2026-10-08 21:24:39] ===== 121 configurations (level=default) -> /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep =====
+[2026-10-08 21:24:39] connecting to jeevan@10.10.68.102 (a password prompt may appear once) ...
+[2026-10-08 21:24:43] host jeevan@10.10.68.102: GPU [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+[2026-10-08 21:24:43] build dir /home/jeevan/cuda/btp_apps/Application Codes/build; job dir /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs
+[2026-10-08 21:24:43] 35 configuration(s) already finished earlier will be skipped
+[2026-10-08 21:24:43] ===== mm: 24 configuration(s) =====
+[2026-10-08 21:24:43] [1/121] mm_N1024_tile32_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [2/121] mm_N1024_tile32_block32: already done (OK), skipped
+[2026-10-08 21:24:43] [3/121] mm_N1024_tile64_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [4/121] mm_N1024_tile64_block32: already done (OK), skipped
+[2026-10-08 21:24:43] [5/121] mm_N1024_tile128_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [6/121] mm_N1024_tile128_block32: already done (OK), skipped
+[2026-10-08 21:24:43] [7/121] mm_N2048_tile32_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [8/121] mm_N2048_tile32_block32: already done (OK), skipped
+[2026-10-08 21:24:43] [9/121] mm_N2048_tile64_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [10/121] mm_N2048_tile64_block32: already done (OK), skipped
+[2026-10-08 21:24:43] [11/121] mm_N2048_tile128_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [12/121] mm_N2048_tile128_block32: already done (OK), skipped
+[2026-10-08 21:24:43] [13/121] mm_N4096_tile32_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [14/121] mm_N4096_tile32_block32: already done (OK), skipped
+[2026-10-08 21:24:43] [15/121] mm_N4096_tile64_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [16/121] mm_N4096_tile64_block32: already done (OK), skipped
+[2026-10-08 21:24:43] [17/121] mm_N4096_tile128_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [18/121] mm_N4096_tile128_block32: already done (OK), skipped
+[2026-10-08 21:24:43] [19/121] mm_N8192_tile32_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [20/121] mm_N8192_tile32_block32: already done (OK), skipped
+[2026-10-08 21:24:43] [21/121] mm_N8192_tile64_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [22/121] mm_N8192_tile64_block32: already done (OK), skipped
+[2026-10-08 21:24:43] [23/121] mm_N8192_tile128_block16: already done (OK), skipped
+[2026-10-08 21:24:43] [24/121] mm_N8192_tile128_block32: already done (OK), skipped
+[2026-10-08 21:24:44] mm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/mm
+[2026-10-08 21:24:44] ===== atm: 28 configuration(s) =====
+[2026-10-08 21:24:44] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024: already done (TIMEOUT), skipped
+[2026-10-08 21:24:44] [26/121] atm_modeglobal_tb1_backoff1_accounts1024_tpb1024: already done (OK), skipped
+[2026-10-08 21:24:44] [27/121] atm_modeglobal_tb2_backoff0_accounts1024_tpb1024: already done (OK), skipped
+[2026-10-08 21:24:44] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024: already done (TIMEOUT), skipped
+[2026-10-08 21:24:44] [29/121] atm_modeglobal_tb4_backoff0_accounts1024_tpb1024: already done (OK), skipped
+[2026-10-08 21:24:44] [30/121] atm_modeglobal_tb4_backoff1_accounts1024_tpb1024: already done (OK), skipped
+[2026-10-08 21:24:44] [31/121] atm_modeglobal_tb8_backoff0_accounts1024_tpb1024: already done (OK), skipped
+[2026-10-08 21:24:44] [32/121] atm_modeglobal_tb8_backoff1_accounts1024_tpb1024: already done (OK), skipped
+[2026-10-08 21:24:44] [33/121] atm_modeglobal_tb16_backoff0_accounts1024_tpb1024: already done (OK), skipped
+[2026-10-08 21:24:44] [34/121] atm_modeglobal_tb16_backoff1_accounts1024_tpb1024: already done (OK), skipped
+[2026-10-08 21:24:44] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024: already done (TIMEOUT), skipped
+[2026-10-08 21:24:44] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: profiling
+[2026-10-08 21:29:45] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (5 min)
+[2026-10-08 21:34:46] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (10 min)
+[2026-10-08 21:39:48] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (15 min)
+[2026-10-08 21:44:49] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (20 min)
+[2026-10-08 21:49:50] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (25 min)
+[2026-10-08 21:54:51] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (30 min)
+[2026-10-08 21:59:53] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (35 min)
+[2026-10-08 22:04:54] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (40 min)
+[2026-10-08 22:09:55] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (45 min)
+[2026-10-08 22:14:56] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (50 min)
+[2026-10-08 22:19:57] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: still profiling (55 min)
+[2026-10-08 22:24:58] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024: TIMEOUT (0 kernel launches, 3600 s)
+[2026-10-08 22:24:58] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: profiling
+[2026-10-08 22:30:00] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: still profiling (5 min)
+[2026-10-08 22:35:01] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: still profiling (10 min)
+[2026-10-08 22:40:02] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: still profiling (15 min)
+[2026-10-08 22:45:03] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: still profiling (20 min)
+[2026-10-08 22:50:04] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: still profiling (25 min)
+[2026-10-08 22:55:05] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: still profiling (30 min)
+[2026-10-08 23:00:06] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: still profiling (35 min)
+[2026-10-08 23:05:07] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: still profiling (40 min)
+[2026-10-08 23:10:08] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: still profiling (45 min)
+[2026-10-08 23:15:09] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: still profiling (50 min)
+[2026-10-08 23:20:10] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: still profiling (55 min)
+[2026-10-08 23:25:11] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024: TIMEOUT (0 kernel launches, 3600 s)
+[2026-10-08 23:25:11] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024: profiling
+[2026-10-08 23:30:13] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024: still profiling (5 min)
+[2026-10-08 23:35:14] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024: still profiling (10 min)
+[2026-10-08 23:40:15] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024: still profiling (15 min)
+[2026-10-08 23:45:16] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024: still profiling (20 min)
+[2026-10-08 23:50:17] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024: still profiling (25 min)
+[2026-10-08 23:55:18] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024: still profiling (30 min)
+[2026-10-09 00:00:19] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024: still profiling (35 min)
+[2026-10-09 00:05:20] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024: still profiling (40 min)
+[2026-10-09 00:10:21] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024: still profiling (45 min)
+[2026-10-09 00:11:44] interrupted
+[2026-10-09 00:11:44] stopping the running job atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024 on jeevan@10.10.68.102 ...
+[2026-10-09 00:11:45] stopped
+[2026-10-09 00:11:45] atm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/atm
+[2026-10-09 00:11:47] ===== 121 configurations (level=default) -> /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep =====
+[2026-10-09 00:11:47] connecting to jeevan@10.10.68.102 (a password prompt may appear once) ...
+[2026-10-09 00:11:50] host jeevan@10.10.68.102: GPU [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+[2026-10-09 00:11:50] build dir /home/jeevan/cuda/btp_apps/Application Codes/build; job dir /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs
+[2026-10-09 00:11:50] 24 configuration(s) already finished earlier will be skipped
+[2026-10-09 00:11:50] ===== mm: 24 configuration(s) =====
+[2026-10-09 00:11:50] [1/121] mm_N1024_tile32_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [2/121] mm_N1024_tile32_block32: already done (OK), skipped
+[2026-10-09 00:11:50] [3/121] mm_N1024_tile64_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [4/121] mm_N1024_tile64_block32: already done (OK), skipped
+[2026-10-09 00:11:50] [5/121] mm_N1024_tile128_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [6/121] mm_N1024_tile128_block32: already done (OK), skipped
+[2026-10-09 00:11:50] [7/121] mm_N2048_tile32_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [8/121] mm_N2048_tile32_block32: already done (OK), skipped
+[2026-10-09 00:11:50] [9/121] mm_N2048_tile64_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [10/121] mm_N2048_tile64_block32: already done (OK), skipped
+[2026-10-09 00:11:50] [11/121] mm_N2048_tile128_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [12/121] mm_N2048_tile128_block32: already done (OK), skipped
+[2026-10-09 00:11:50] [13/121] mm_N4096_tile32_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [14/121] mm_N4096_tile32_block32: already done (OK), skipped
+[2026-10-09 00:11:50] [15/121] mm_N4096_tile64_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [16/121] mm_N4096_tile64_block32: already done (OK), skipped
+[2026-10-09 00:11:50] [17/121] mm_N4096_tile128_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [18/121] mm_N4096_tile128_block32: already done (OK), skipped
+[2026-10-09 00:11:50] [19/121] mm_N8192_tile32_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [20/121] mm_N8192_tile32_block32: already done (OK), skipped
+[2026-10-09 00:11:50] [21/121] mm_N8192_tile64_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [22/121] mm_N8192_tile64_block32: already done (OK), skipped
+[2026-10-09 00:11:50] [23/121] mm_N8192_tile128_block16: already done (OK), skipped
+[2026-10-09 00:11:50] [24/121] mm_N8192_tile128_block32: already done (OK), skipped
+[2026-10-09 00:11:50] mm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/mm
+[2026-10-09 00:11:50] ===== atm: 28 configuration(s) =====
+[2026-10-09 00:11:50] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:16:52] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024_tx131072: TIMEOUT (0 kernel launches, 300 s)
+[2026-10-09 00:16:52] [26/121] atm_modeglobal_tb1_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:17:08] [26/121] atm_modeglobal_tb1_backoff1_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 3.2 MB)
+[2026-10-09 00:17:08] [27/121] atm_modeglobal_tb2_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:17:23] [27/121] atm_modeglobal_tb2_backoff0_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 3 s, report 3.9 MB)
+[2026-10-09 00:17:23] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:17:39] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 3.8 MB)
+[2026-10-09 00:17:39] [29/121] atm_modeglobal_tb4_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:17:55] [29/121] atm_modeglobal_tb4_backoff0_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 3.5 MB)
+[2026-10-09 00:17:55] [30/121] atm_modeglobal_tb4_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:18:10] [30/121] atm_modeglobal_tb4_backoff1_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 3 s, report 2.7 MB)
+[2026-10-09 00:18:10] [31/121] atm_modeglobal_tb8_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:18:26] [31/121] atm_modeglobal_tb8_backoff0_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 3.6 MB)
+[2026-10-09 00:18:26] [32/121] atm_modeglobal_tb8_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:18:42] [32/121] atm_modeglobal_tb8_backoff1_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 2.8 MB)
+[2026-10-09 00:18:42] [33/121] atm_modeglobal_tb16_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:18:58] [33/121] atm_modeglobal_tb16_backoff0_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 5.7 MB)
+[2026-10-09 00:18:58] [34/121] atm_modeglobal_tb16_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:19:14] [34/121] atm_modeglobal_tb16_backoff1_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 3.7 MB)
+[2026-10-09 00:19:14] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:19:30] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 3 s, report 1.8 MB)
+[2026-10-09 00:19:30] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:24:31] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024_tx131072: TIMEOUT (0 kernel launches, 300 s)
+[2026-10-09 00:24:31] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:24:47] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 1.9 MB)
+[2026-10-09 00:24:47] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:29:49] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024_tx131072: TIMEOUT (0 kernel launches, 300 s)
+[2026-10-09 00:29:49] [39/121] atm_modecluster-centralized_tb2_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:34:50] [39/121] atm_modecluster-centralized_tb2_backoff0_accounts1024_tpb1024_tx131072: TIMEOUT (0 kernel launches, 300 s)
+[2026-10-09 00:34:50] [40/121] atm_modecluster-centralized_tb2_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:39:52] [40/121] atm_modecluster-centralized_tb2_backoff1_accounts1024_tpb1024_tx131072: TIMEOUT (0 kernel launches, 300 s)
+[2026-10-09 00:39:52] [41/121] atm_modecluster-centralized_tb4_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:40:07] [41/121] atm_modecluster-centralized_tb4_backoff0_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 15.4 MB)
+[2026-10-09 00:40:08] [42/121] atm_modecluster-centralized_tb4_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:40:23] [42/121] atm_modecluster-centralized_tb4_backoff1_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 5 s, report 15.0 MB)
+[2026-10-09 00:40:23] [43/121] atm_modecluster-centralized_tb8_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:40:39] [43/121] atm_modecluster-centralized_tb8_backoff0_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 6 s, report 24.8 MB)
+[2026-10-09 00:40:39] [44/121] atm_modecluster-centralized_tb8_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:40:55] [44/121] atm_modecluster-centralized_tb8_backoff1_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 6 s, report 24.7 MB)
+[2026-10-09 00:40:55] [45/121] atm_modecluster-distributed_tb1_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:41:10] [45/121] atm_modecluster-distributed_tb1_backoff0_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 3 s, report 1.6 MB)
+[2026-10-09 00:41:10] [46/121] atm_modecluster-distributed_tb1_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:41:26] [46/121] atm_modecluster-distributed_tb1_backoff1_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 1.7 MB)
+[2026-10-09 00:41:26] [47/121] atm_modecluster-distributed_tb2_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:46:27] [47/121] atm_modecluster-distributed_tb2_backoff0_accounts1024_tpb1024_tx131072: TIMEOUT (0 kernel launches, 300 s)
+[2026-10-09 00:46:28] [48/121] atm_modecluster-distributed_tb2_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:51:29] [48/121] atm_modecluster-distributed_tb2_backoff1_accounts1024_tpb1024_tx131072: TIMEOUT (0 kernel launches, 301 s)
+[2026-10-09 00:51:29] [49/121] atm_modecluster-distributed_tb4_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:51:45] [49/121] atm_modecluster-distributed_tb4_backoff0_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 9.1 MB)
+[2026-10-09 00:51:45] [50/121] atm_modecluster-distributed_tb4_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:52:00] [50/121] atm_modecluster-distributed_tb4_backoff1_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 8.8 MB)
+[2026-10-09 00:52:01] [51/121] atm_modecluster-distributed_tb8_backoff0_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:52:16] [51/121] atm_modecluster-distributed_tb8_backoff0_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 5 s, report 14.2 MB)
+[2026-10-09 00:52:16] [52/121] atm_modecluster-distributed_tb8_backoff1_accounts1024_tpb1024_tx131072: profiling
+[2026-10-09 00:52:32] [52/121] atm_modecluster-distributed_tb8_backoff1_accounts1024_tpb1024_tx131072: OK (1 kernel launches, 4 s, report 13.4 MB)
+[2026-10-09 00:52:32] atm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/atm
+[2026-10-09 00:52:32] ===== histogram: 18 configuration(s) =====
+[2026-10-09 00:52:32] [53/121] histogram_n100000_bins6400_blocks64_tpb1024: profiling
+[2026-10-09 00:52:48] [53/121] histogram_n100000_bins6400_blocks64_tpb1024: OK (1 kernel launches, 3 s, report 1.1 MB)
+[2026-10-09 00:52:48] [54/121] histogram_n10000000_bins6400_blocks64_tpb1024: profiling
+[2026-10-09 00:53:03] [54/121] histogram_n10000000_bins6400_blocks64_tpb1024: OK (1 kernel launches, 3 s, report 1.6 MB)
+[2026-10-09 00:53:03] [55/121] histogram-cluster_n100000_cluster1_bins6400_blocks64_tpb1024: profiling
+[2026-10-09 00:53:19] [55/121] histogram-cluster_n100000_cluster1_bins6400_blocks64_tpb1024: OK (1 kernel launches, 4 s, report 1.2 MB)
+[2026-10-09 00:53:19] [56/121] histogram-cluster_n100000_cluster2_bins6400_blocks64_tpb1024: profiling
+[2026-10-09 00:53:35] [56/121] histogram-cluster_n100000_cluster2_bins6400_blocks64_tpb1024: OK (1 kernel launches, 4 s, report 1.2 MB)
+[2026-10-09 00:53:35] [57/121] histogram-cluster_n100000_cluster4_bins6400_blocks64_tpb1024: profiling
+[2026-10-09 00:53:51] [57/121] histogram-cluster_n100000_cluster4_bins6400_blocks64_tpb1024: OK (1 kernel launches, 3 s, report 1.2 MB)
+[2026-10-09 00:53:51] [58/121] histogram-cluster_n100000_cluster8_bins6400_blocks64_tpb1024: profiling
+[2026-10-09 00:54:06] [58/121] histogram-cluster_n100000_cluster8_bins6400_blocks64_tpb1024: OK (1 kernel launches, 3 s, report 1.9 MB)
+[2026-10-09 00:54:06] [59/121] histogram-cluster_n10000000_cluster1_bins6400_blocks64_tpb1024: profiling
+[2026-10-09 00:54:22] [59/121] histogram-cluster_n10000000_cluster1_bins6400_blocks64_tpb1024: OK (1 kernel launches, 4 s, report 1.6 MB)
+[2026-10-09 00:54:22] [60/121] histogram-cluster_n10000000_cluster2_bins6400_blocks64_tpb1024: profiling
+[2026-10-09 00:54:38] [60/121] histogram-cluster_n10000000_cluster2_bins6400_blocks64_tpb1024: OK (1 kernel launches, 4 s, report 5.3 MB)
+[2026-10-09 00:54:38] [61/121] histogram-cluster_n10000000_cluster4_bins6400_blocks64_tpb1024: profiling
+[2026-10-09 00:54:53] [61/121] histogram-cluster_n10000000_cluster4_bins6400_blocks64_tpb1024: OK (1 kernel launches, 3 s, report 7.9 MB)
+[2026-10-09 00:54:54] [62/121] histogram-cluster_n10000000_cluster8_bins6400_blocks64_tpb1024: profiling
+[2026-10-09 00:55:09] [62/121] histogram-cluster_n10000000_cluster8_bins6400_blocks64_tpb1024: OK (1 kernel launches, 4 s, report 10.2 MB)
+[2026-10-09 00:55:09] [63/121] histogram-generic-cluster_n100000_tpb1024_bins6400_blocks64: profiling
+[2026-10-09 00:55:25] [63/121] histogram-generic-cluster_n100000_tpb1024_bins6400_blocks64: OK (1 kernel launches, 4 s, report 1.2 MB)
+[2026-10-09 00:55:25] [64/121] histogram-generic-cluster_n100000_tpb2048_bins6400_blocks64: profiling
+[2026-10-09 00:55:41] [64/121] histogram-generic-cluster_n100000_tpb2048_bins6400_blocks64: OK (1 kernel launches, 3 s, report 2.0 MB)
+[2026-10-09 00:55:41] [65/121] histogram-generic-cluster_n100000_tpb4096_bins6400_blocks64: profiling
+[2026-10-09 00:55:56] [65/121] histogram-generic-cluster_n100000_tpb4096_bins6400_blocks64: OK (1 kernel launches, 3 s, report 1.4 MB)
+[2026-10-09 00:55:57] [66/121] histogram-generic-cluster_n100000_tpb8192_bins6400_blocks64: profiling
+[2026-10-09 00:56:12] [66/121] histogram-generic-cluster_n100000_tpb8192_bins6400_blocks64: OK (1 kernel launches, 4 s, report 1.5 MB)
+[2026-10-09 00:56:12] [67/121] histogram-generic-cluster_n10000000_tpb1024_bins6400_blocks64: profiling
+[2026-10-09 00:56:28] [67/121] histogram-generic-cluster_n10000000_tpb1024_bins6400_blocks64: OK (1 kernel launches, 4 s, report 1.7 MB)
+[2026-10-09 00:56:28] [68/121] histogram-generic-cluster_n10000000_tpb2048_bins6400_blocks64: profiling
+[2026-10-09 00:56:44] [68/121] histogram-generic-cluster_n10000000_tpb2048_bins6400_blocks64: OK (1 kernel launches, 3 s, report 5.4 MB)
+[2026-10-09 00:56:44] [69/121] histogram-generic-cluster_n10000000_tpb4096_bins6400_blocks64: profiling
+[2026-10-09 00:56:59] [69/121] histogram-generic-cluster_n10000000_tpb4096_bins6400_blocks64: OK (1 kernel launches, 3 s, report 7.4 MB)
+[2026-10-09 00:56:59] [70/121] histogram-generic-cluster_n10000000_tpb8192_bins6400_blocks64: profiling
+[2026-10-09 00:57:15] [70/121] histogram-generic-cluster_n10000000_tpb8192_bins6400_blocks64: OK (1 kernel launches, 4 s, report 9.3 MB)
+[2026-10-09 00:57:15] histogram: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/histogram
+[2026-10-09 00:57:15] ===== pathfinder: 15 configuration(s) =====
+[2026-10-09 00:57:15] [71/121] pathfinder_rows1024_ph1: profiling
+[2026-10-09 00:59:17] [71/121] pathfinder_rows1024_ph1: OK (100 kernel launches, 108 s, report 118.8 MB)
+[2026-10-09 00:59:17] [72/121] pathfinder_rows1024_ph2: profiling
+[2026-10-09 01:01:18] [72/121] pathfinder_rows1024_ph2: OK (100 kernel launches, 107 s, report 114.8 MB)
+[2026-10-09 01:01:18] [73/121] pathfinder_rows1024_ph4: profiling
+[2026-10-09 01:03:19] [73/121] pathfinder_rows1024_ph4: OK (100 kernel launches, 107 s, report 118.8 MB)
+[2026-10-09 01:03:19] [74/121] pathfinder_rows1024_ph8: profiling
+[2026-10-09 01:05:21] [74/121] pathfinder_rows1024_ph8: OK (100 kernel launches, 108 s, report 117.6 MB)
+[2026-10-09 01:05:21] [75/121] pathfinder-batch_num_grids1_rows8_cols4088: profiling
+[2026-10-09 01:05:36] [75/121] pathfinder-batch_num_grids1_rows8_cols4088: OK (7 kernel launches, 9 s, report 6.9 MB)
+[2026-10-09 01:05:36] [76/121] pathfinder-batch_num_grids2_rows8_cols4088: profiling
+[2026-10-09 01:05:52] [76/121] pathfinder-batch_num_grids2_rows8_cols4088: OK (7 kernel launches, 10 s, report 7.5 MB)
+[2026-10-09 01:05:52] [77/121] pathfinder-batch_num_grids4_rows8_cols4088: profiling
+[2026-10-09 01:06:08] [77/121] pathfinder-batch_num_grids4_rows8_cols4088: OK (7 kernel launches, 10 s, report 8.3 MB)
+[2026-10-09 01:06:08] [78/121] pathfinder-batch_num_grids8_rows8_cols4088: profiling
+[2026-10-09 01:06:23] [78/121] pathfinder-batch_num_grids8_rows8_cols4088: OK (7 kernel launches, 9 s, report 7.9 MB)
+[2026-10-09 01:06:24] [79/121] pathfinder-grid_rows1024: profiling
+[2026-10-09 01:06:39] [79/121] pathfinder-grid_rows1024: OK (1 kernel launches, 4 s, report 4.9 MB)
+[2026-10-09 01:06:39] [80/121] pathfinder-cluster_cluster2_rows1024: profiling
+[2026-10-09 01:06:55] [80/121] pathfinder-cluster_cluster2_rows1024: WRONG (1 kernel launches, 4 s, report 5.3 MB)
+[2026-10-09 01:06:55] [81/121] pathfinder-cluster_cluster4_rows1024: profiling
+[2026-10-09 01:07:11] [81/121] pathfinder-cluster_cluster4_rows1024: WRONG (1 kernel launches, 4 s, report 5.5 MB)
+[2026-10-09 01:07:11] [82/121] pathfinder-cluster_cluster8_rows1024: profiling
+[2026-10-09 01:07:26] [82/121] pathfinder-cluster_cluster8_rows1024: WRONG (1 kernel launches, 4 s, report 5.5 MB)
+[2026-10-09 01:07:26] [83/121] pathfinder-batch-cluster_cluster2_num_grids4_rows8_cols4096: profiling
+[2026-10-09 01:07:42] [83/121] pathfinder-batch-cluster_cluster2_num_grids4_rows8_cols4096: OK (1 kernel launches, 4 s, report 1.3 MB)
+[2026-10-09 01:07:42] [84/121] pathfinder-batch-cluster_cluster4_num_grids4_rows8_cols4096: profiling
+[2026-10-09 01:07:58] [84/121] pathfinder-batch-cluster_cluster4_num_grids4_rows8_cols4096: FAIL (1 kernel launches, 4 s, report 1.9 MB)
+[2026-10-09 01:07:58] [85/121] pathfinder-batch-cluster_cluster8_num_grids4_rows8_cols4096: profiling
+[2026-10-09 01:08:14] [85/121] pathfinder-batch-cluster_cluster8_num_grids4_rows8_cols4096: FAIL (1 kernel launches, 3 s, report 1.2 MB)
+[2026-10-09 01:08:14] pathfinder: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/pathfinder
+[2026-10-09 01:08:14] ===== fft: 36 configuration(s) =====
+[2026-10-09 01:08:14] [86/121] fft_size16: profiling
+[2026-10-09 01:08:30] [86/121] fft_size16: OK (1 kernel launches, 4 s, report 1.8 MB)
+[2026-10-09 01:08:30] [87/121] fft_size256: profiling
+[2026-10-09 01:08:46] [87/121] fft_size256: OK (1 kernel launches, 4 s, report 1.9 MB)
+[2026-10-09 01:08:46] [88/121] fft_size1024: profiling
+[2026-10-09 01:09:01] [88/121] fft_size1024: OK (1 kernel launches, 3 s, report 1.4 MB)
+[2026-10-09 01:09:02] [89/121] fft_size4096: profiling
+[2026-10-09 01:09:17] [89/121] fft_size4096: OK (3 kernel launches, 5 s, report 4.1 MB)
+[2026-10-09 01:09:17] [90/121] fft_size16384: profiling
+[2026-10-09 01:09:33] [90/121] fft_size16384: OK (5 kernel launches, 8 s, report 6.5 MB)
+[2026-10-09 01:09:33] [91/121] fft_size65536: profiling
+[2026-10-09 01:09:49] [91/121] fft_size65536: OK (7 kernel launches, 11 s, report 9.4 MB)
+[2026-10-09 01:09:49] [92/121] fft-cluster_size16_cluster1: profiling
+[2026-10-09 01:10:05] [92/121] fft-cluster_size16_cluster1: OK (1 kernel launches, 3 s, report 1.4 MB)
+[2026-10-09 01:10:05] [93/121] fft-cluster_size16_cluster2: profiling
+[2026-10-09 01:10:20] [93/121] fft-cluster_size16_cluster2: OK (1 kernel launches, 3 s, report 1.4 MB)
+[2026-10-09 01:10:20] [94/121] fft-cluster_size16_cluster4: profiling
+[2026-10-09 01:10:36] [94/121] fft-cluster_size16_cluster4: OK (1 kernel launches, 4 s, report 1.4 MB)
+[2026-10-09 01:10:36] [95/121] fft-cluster_size16_cluster8: profiling
+[2026-10-09 01:10:52] [95/121] fft-cluster_size16_cluster8: OK (1 kernel launches, 4 s, report 2.1 MB)
+[2026-10-09 01:10:52] [96/121] fft-cluster_size256_cluster1: profiling
+[2026-10-09 01:11:08] [96/121] fft-cluster_size256_cluster1: OK (1 kernel launches, 4 s, report 1.4 MB)
+[2026-10-09 01:11:08] [97/121] fft-cluster_size256_cluster2: profiling
+[2026-10-09 01:11:23] [97/121] fft-cluster_size256_cluster2: OK (1 kernel launches, 3 s, report 1.4 MB)
+[2026-10-09 01:11:24] [98/121] fft-cluster_size256_cluster4: profiling
+[2026-10-09 01:11:39] [98/121] fft-cluster_size256_cluster4: OK (1 kernel launches, 4 s, report 2.0 MB)
+[2026-10-09 01:11:39] [99/121] fft-cluster_size256_cluster8: profiling
+[2026-10-09 01:11:55] [99/121] fft-cluster_size256_cluster8: OK (1 kernel launches, 4 s, report 2.0 MB)
+[2026-10-09 01:11:55] [100/121] fft-cluster_size1024_cluster1: profiling
+[2026-10-09 01:12:11] [100/121] fft-cluster_size1024_cluster1: OK (1 kernel launches, 3 s, report 1.4 MB)
+[2026-10-09 01:12:11] [101/121] fft-cluster_size1024_cluster2: profiling
+[2026-10-09 01:12:26] [101/121] fft-cluster_size1024_cluster2: OK (1 kernel launches, 4 s, report 2.0 MB)
+[2026-10-09 01:12:26] [102/121] fft-cluster_size1024_cluster4: profiling
+[2026-10-09 01:12:42] [102/121] fft-cluster_size1024_cluster4: OK (1 kernel launches, 4 s, report 2.0 MB)
+[2026-10-09 01:12:42] [103/121] fft-cluster_size1024_cluster8: profiling
+[2026-10-09 01:12:58] [103/121] fft-cluster_size1024_cluster8: OK (1 kernel launches, 4 s, report 1.5 MB)
+[2026-10-09 01:12:58] [104/121] fft-cluster_size4096_cluster1: profiling
+[2026-10-09 01:13:13] [104/121] fft-cluster_size4096_cluster1: OK (1 kernel launches, 3 s, report 1.5 MB)
+[2026-10-09 01:13:14] [105/121] fft-cluster_size4096_cluster2: profiling
+[2026-10-09 01:13:29] [105/121] fft-cluster_size4096_cluster2: OK (1 kernel launches, 4 s, report 3.7 MB)
+[2026-10-09 01:13:29] [106/121] fft-cluster_size4096_cluster4: profiling
+[2026-10-09 01:13:45] [106/121] fft-cluster_size4096_cluster4: OK (1 kernel launches, 4 s, report 2.1 MB)
+[2026-10-09 01:13:45] [107/121] fft-cluster_size4096_cluster8: profiling
+[2026-10-09 01:14:01] [107/121] fft-cluster_size4096_cluster8: OK (1 kernel launches, 4 s, report 1.5 MB)
+[2026-10-09 01:14:01] [108/121] fft-cluster_size16384_cluster1: profiling
+[2026-10-09 01:14:16] [108/121] fft-cluster_size16384_cluster1: OK (3 kernel launches, 6 s, report 3.9 MB)
+[2026-10-09 01:14:16] [109/121] fft-cluster_size16384_cluster2: profiling
+[2026-10-09 01:14:32] [109/121] fft-cluster_size16384_cluster2: OK (2 kernel launches, 5 s, report 3.3 MB)
+[2026-10-09 01:14:32] [110/121] fft-cluster_size16384_cluster4: profiling
+[2026-10-09 01:14:48] [110/121] fft-cluster_size16384_cluster4: OK (1 kernel launches, 4 s, report 3.8 MB)
+[2026-10-09 01:14:48] [111/121] fft-cluster_size16384_cluster8: profiling
+[2026-10-09 01:15:04] [111/121] fft-cluster_size16384_cluster8: OK (1 kernel launches, 4 s, report 3.9 MB)
+[2026-10-09 01:15:04] [112/121] fft-cluster_size65536_cluster1: profiling
+[2026-10-09 01:15:19] [112/121] fft-cluster_size65536_cluster1: WRONG (5 kernel launches, 8 s, report 7.1 MB)
+[2026-10-09 01:15:19] [113/121] fft-cluster_size65536_cluster2: profiling
+[2026-10-09 01:15:35] [113/121] fft-cluster_size65536_cluster2: WRONG (4 kernel launches, 8 s, report 6.1 MB)
+[2026-10-09 01:15:35] [114/121] fft-cluster_size65536_cluster4: profiling
+[2026-10-09 01:15:51] [114/121] fft-cluster_size65536_cluster4: WRONG (3 kernel launches, 6 s, report 6.6 MB)
+[2026-10-09 01:15:51] [115/121] fft-cluster_size65536_cluster8: profiling
+[2026-10-09 01:16:06] [115/121] fft-cluster_size65536_cluster8: WRONG (2 kernel launches, 5 s, report 5.4 MB)
+[2026-10-09 01:16:07] [116/121] fft-generic-cluster_size16: profiling
+[2026-10-09 01:16:22] [116/121] fft-generic-cluster_size16: OK (1 kernel launches, 4 s, report 2.0 MB)
+[2026-10-09 01:16:22] [117/121] fft-generic-cluster_size256: profiling
+[2026-10-09 01:16:38] [117/121] fft-generic-cluster_size256: OK (1 kernel launches, 4 s, report 1.3 MB)
+[2026-10-09 01:16:38] [118/121] fft-generic-cluster_size1024: profiling
+[2026-10-09 01:16:54] [118/121] fft-generic-cluster_size1024: OK (1 kernel launches, 4 s, report 1.3 MB)
+[2026-10-09 01:16:54] [119/121] fft-generic-cluster_size4096: profiling
+[2026-10-09 01:17:09] [119/121] fft-generic-cluster_size4096: OK (1 kernel launches, 3 s, report 2.0 MB)
+[2026-10-09 01:17:09] [120/121] fft-generic-cluster_size16384: profiling
+[2026-10-09 01:17:25] [120/121] fft-generic-cluster_size16384: FAIL (1 kernel launches, 3 s, report 1.0 MB)
+[2026-10-09 01:17:25] [121/121] fft-generic-cluster_size65536: profiling
+[2026-10-09 01:17:41] [121/121] fft-generic-cluster_size65536: FAIL (1 kernel launches, 3 s, report 1.0 MB)
+[2026-10-09 01:17:41] fft: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/fft
+[2026-10-09 02:10:55] ===== 121 configurations (level=default) -> /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep =====
+[2026-10-09 02:10:55] connecting to jeevan@10.10.68.102 (a password prompt may appear once) ...
+[2026-10-09 02:11:00] host jeevan@10.10.68.102: GPU [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+[2026-10-09 02:11:00] build dir /home/jeevan/cuda/btp_apps/Application Codes/build; job dir /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs
+[2026-10-09 02:11:00] 121 configuration(s) already finished earlier will be skipped
+[2026-10-09 02:11:00] ===== mm: 24 configuration(s) =====
+[2026-10-09 02:11:00] [1/121] mm_N1024_tile32_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [2/121] mm_N1024_tile32_block32: already done (OK), skipped
+[2026-10-09 02:11:00] [3/121] mm_N1024_tile64_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [4/121] mm_N1024_tile64_block32: already done (OK), skipped
+[2026-10-09 02:11:00] [5/121] mm_N1024_tile128_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [6/121] mm_N1024_tile128_block32: already done (OK), skipped
+[2026-10-09 02:11:00] [7/121] mm_N2048_tile32_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [8/121] mm_N2048_tile32_block32: already done (OK), skipped
+[2026-10-09 02:11:00] [9/121] mm_N2048_tile64_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [10/121] mm_N2048_tile64_block32: already done (OK), skipped
+[2026-10-09 02:11:00] [11/121] mm_N2048_tile128_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [12/121] mm_N2048_tile128_block32: already done (OK), skipped
+[2026-10-09 02:11:00] [13/121] mm_N4096_tile32_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [14/121] mm_N4096_tile32_block32: already done (OK), skipped
+[2026-10-09 02:11:00] [15/121] mm_N4096_tile64_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [16/121] mm_N4096_tile64_block32: already done (OK), skipped
+[2026-10-09 02:11:00] [17/121] mm_N4096_tile128_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [18/121] mm_N4096_tile128_block32: already done (OK), skipped
+[2026-10-09 02:11:00] [19/121] mm_N8192_tile32_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [20/121] mm_N8192_tile32_block32: already done (OK), skipped
+[2026-10-09 02:11:00] [21/121] mm_N8192_tile64_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [22/121] mm_N8192_tile64_block32: already done (OK), skipped
+[2026-10-09 02:11:00] [23/121] mm_N8192_tile128_block16: already done (OK), skipped
+[2026-10-09 02:11:00] [24/121] mm_N8192_tile128_block32: already done (OK), skipped
+[2026-10-09 02:11:00] mm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/mm
+[2026-10-09 02:11:00] ===== atm: 28 configuration(s) =====
+[2026-10-09 02:11:00] [25/121] atm_modeglobal_tb1_backoff0_accounts1024_tpb1024_tx131072: already done (TIMEOUT), skipped
+[2026-10-09 02:11:00] [26/121] atm_modeglobal_tb1_backoff1_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [27/121] atm_modeglobal_tb2_backoff0_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [28/121] atm_modeglobal_tb2_backoff1_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [29/121] atm_modeglobal_tb4_backoff0_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [30/121] atm_modeglobal_tb4_backoff1_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [31/121] atm_modeglobal_tb8_backoff0_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [32/121] atm_modeglobal_tb8_backoff1_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [33/121] atm_modeglobal_tb16_backoff0_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [34/121] atm_modeglobal_tb16_backoff1_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [35/121] atm_modeshared_tb1_backoff0_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [36/121] atm_modeshared_tb1_backoff1_accounts1024_tpb1024_tx131072: already done (TIMEOUT), skipped
+[2026-10-09 02:11:00] [37/121] atm_modecluster-centralized_tb1_backoff0_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [38/121] atm_modecluster-centralized_tb1_backoff1_accounts1024_tpb1024_tx131072: already done (TIMEOUT), skipped
+[2026-10-09 02:11:00] [39/121] atm_modecluster-centralized_tb2_backoff0_accounts1024_tpb1024_tx131072: already done (TIMEOUT), skipped
+[2026-10-09 02:11:00] [40/121] atm_modecluster-centralized_tb2_backoff1_accounts1024_tpb1024_tx131072: already done (TIMEOUT), skipped
+[2026-10-09 02:11:00] [41/121] atm_modecluster-centralized_tb4_backoff0_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [42/121] atm_modecluster-centralized_tb4_backoff1_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [43/121] atm_modecluster-centralized_tb8_backoff0_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [44/121] atm_modecluster-centralized_tb8_backoff1_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [45/121] atm_modecluster-distributed_tb1_backoff0_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [46/121] atm_modecluster-distributed_tb1_backoff1_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [47/121] atm_modecluster-distributed_tb2_backoff0_accounts1024_tpb1024_tx131072: already done (TIMEOUT), skipped
+[2026-10-09 02:11:00] [48/121] atm_modecluster-distributed_tb2_backoff1_accounts1024_tpb1024_tx131072: already done (TIMEOUT), skipped
+[2026-10-09 02:11:00] [49/121] atm_modecluster-distributed_tb4_backoff0_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [50/121] atm_modecluster-distributed_tb4_backoff1_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [51/121] atm_modecluster-distributed_tb8_backoff0_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] [52/121] atm_modecluster-distributed_tb8_backoff1_accounts1024_tpb1024_tx131072: already done (OK), skipped
+[2026-10-09 02:11:00] atm: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/atm
+[2026-10-09 02:11:00] ===== histogram: 18 configuration(s) =====
+[2026-10-09 02:11:00] [53/121] histogram_n100000_bins6400_blocks64_tpb1024: already done (OK), skipped
+[2026-10-09 02:11:00] [54/121] histogram_n10000000_bins6400_blocks64_tpb1024: already done (OK), skipped
+[2026-10-09 02:11:00] [55/121] histogram-cluster_n100000_cluster1_bins6400_blocks64_tpb1024: already done (OK), skipped
+[2026-10-09 02:11:00] [56/121] histogram-cluster_n100000_cluster2_bins6400_blocks64_tpb1024: already done (OK), skipped
+[2026-10-09 02:11:00] [57/121] histogram-cluster_n100000_cluster4_bins6400_blocks64_tpb1024: already done (OK), skipped
+[2026-10-09 02:11:00] [58/121] histogram-cluster_n100000_cluster8_bins6400_blocks64_tpb1024: already done (OK), skipped
+[2026-10-09 02:11:00] [59/121] histogram-cluster_n10000000_cluster1_bins6400_blocks64_tpb1024: already done (OK), skipped
+[2026-10-09 02:11:00] [60/121] histogram-cluster_n10000000_cluster2_bins6400_blocks64_tpb1024: already done (OK), skipped
+[2026-10-09 02:11:00] [61/121] histogram-cluster_n10000000_cluster4_bins6400_blocks64_tpb1024: already done (OK), skipped
+[2026-10-09 02:11:00] [62/121] histogram-cluster_n10000000_cluster8_bins6400_blocks64_tpb1024: already done (OK), skipped
+[2026-10-09 02:11:00] [63/121] histogram-generic-cluster_n100000_tpb1024_bins6400_blocks64: already done (OK), skipped
+[2026-10-09 02:11:00] [64/121] histogram-generic-cluster_n100000_tpb2048_bins6400_blocks64: already done (OK), skipped
+[2026-10-09 02:11:00] [65/121] histogram-generic-cluster_n100000_tpb4096_bins6400_blocks64: already done (OK), skipped
+[2026-10-09 02:11:00] [66/121] histogram-generic-cluster_n100000_tpb8192_bins6400_blocks64: already done (OK), skipped
+[2026-10-09 02:11:00] [67/121] histogram-generic-cluster_n10000000_tpb1024_bins6400_blocks64: already done (OK), skipped
+[2026-10-09 02:11:00] [68/121] histogram-generic-cluster_n10000000_tpb2048_bins6400_blocks64: already done (OK), skipped
+[2026-10-09 02:11:00] [69/121] histogram-generic-cluster_n10000000_tpb4096_bins6400_blocks64: already done (OK), skipped
+[2026-10-09 02:11:00] [70/121] histogram-generic-cluster_n10000000_tpb8192_bins6400_blocks64: already done (OK), skipped
+[2026-10-09 02:11:01] histogram: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/histogram
+[2026-10-09 02:11:01] ===== pathfinder: 15 configuration(s) =====
+[2026-10-09 02:11:01] [71/121] pathfinder_rows1024_ph1: already done (OK), skipped
+[2026-10-09 02:11:01] [72/121] pathfinder_rows1024_ph2: already done (OK), skipped
+[2026-10-09 02:11:01] [73/121] pathfinder_rows1024_ph4: already done (OK), skipped
+[2026-10-09 02:11:01] [74/121] pathfinder_rows1024_ph8: already done (OK), skipped
+[2026-10-09 02:11:01] [75/121] pathfinder-batch_num_grids1_rows8_cols4088: already done (OK), skipped
+[2026-10-09 02:11:01] [76/121] pathfinder-batch_num_grids2_rows8_cols4088: already done (OK), skipped
+[2026-10-09 02:11:01] [77/121] pathfinder-batch_num_grids4_rows8_cols4088: already done (OK), skipped
+[2026-10-09 02:11:01] [78/121] pathfinder-batch_num_grids8_rows8_cols4088: already done (OK), skipped
+[2026-10-09 02:11:01] [79/121] pathfinder-grid_rows1024: already done (OK), skipped
+[2026-10-09 02:11:01] [80/121] pathfinder-cluster_cluster2_rows1024: already done (WRONG), skipped
+[2026-10-09 02:11:01] [81/121] pathfinder-cluster_cluster4_rows1024: already done (WRONG), skipped
+[2026-10-09 02:11:01] [82/121] pathfinder-cluster_cluster8_rows1024: already done (WRONG), skipped
+[2026-10-09 02:11:01] [83/121] pathfinder-batch-cluster_cluster2_num_grids4_rows8_cols4096: already done (OK), skipped
+[2026-10-09 02:11:01] [84/121] pathfinder-batch-cluster_cluster4_num_grids4_rows8_cols4096: already done (FAIL), skipped
+[2026-10-09 02:11:01] [85/121] pathfinder-batch-cluster_cluster8_num_grids4_rows8_cols4096: already done (FAIL), skipped
+[2026-10-09 02:11:02] pathfinder: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/pathfinder
+[2026-10-09 02:11:02] ===== fft: 36 configuration(s) =====
+[2026-10-09 02:11:02] [86/121] fft_size16: already done (OK), skipped
+[2026-10-09 02:11:02] [87/121] fft_size256: already done (OK), skipped
+[2026-10-09 02:11:02] [88/121] fft_size1024: already done (OK), skipped
+[2026-10-09 02:11:02] [89/121] fft_size4096: already done (OK), skipped
+[2026-10-09 02:11:02] [90/121] fft_size16384: already done (OK), skipped
+[2026-10-09 02:11:02] [91/121] fft_size65536: already done (OK), skipped
+[2026-10-09 02:11:02] [92/121] fft-cluster_size16_cluster1: already done (OK), skipped
+[2026-10-09 02:11:02] [93/121] fft-cluster_size16_cluster2: already done (OK), skipped
+[2026-10-09 02:11:02] [94/121] fft-cluster_size16_cluster4: already done (OK), skipped
+[2026-10-09 02:11:02] [95/121] fft-cluster_size16_cluster8: already done (OK), skipped
+[2026-10-09 02:11:02] [96/121] fft-cluster_size256_cluster1: already done (OK), skipped
+[2026-10-09 02:11:02] [97/121] fft-cluster_size256_cluster2: already done (OK), skipped
+[2026-10-09 02:11:02] [98/121] fft-cluster_size256_cluster4: already done (OK), skipped
+[2026-10-09 02:11:02] [99/121] fft-cluster_size256_cluster8: already done (OK), skipped
+[2026-10-09 02:11:02] [100/121] fft-cluster_size1024_cluster1: already done (OK), skipped
+[2026-10-09 02:11:02] [101/121] fft-cluster_size1024_cluster2: already done (OK), skipped
+[2026-10-09 02:11:02] [102/121] fft-cluster_size1024_cluster4: already done (OK), skipped
+[2026-10-09 02:11:02] [103/121] fft-cluster_size1024_cluster8: already done (OK), skipped
+[2026-10-09 02:11:02] [104/121] fft-cluster_size4096_cluster1: already done (OK), skipped
+[2026-10-09 02:11:02] [105/121] fft-cluster_size4096_cluster2: already done (OK), skipped
+[2026-10-09 02:11:02] [106/121] fft-cluster_size4096_cluster4: already done (OK), skipped
+[2026-10-09 02:11:02] [107/121] fft-cluster_size4096_cluster8: already done (OK), skipped
+[2026-10-09 02:11:02] [108/121] fft-cluster_size16384_cluster1: already done (OK), skipped
+[2026-10-09 02:11:02] [109/121] fft-cluster_size16384_cluster2: already done (OK), skipped
+[2026-10-09 02:11:02] [110/121] fft-cluster_size16384_cluster4: already done (OK), skipped
+[2026-10-09 02:11:02] [111/121] fft-cluster_size16384_cluster8: already done (OK), skipped
+[2026-10-09 02:11:02] [112/121] fft-cluster_size65536_cluster1: already done (WRONG), skipped
+[2026-10-09 02:11:02] [113/121] fft-cluster_size65536_cluster2: already done (WRONG), skipped
+[2026-10-09 02:11:02] [114/121] fft-cluster_size65536_cluster4: already done (WRONG), skipped
+[2026-10-09 02:11:02] [115/121] fft-cluster_size65536_cluster8: already done (WRONG), skipped
+[2026-10-09 02:11:02] [116/121] fft-generic-cluster_size16: already done (OK), skipped
+[2026-10-09 02:11:02] [117/121] fft-generic-cluster_size256: already done (OK), skipped
+[2026-10-09 02:11:02] [118/121] fft-generic-cluster_size1024: already done (OK), skipped
+[2026-10-09 02:11:02] [119/121] fft-generic-cluster_size4096: already done (OK), skipped
+[2026-10-09 02:11:02] [120/121] fft-generic-cluster_size16384: already done (FAIL), skipped
+[2026-10-09 02:11:02] [121/121] fft-generic-cluster_size65536: already done (FAIL), skipped
+[2026-10-09 02:11:02] fft: analysis written to /Users/jeeban_jyoti_patra/Desktop/Study/BTP Cuda/Application Codes/NCU_all_sweep/fft

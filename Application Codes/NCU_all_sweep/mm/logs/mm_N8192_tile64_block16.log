@@ -1,0 +1,41 @@
+# config   : mm_N8192_tile64_block16
+# command  : cd '/home/jeevan/cuda/btp_apps/Application Codes/build/mm' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 3600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/mm_N8192_tile64_block16/report' --target-processes all --set full '/home/jeevan/cuda/btp_apps/Application Codes/build/mm/mm.bin' 8192 64 16
+# host     : jeevan@10.10.68.102
+# gpu      : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# collected: 2026-10-05 19:59:54
+
+## host: JB   started: 2026-10-05 19:46:56
+## GPU before profiling:
+## index, name, utilization.gpu [%], memory.used [MiB], memory.total [MiB]
+## 1, NVIDIA RTX PRO 4000 Blackwell, 0 %, 76 MiB, 24467 MiB
+
+==PROF== Connected to process 429426 (/home/jeevan/cuda/btp_apps/Application Codes/build/mm/mm.bin)
+==PROF== Profiling "matmul_global_naive" - 0: 0%
+==WARNING== Launching the workload is taking more time than expected. If this continues to hang, terminate the profile and re-try by profiling the range of all related launches using '--replay-mode range'. See https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#replay for more details.
+....50%....100% - 49 passes
+==PROF== Profiling "matmul_global" - 1: 0%....50%....100% - 45 passes
+==PROF== Profiling "matmul_baseline" - 2: 0%....50%....100% - 45 passes
+==PROF== Profiling "matmul_dsm_pull" - 3: 0%....50%....100% - 49 passes
+==PROF== Profiling "matmul_dsm_push" - 4: 0%....50%....100% - 47 passes
+Configuration: N=8192, TILE_SIZE=64, BLOCK_SIZE=16x16, TILE_K=32
+Memory: 0.75 GB
+GPU: NVIDIA RTX PRO 4000 Blackwell (SM 12.0)
+  N=8192, TILE_SIZE=64, BLOCK_SIZE=16, TILE_K=32
+Running Global naive (1×1/thread)
+  307513.5312 ms, 3.58 GFLOPS
+
+Running Global coarsened (64×64 tiles, 4×4/thread)
+  127749.1797 ms, 8.61 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+
+Running BASELINE (shared memory, 64×64 tiles, 4×4/thread)
+  49988.5469 ms, 22.00 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+
+Running DSM PULL (64×64 tiles, 2×2 cluster)...
+  150334.8750 ms, 7.31 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+
+Running DSM PUSH (64×64 tiles, 2×2 cluster)...
+  62341.9102 ms, 17.64 GFLOPS	vs. GLOBAL NAIVE	max_diff: 0  mean_diff: 0  ✓ OK
+==PROF== Disconnected from process 429426
+==PROF== Report: /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/mm_N8192_tile64_block16/report.ncu-rep
+
+# exit code: 0   profile time: 700 s   status: OK

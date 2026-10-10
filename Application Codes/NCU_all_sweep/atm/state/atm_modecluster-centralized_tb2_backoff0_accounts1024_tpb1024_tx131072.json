@@ -1,0 +1,27 @@
+{
+ "tag": "atm_modecluster-centralized_tb2_backoff0_accounts1024_tpb1024_tx131072",
+ "app": "atm",
+ "variant": "atm",
+ "params": {
+  "mode": "cluster-centralized",
+  "tb": 2,
+  "backoff": 0,
+  "accounts": 1024,
+  "tpb": 1024,
+  "tx": 131072
+ },
+ "status": "TIMEOUT",
+ "exit_code": 124,
+ "profile_s": 300,
+ "report_bytes": null,
+ "report": "",
+ "csv": false,
+ "launches": 0,
+ "kernels": "",
+ "fingerprint": "2ec10d4c7ae33dd6",
+ "gpu": "[1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84",
+ "host": "jeevan@10.10.68.102",
+ "command": "cd '/home/jeevan/cuda/btp_apps/Application Codes/build/atm' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 300 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/atm_modecluster-centralized_tb2_backoff0_accounts1024_tpb1024_tx131072/report' --target-processes all --set full --launch-count 100 '/home/jeevan/cuda/btp_apps/Application Codes/build/atm/atm-90.bin' --mode cluster-centralized --total-thread-blocks 2 --total-accounts 1024 --threads-per-block 1024 --total-transactions 131072 --cluster-dim-x 2",
+ "note": "",
+ "finished": "2026-10-09T00:34:50"
+}

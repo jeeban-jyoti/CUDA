@@ -1,0 +1,155 @@
+{
+  "name": "svr C=30 | top10 rates",
+  "select_by": "guarded",
+  "include_cluster1": false,
+  "n_train": 85,
+  "apps": [
+    "atm",
+    "fft",
+    "histogram",
+    "mm",
+    "pathfinder"
+  ],
+  "families": [
+    "atm:global->cluster_centralized",
+    "atm:global->cluster_distributed",
+    "fft:relaunch->KERNAL_CLUSTER",
+    "fft:relaunch->generic_cluster",
+    "histogram:Hist_kernel->clusterHistkernel",
+    "histogram:Hist_kernel->generic_cluster",
+    "mm:baseline->dsm_pull",
+    "mm:baseline->dsm_push",
+    "pathfinder:batch->batch_cluster"
+  ],
+  "metrics_used": [
+    "derived__smsp__inst_executed_op_branch_pct",
+    "gcc__average_cache_request_hit_rate.pct",
+    "l1tex__t_output_wavefronts_pipe_lsu_mem_global_op_ld.sum.pct_of_peak_sustained_elapsed",
+    "launch__stack_size",
+    "lts__d_atomic_input_cycles_active.max.pct_of_peak_sustained_elapsed",
+    "sm__memory_throughput_internal_activity.sum.pct_of_peak_sustained_elapsed",
+    "sm__pipe_alu_cycles_active.avg.pct_of_peak_sustained_elapsed",
+    "sm__pipe_fmaheavy_subpipe_alulite_cycles_active.sum.pct_of_peak_sustained_elapsed",
+    "sm__warps_active.avg.per_cycle_active",
+    "smsp__warps_active.avg.per_cycle_active"
+  ],
+  "design_used": [
+    "cluster_size",
+    "dsm_centralized",
+    "dsm_generic_large_block",
+    "dsm_remote_atomic",
+    "dsm_remote_read",
+    "dsm_remote_write",
+    "log2_cluster_size"
+  ],
+  "train_ranges": {
+    "derived__smsp__inst_executed_op_branch_pct": [
+      0.01,
+      0.34
+    ],
+    "gcc__average_cache_request_hit_rate.pct": [
+      88.26,
+      99.81
+    ],
+    "l1tex__t_output_wavefronts_pipe_lsu_mem_global_op_ld.sum.pct_of_peak_sustained_elapsed": [
+      0.0,
+      3.32
+    ],
+    "launch__stack_size": [
+      1024.0,
+      1760.0
+    ],
+    "lts__d_atomic_input_cycles_active.max.pct_of_peak_sustained_elapsed": [
+      0.0,
+      33.47
+    ],
+    "sm__memory_throughput_internal_activity.sum.pct_of_peak_sustained_elapsed": [
+      0.0,
+      1.43
+    ],
+    "sm__pipe_alu_cycles_active.avg.pct_of_peak_sustained_elapsed": [
+      0.01,
+      7.06
+    ],
+    "sm__pipe_fmaheavy_subpipe_alulite_cycles_active.sum.pct_of_peak_sustained_elapsed": [
+      0.01,
+      4.78
+    ],
+    "sm__warps_active.avg.per_cycle_active": [
+      1.0,
+      32.06
+    ],
+    "smsp__warps_active.avg.per_cycle_active": [
+      1.0,
+      8.04
+    ],
+    "cluster_size": [
+      2.0,
+      8.0
+    ],
+    "dsm_centralized": [
+      0.0,
+      1.0
+    ],
+    "dsm_generic_large_block": [
+      0.0,
+      1.0
+    ],
+    "dsm_remote_atomic": [
+      0.0,
+      1.0
+    ],
+    "dsm_remote_read": [
+      0.0,
+      1.0
+    ],
+    "dsm_remote_write": [
+      0.0,
+      1.0
+    ],
+    "log2_cluster_size": [
+      1.0,
+      3.0
+    ]
+  },
+  "target_range": [
+    -5.539126350056851,
+    0.5273661993817013
+  ],
+  "cv_scores": {
+    "baseline": {
+      "R2_log2": 0.583587245510893,
+      "MAE_log2": 0.5072320484581335,
+      "RMSE_log2": 0.9416362863252314,
+      "typical_factor_error": 1.0841260249225328,
+      "median_abs_pct_err": 8.412602492253296,
+      "spearman_rank": 0.7549284489461263,
+      "direction_acc": 0.9529411764705882,
+      "balanced_direction_acc": 0.8866666666666667,
+      "within_25pct": 0.6823529411764706,
+      "within_2x": 0.8235294117647058
+    },
+    "app": {
+      "R2_log2": -0.3666490936347382,
+      "MAE_log2": 1.439896756061852,
+      "RMSE_log2": 1.705884735477741,
+      "typical_factor_error": 2.4755750564181724,
+      "median_abs_pct_err": 79.29225660319197,
+      "spearman_rank": -0.2938635919484073,
+      "direction_acc": 0.8705882352941177,
+      "balanced_direction_acc": 0.49333333333333335,
+      "within_25pct": 0.03529411764705882,
+      "within_2x": 0.38823529411764707
+    }
+  },
+  "cv_descriptions": {
+    "app": "leave-one-APP-out (brand-new kernel)",
+    "baseline": "leave-one-BASELINE-run-out (known kernel, new configuration)"
+  },
+  "versions": {
+    "python": "3.14.4",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6"
+  }
+}

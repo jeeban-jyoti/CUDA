@@ -1,0 +1,24 @@
+{
+ "tag": "mm_N1024_tile128_block32",
+ "app": "mm",
+ "variant": "mm",
+ "params": {
+  "N": 1024,
+  "tile": 128,
+  "block": 32
+ },
+ "status": "OK",
+ "exit_code": 0,
+ "profile_s": 9,
+ "report_bytes": 35748383,
+ "report": "",
+ "csv": true,
+ "launches": 5,
+ "kernels": "matmul_baseline;matmul_dsm_pull;matmul_dsm_push;matmul_global;matmul_global_naive",
+ "fingerprint": "228d31e6423ce81a",
+ "gpu": "[1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84",
+ "host": "jeevan@10.10.68.102",
+ "command": "cd '/home/jeevan/cuda/btp_apps/Application Codes/build/mm' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 3600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/mm_N1024_tile128_block32/report' --target-processes all --set full '/home/jeevan/cuda/btp_apps/Application Codes/build/mm/mm.bin' 1024 128 32",
+ "note": "",
+ "finished": "2026-10-05T18:43:26"
+}

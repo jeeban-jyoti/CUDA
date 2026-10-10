@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+histogram,histogram,Hist_kernel,n=100000 bins=6400,1,histogram_n100000_bins6400_blocks64_tpb1024,n=100000 bins=6400 blocks=64 tpb=1024,0.00515200,0.00515200,1.0000,
+histogram,histogram,Hist_kernel,n=10000000 bins=6400,1,histogram_n10000000_bins6400_blocks64_tpb1024,n=10000000 bins=6400 blocks=64 tpb=1024,0.07510400,0.07510400,1.0000,
+histogram,histogram-cluster,clusterHistkernel,n=100000 bins=6400,4,histogram-cluster_n100000_cluster1_bins6400_blocks64_tpb1024,n=100000 cluster=1 bins=6400 blocks=64 tpb=1024,0.00563200,0.02480000,4.4034,
+histogram,histogram-cluster,clusterHistkernel,n=10000000 bins=6400,4,histogram-cluster_n10000000_cluster1_bins6400_blocks64_tpb1024,n=10000000 cluster=1 bins=6400 blocks=64 tpb=1024,0.08380800,2.49766400,29.8022,
+histogram,histogram-generic-cluster,Hist_kernel,n=100000 bins=6400,4,histogram-generic-cluster_n100000_tpb1024_bins6400_blocks64,n=100000 tpb=1024 bins=6400 blocks=64,0.00774400,0.05148800,6.6488,
+histogram,histogram-generic-cluster,Hist_kernel,n=10000000 bins=6400,4,histogram-generic-cluster_n10000000_tpb1024_bins6400_blocks64,n=10000000 tpb=1024 bins=6400 blocks=64,0.08764800,1.75840000,20.0621,

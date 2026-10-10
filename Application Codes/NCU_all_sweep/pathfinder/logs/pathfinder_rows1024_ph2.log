@@ -1,0 +1,124 @@
+# config   : pathfinder_rows1024_ph2
+# command  : cd '/home/jeevan/cuda/btp_apps/Application Codes/build/pathfinder' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/pathfinder_rows1024_ph2/report' --target-processes all --set full --launch-count 100 '/home/jeevan/cuda/btp_apps/Application Codes/build/pathfinder/pathfinder.bin' --rows=1024 --pyramid_height=2
+# host     : jeevan@10.10.68.102
+# gpu      : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# collected: 2026-10-09 01:01:18
+
+## host: JB   started: 2026-10-09 00:58:12
+## GPU before profiling:
+## index, name, utilization.gpu [%], memory.used [MiB], memory.total [MiB]
+## 1, NVIDIA RTX PRO 4000 Blackwell, 0 %, 46 MiB, 24467 MiB
+
+==PROF== Connected to process 804835 (/home/jeevan/cuda/btp_apps/Application Codes/build/pathfinder/pathfinder.bin)
+==PROF== Profiling "dynproc_kernel" - 0 (1/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 1 (2/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 2 (3/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 3 (4/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 4 (5/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 5 (6/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 6 (7/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 7 (8/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 8 (9/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 9 (10/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 10 (11/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 11 (12/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 12 (13/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 13 (14/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 14 (15/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 15 (16/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 16 (17/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 17 (18/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 18 (19/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 19 (20/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 20 (21/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 21 (22/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 22 (23/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 23 (24/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 24 (25/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 25 (26/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 26 (27/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 27 (28/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 28 (29/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 29 (30/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 30 (31/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 31 (32/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 32 (33/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 33 (34/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 34 (35/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 35 (36/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 36 (37/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 37 (38/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 38 (39/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 39 (40/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 40 (41/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 41 (42/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 42 (43/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 43 (44/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 44 (45/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 45 (46/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 46 (47/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 47 (48/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 48 (49/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 49 (50/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 50 (51/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 51 (52/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 52 (53/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 53 (54/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 54 (55/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 55 (56/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 56 (57/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 57 (58/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 58 (59/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 59 (60/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 60 (61/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 61 (62/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 62 (63/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 63 (64/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 64 (65/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 65 (66/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 66 (67/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 67 (68/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 68 (69/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 69 (70/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 70 (71/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 71 (72/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 72 (73/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 73 (74/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 74 (75/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 75 (76/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 76 (77/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 77 (78/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 78 (79/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 79 (80/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 80 (81/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 81 (82/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 82 (83/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 83 (84/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 84 (85/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 85 (86/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 86 (87/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 87 (88/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 88 (89/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 89 (90/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 90 (91/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 91 (92/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 92 (93/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 93 (94/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 94 (95/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 95 (96/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 96 (97/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 97 (98/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 98 (99/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 99 (100/100): 0%....50%....100% - 41 passes
+pyramidHeight: 2
+gridSize: [65408]
+border:[2]
+blockSize: 1024
+blockGrid:[65]
+targetBlock:[1020]
+Result is Correct
+Exec: 105767.492188
+==PROF== Disconnected from process 804835
+==PROF== Report: /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/pathfinder_rows1024_ph2/report.ncu-rep
+
+# exit code: 0   profile time: 107 s   status: OK

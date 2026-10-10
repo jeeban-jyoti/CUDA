@@ -1,0 +1,22 @@
+{
+ "tag": "fft-generic-cluster_size16384",
+ "app": "fft",
+ "variant": "fft-generic-cluster",
+ "params": {
+  "size": 16384
+ },
+ "status": "FAIL",
+ "exit_code": 9,
+ "profile_s": 3,
+ "report_bytes": 972525,
+ "report": "",
+ "csv": true,
+ "launches": 1,
+ "kernels": "FFT_Kernal_shared_mem_2",
+ "fingerprint": "58239b73b194b993",
+ "gpu": "[1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84",
+ "host": "jeevan@10.10.68.102",
+ "command": "cd '/home/jeevan/cuda/btp_apps/Application Codes/build/fft' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/fft-generic-cluster_size16384/report' --target-processes all --set full --launch-count 100 '/home/jeevan/cuda/btp_apps/Application Codes/build/fft/fft-generic-cluster.bin' --FFT_size=16384",
+ "note": "",
+ "finished": "2026-10-09T01:17:25"
+}

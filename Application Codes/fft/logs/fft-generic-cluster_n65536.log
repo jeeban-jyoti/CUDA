@@ -1,0 +1,13 @@
+# command : fft/fft-generic-cluster.bin --FFT_size=65536
+# date    : 2026-10-04 11:33:59
+# gpu     : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# host    : JB
+
+launch_cluster: launch failed (grid=32, block=1024, cluster=32, smem/block=16384 B): a kernel launch error has occurred due to cluster misconfiguration
+
+start fft on gpu for size 65536
+CASE 1
+  FFT test:[1;31mFAILED[0m
+Number of Errors: 65529 / 65536
+
+# exit code: 1   wall time: 0.190 s   status: FAIL

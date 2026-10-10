@@ -1,0 +1,23 @@
+# config   : fft-generic-cluster_size65536
+# command  : cd '/home/jeevan/cuda/btp_apps/Application Codes/build/fft' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/fft-generic-cluster_size65536/report' --target-processes all --set full --launch-count 100 '/home/jeevan/cuda/btp_apps/Application Codes/build/fft/fft-generic-cluster.bin' --FFT_size=65536
+# host     : jeevan@10.10.68.102
+# gpu      : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# collected: 2026-10-09 01:17:41
+
+## host: JB   started: 2026-10-09 01:16:20
+## GPU before profiling:
+## index, name, utilization.gpu [%], memory.used [MiB], memory.total [MiB]
+## 1, NVIDIA RTX PRO 4000 Blackwell, 0 %, 76 MiB, 24467 MiB
+
+==PROF== Connected to process 843199 (/home/jeevan/cuda/btp_apps/Application Codes/build/fft/fft-generic-cluster.bin)
+==PROF== Profiling "FFT_Kernal_shared_mem_2" - 0 (1/100): 0%....50%....100% - 2 passes
+
+==ERROR== An error was reported by the driver:
+==ERROR== For more information, see /tmp/nsight-compute-1b53-2144.log
+==ERROR== LaunchFailed
+==ERROR== For more information, see /tmp/nsight-compute-1b53-2144.log
+==PROF== Trying to shutdown target application
+==ERROR== The application returned an error code (9).
+==PROF== Report: /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/fft-generic-cluster_size65536/report.ncu-rep
+
+# exit code: 9   profile time: 3 s   status: FAIL

@@ -1,0 +1,32 @@
+# config   : pathfinder-batch_num_grids2_rows8_cols4088
+# command  : cd '/home/jeevan/cuda/btp_apps/Application Codes/build/pathfinder' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/pathfinder-batch_num_grids2_rows8_cols4088/report' --target-processes all --set full --launch-count 100 '/home/jeevan/cuda/btp_apps/Application Codes/build/pathfinder/pathfinder-batch.bin' --num_grids=2 --rows=8 --cols=4088
+# host     : jeevan@10.10.68.102
+# gpu      : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# collected: 2026-10-09 01:05:52
+
+## host: JB   started: 2026-10-09 01:04:31
+## GPU before profiling:
+## index, name, utilization.gpu [%], memory.used [MiB], memory.total [MiB]
+## 1, NVIDIA RTX PRO 4000 Blackwell, 0 %, 38 MiB, 24467 MiB
+
+==PROF== Connected to process 825111 (/home/jeevan/cuda/btp_apps/Application Codes/build/pathfinder/pathfinder-batch.bin)
+==PROF== Profiling "dynproc_kernel" - 0 (1/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 1 (2/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 2 (3/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 3 (4/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 4 (5/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 5 (6/100): 0%....50%....100% - 41 passes
+==PROF== Profiling "dynproc_kernel" - 6 (7/100): 0%....50%....100% - 41 passes
+pyramidHeight: 1
+gridSize: [8176]
+border:[1]
+blockSize: 1024
+blockGrid:[8]
+targetBlock:[1022]
+Kernel execution time: 8680.928 ms
+Result is Correct
+Exec: 8681.149414
+==PROF== Disconnected from process 825111
+==PROF== Report: /home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs/pathfinder-batch_num_grids2_rows8_cols4088/report.ncu-rep
+
+# exit code: 0   profile time: 10 s   status: OK

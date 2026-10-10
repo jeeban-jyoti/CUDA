@@ -1,0 +1,16 @@
+# command : pathfinder/pathfinder-grid.bin
+# date    : 2026-10-04 11:33:50
+# gpu     : [1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.84
+# host    : JB
+
+pyramidHeight: 1
+gridSize: [8176]
+border:[1]
+blockSize: 1024
+blockGrid:[8]
+targetBlock:[1022]
+Kernel execution time: 2.158 ms
+Result is Correct
+Exec: 7.753000
+
+# exit code: 0   wall time: 0.268 s   status: OK
