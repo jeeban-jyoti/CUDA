@@ -1,0 +1,101 @@
+rank,metric,group,group_name,expected_by_research,spearman,pearson,n_pairs,abs_spearman
+1,lts__throughput.avg.pct_of_peak_sustained_elapsed,G,Memory-bound or compute-bound,higher -> more gain,-0.5322045145335544,-0.3121303382250049,411,0.5322045145335544
+2,lts__d_atomic_input_cycles_active.avg.pct_of_peak_sustained_elapsed,C,Global atomics and reductions,higher -> more gain,-0.45280743825626024,-0.12046467470347154,411,0.45280743825626024
+3,smsp__inst_executed_op_shared_atom.sum,E,Existing shared-memory use and its contention,depends,-0.40980404112589885,-0.09739858739005411,411,0.40980404112589885
+4,l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_atom.sum,E,Existing shared-memory use and its contention,higher -> less gain,-0.4090383364687931,-0.09738731078990485,411,0.4090383364687931
+5,smsp__average_warps_issue_stalled_long_scoreboard_per_issue_active.ratio,F,Memory latency sensitivity,higher -> more gain,-0.39937615176635083,-0.15973414504171154,411,0.39937615176635083
+6,smsp__inst_executed_op_global_red.sum,C,Global atomics and reductions,higher -> more gain,-0.3755108019802971,-0.11544351292648825,411,0.3755108019802971
+7,l1tex__t_sectors_pipe_lsu_mem_global_op_red.sum,C,Global atomics and reductions,higher -> more gain,-0.3755108019802971,-0.11544351292648825,411,0.3755108019802971
+8,l1tex__t_requests_pipe_lsu_mem_global_op_red.sum,C,Global atomics and reductions,higher -> more gain,-0.3755108019802971,-0.11544351292648825,411,0.3755108019802971
+9,lts__t_sectors_srcunit_tex_op_red.sum,C,Global atomics and reductions,higher -> more gain,-0.3755108019802971,-0.11544351292648825,411,0.3755108019802971
+10,smsp__sass_average_data_bytes_per_sector_mem_global_op_st.ratio,J,Access-pattern quality,higher -> more gain,0.37097151174345433,0.11096488567368018,411,0.37097151174345433
+11,gpu__compute_memory_throughput.avg.pct_of_peak_sustained_elapsed,G,Memory-bound or compute-bound,higher -> more gain,-0.36865441986252434,-0.3013409286737011,411,0.36865441986252434
+12,launch__shared_mem_per_block_static,D,Shared-memory capacity and working-set size,depends,0.33583682377198887,0.8836784787878889,411,0.33583682377198887
+13,smsp__average_warps_issue_stalled_math_pipe_throttle_per_issue_active.ratio,G,Memory-bound or compute-bound,higher -> less gain,0.3172543936593456,0.3271157091123435,411,0.3172543936593456
+14,smsp__average_warp_latency_per_inst_issued.ratio,F,Memory latency sensitivity,higher -> more gain,-0.30453635019604136,-0.11948772358440987,411,0.30453635019604136
+15,smsp__warps_eligible.avg.per_cycle_active,F,Memory latency sensitivity,higher -> less gain,0.27170593607474,-0.032535838116280906,411,0.27170593607474
+16,l1tex__data_bank_conflicts_pipe_lsu_mem_shared.sum,E,Existing shared-memory use and its contention,higher -> less gain,-0.2668313345986728,-0.0974025884554438,411,0.2668313345986728
+17,derived__memory_l1_wavefronts_shared_excessive,E,Existing shared-memory use and its contention,higher -> less gain,-0.26672503715752194,-0.09737165844413752,411,0.26672503715752194
+18,lts__t_sectors_srcunit_tex_op_atom.sum.pct_of_peak_sustained_elapsed,C,Global atomics and reductions,higher -> more gain,-0.24423406853851196,-0.09503091818637904,411,0.24423406853851196
+19,smsp__inst_executed_op_generic_atom_dot_alu.sum,C,Global atomics and reductions,higher -> more gain,-0.24223994839221485,-0.05619468146975695,411,0.24223994839221485
+20,l1tex__t_requests_pipe_lsu_mem_global_op_atom.sum,C,Global atomics and reductions,higher -> more gain,-0.242077443639264,-0.0506425666428962,411,0.242077443639264
+21,smsp__inst_executed_op_generic_atom_dot_cas.sum,C,Global atomics and reductions,higher -> more gain,-0.242077443639264,-0.048053944560609275,411,0.242077443639264
+22,lts__t_requests_srcunit_tex_op_atom_dot_cas.sum,C,Global atomics and reductions,higher -> more gain,-0.24191705391563573,-0.04901606517814004,411,0.24191705391563573
+23,lts__t_sectors_srcunit_tex_op_atom.sum,C,Global atomics and reductions,higher -> more gain,-0.24182011507168458,-0.04974200338620021,411,0.24182011507168458
+24,l1tex__t_sectors_pipe_lsu_mem_global_op_atom.sum,C,Global atomics and reductions,higher -> more gain,-0.24182011507168458,-0.04984262845003952,411,0.24182011507168458
+25,smsp__issue_active.avg.pct_of_peak_sustained_active,F,Memory latency sensitivity,higher -> less gain,0.23419568848819572,-0.0281372397688875,411,0.23419568848819572
+26,sm__inst_executed_pipe_alu.avg.pct_of_peak_sustained_active,G,Memory-bound or compute-bound,higher -> less gain,0.23204203721679958,0.019144225971857665,411,0.23204203721679958
+27,gpu__dram_throughput.avg.pct_of_peak_sustained_elapsed,G,Memory-bound or compute-bound,depends,-0.2276080073003819,-0.16185196339391078,411,0.2276080073003819
+28,launch__registers_per_thread,D,Shared-memory capacity and working-set size,higher -> more gain,0.2225815909233464,-0.14807223734148903,411,0.2225815909233464
+29,sm__pipe_fma_cycles_active.avg.pct_of_peak_sustained_active,G,Memory-bound or compute-bound,higher -> less gain,0.21808626162540395,-0.12719942573995194,411,0.21808626162540395
+30,l1tex__data_pipe_lsu_wavefronts_mem_shared.sum.pct_of_peak_sustained_elapsed,E,Existing shared-memory use and its contention,higher -> less gain,-0.21417603678967434,-0.14999212516935956,411,0.21417603678967434
+31,smsp__average_warps_issue_stalled_mio_throttle_per_issue_active.ratio,E,Existing shared-memory use and its contention,higher -> less gain,0.2138312383132907,0.34372730386276873,411,0.2138312383132907
+32,smsp__pcsamp_warps_issue_stalled_barrier,H,Synchronisation and coordination,higher -> less gain,-0.20304665397837984,-0.11384648476505398,411,0.20304665397837984
+33,smsp__average_warps_issue_stalled_short_scoreboard_per_issue_active.ratio,E,Existing shared-memory use and its contention,higher -> less gain,0.1816117109709552,0.09468691452826739,411,0.1816117109709552
+34,launch__shared_mem_per_block_dynamic,D,Shared-memory capacity and working-set size,higher -> more gain,-0.18085748131983695,-0.11169470498442878,411,0.18085748131983695
+35,smsp__sass_thread_inst_executed_op_ffma_pred_on.sum.per_cycle_elapsed,G,Memory-bound or compute-bound,higher -> less gain,0.17546139543074601,-0.1639559429653894,411,0.17546139543074601
+36,l1tex__t_sector_pipe_lsu_mem_global_op_ld_hit_rate.pct,A,Inter-block data reuse: the traffic DSM can remove,higher -> less gain,0.17517132587091963,-0.18728613079217646,411,0.17517132587091963
+37,smsp__average_warps_issue_stalled_lg_throttle_per_issue_active.ratio,F,Memory latency sensitivity,higher -> more gain,0.16095357952857922,-0.07700518290733553,411,0.16095357952857922
+38,lts__t_sectors_srcunit_tex_op_write.sum,B,Writes and block-to-block handoff through global memory,higher -> more gain,0.15986760883795378,-0.08557146334702292,411,0.15986760883795378
+39,launch__occupancy_limit_registers,D,Shared-memory capacity and working-set size,depends,-0.14915628008491608,-0.01535745050424854,411,0.14915628008491608
+40,smsp__sass_inst_executed_op_global_st.sum,B,Writes and block-to-block handoff through global memory,higher -> more gain,0.13754484510326012,-0.08789453827090705,411,0.13754484510326012
+41,lts__t_sectors_srcunit_tex_op_read_lookup_hit.sum,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,0.13703069886949765,-0.06894849667810865,411,0.13703069886949765
+42,lts__t_sector_op_write_hit_rate.pct,B,Writes and block-to-block handoff through global memory,higher -> more gain,-0.13669467915356528,-0.0940109105048926,411,0.13669467915356528
+43,lts__t_sectors_srcunit_tex_op_read_lookup_miss.sum,A,Inter-block data reuse: the traffic DSM can remove,higher -> less gain,-0.133863334159143,-0.04632219268373679,411,0.133863334159143
+44,dram__sectors_op_read.sum,A,Inter-block data reuse: the traffic DSM can remove,depends,-0.13351988420959776,-0.04616309219871131,411,0.13351988420959776
+45,dram__bytes_op_read.sum,K,Run time and total work,depends,-0.13351988420959776,-0.04616309219871131,411,0.13351988420959776
+46,smsp__thread_inst_executed_per_inst_executed.ratio,K,Run time and total work,depends,-0.12221155013074458,0.07329904115399719,411,0.12221155013074458
+47,lts__t_requests_srcunit_tex_op_write.sum,B,Writes and block-to-block handoff through global memory,higher -> more gain,0.10541617686895698,-0.0993422604248681,411,0.10541617686895698
+48,smsp__sass_inst_executed_op_shared_st.sum,E,Existing shared-memory use and its contention,depends,-0.10473420896174579,-0.10057162831983164,411,0.10473420896174579
+49,launch__block_size,I,Occupancy and scheduling headroom,depends,-0.09891636893952742,0.13086268522672892,411,0.09891636893952742
+50,launch__occupancy_limit_warps,I,Occupancy and scheduling headroom,depends,0.09889472331867315,-0.04300736596330378,411,0.09889472331867315
+51,smsp__sass_inst_executed_op_shared_ld.sum,E,Existing shared-memory use and its contention,depends,-0.09452384631397495,-0.08545450910234564,411,0.09452384631397495
+52,smsp__sass_average_data_bytes_per_sector_mem_global_op_ld.ratio,J,Access-pattern quality,higher -> more gain,-0.09075578977136527,0.08285806925613268,411,0.09075578977136527
+53,sm__warps_active.avg.pct_of_peak_sustained_active,I,Occupancy and scheduling headroom,higher -> less gain,-0.08782617352918838,-0.0044798125725245335,411,0.08782617352918838
+54,l1tex__m_l1tex2xbar_write_bytes.sum,B,Writes and block-to-block handoff through global memory,higher -> more gain,-0.08600287896265911,-0.07786005509668079,411,0.08600287896265911
+55,derived__memory_l2_theoretical_sectors_global_excessive,J,Access-pattern quality,higher -> less gain,0.08433043083753683,-0.06136417621722641,411,0.08433043083753683
+56,l1tex__throughput.avg.pct_of_peak_sustained_elapsed,G,Memory-bound or compute-bound,higher -> less gain,-0.0840906056439913,-0.21146899140587833,411,0.0840906056439913
+57,launch__occupancy_limit_shared_mem,D,Shared-memory capacity and working-set size,higher -> less gain,0.07627693523816195,-0.25110170993494546,411,0.07627693523816195
+58,sm__inst_executed_pipe_lsu.avg.pct_of_peak_sustained_active,G,Memory-bound or compute-bound,depends,0.07473274969633813,-0.13626001588663292,411,0.07473274969633813
+59,derived__memory_l1_conflicts_shared_nway,E,Existing shared-memory use and its contention,higher -> less gain,0.07166626933470319,0.2886652431411458,411,0.07166626933470319
+60,sm__memory_throughput.avg.pct_of_peak_sustained_elapsed,G,Memory-bound or compute-bound,higher -> less gain,-0.06737513940443124,-0.19859797544309984,411,0.06737513940443124
+61,l1tex__lsuin_requests.avg.pct_of_peak_sustained_elapsed,F,Memory latency sensitivity,depends,-0.06605772643288482,-0.19817394621502057,411,0.06605772643288482
+62,l1tex__m_xbar2l1tex_read_bytes.sum,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,-0.05633558498403845,-0.058843697111417806,411,0.05633558498403845
+63,sm__throughput.avg.pct_of_peak_sustained_elapsed,G,Memory-bound or compute-bound,higher -> less gain,-0.05608182878603755,-0.2065614790246914,411,0.05608182878603755
+64,lts__t_sectors_srcunit_tex.sum,K,Run time and total work,higher -> more gain,-0.0552814834392367,-0.05895302922082106,411,0.0552814834392367
+65,l1tex__t_sectors_pipe_lsu_mem_global_op_ld_lookup_miss.sum,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,-0.041389719866070714,-0.0583767517711047,411,0.041389719866070714
+66,lts__t_sectors_srcunit_tex_op_read.sum,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,-0.041389719866070714,-0.05839691806148745,411,0.041389719866070714
+67,sm__mio_inst_issued.avg.pct_of_peak_sustained_elapsed,E,Existing shared-memory use and its contention,higher -> less gain,-0.037959869061809176,-0.19257249102736176,411,0.037959869061809176
+68,launch__shared_mem_per_block,D,Shared-memory capacity and working-set size,higher -> more gain,-0.037633780379189796,0.005278978311511739,411,0.037633780379189796
+69,lts__t_sector_op_read_hit_rate.pct,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,0.037116898744440144,-0.15049399161727364,411,0.037116898744440144
+70,launch__waves_per_multiprocessor,I,Occupancy and scheduling headroom,higher -> less gain,0.03241942945153552,-0.03910888834260051,411,0.03241942945153552
+71,lts__t_requests_srcunit_tex_op_read.sum,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,-0.025783968765481984,-0.060405993721362794,411,0.025783968765481984
+72,launch__thread_count,I,Occupancy and scheduling headroom,higher -> more gain,0.02508178899719982,-0.040781818129697535,411,0.02508178899719982
+73,launch__grid_size,I,Occupancy and scheduling headroom,higher -> more gain,0.021977645276736044,-0.06374423510191361,411,0.021977645276736044
+74,launch__barrier_count,H,Synchronisation and coordination,higher -> less gain,-0.017464891585701258,0.27642432778402365,411,0.017464891585701258
+75,sm__cycles_active.avg,I,Occupancy and scheduling headroom,depends,-0.01479225596602775,-0.0489801346756731,411,0.01479225596602775
+76,smsp__cycles_active.avg,K,Run time and total work,depends,-0.014074021658223988,-0.048997172714890215,411,0.014074021658223988
+77,smsp__average_warps_issue_stalled_barrier_per_issue_active.ratio,H,Synchronisation and coordination,higher -> less gain,-0.011255483815547253,0.25277397148390846,411,0.011255483815547253
+78,sm__maximum_warps_per_active_cycle_pct,I,Occupancy and scheduling headroom,depends,0.0072508481582284606,0.001121173418829418,411,0.0072508481582284606
+79,l1tex__t_sectors_pipe_lsu_mem_global_op_ld.sum,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,0.00691165653374954,-0.040828110972239234,411,0.00691165653374954
+80,lts__t_sector_hit_rate.pct,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,-0.006240227389412476,-0.15201035756338713,411,0.006240227389412476
+81,l1tex__t_requests_pipe_lsu_mem_global_op_ld.sum,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,0.005814728367228782,-0.04514917415284381,411,0.005814728367228782
+82,dram__sectors_op_write.sum,B,Writes and block-to-block handoff through global memory,higher -> less gain,-0.005597424473150758,-0.08248320660619868,411,0.005597424473150758
+83,smsp__sass_inst_executed_op_global_ld.sum,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,0.004132059031828559,-0.04514628163169145,411,0.004132059031828559
+84,launch__shared_mem_config_size,D,Shared-memory capacity and working-set size,higher -> more gain,0.003615278452199643,-0.011245125062017037,411,0.003615278452199643
+85,l1tex__t_output_wavefronts_pipe_lsu_mem_global_op_ld.sum,J,Access-pattern quality,higher -> less gain,0.002639096389614545,-0.04620945639227077,411,0.002639096389614545
+86,gpu__time_duration.sum,K,Run time and total work,higher -> more gain,0.0013561750329420994,-0.052188888625899314,411,0.0013561750329420994
+87,sm__cycles_elapsed.avg,I,Occupancy and scheduling headroom,depends,0.0013361232448060615,-0.05026598739691452,411,0.0013361232448060615
+88,smsp__inst_executed.sum,K,Run time and total work,depends,0.0004679950177204335,-0.055615177604967925,411,0.0004679950177204335
+89,smsp__inst_executed_op_ldgsts.sum,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,,,411,
+90,sm__sass_l1tex_t_sectors_pipe_lsu_mem_global_op_ldgsts_cache_bypass.sum,A,Inter-block data reuse: the traffic DSM can remove,higher -> more gain,,,411,
+91,sass__inst_executed_register_spilling,D,Shared-memory capacity and working-set size,higher -> more gain,,,411,
+92,smsp__sass_inst_executed_op_local_ld.sum,D,Shared-memory capacity and working-set size,higher -> more gain,,,411,
+93,l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum,D,Shared-memory capacity and working-set size,higher -> more gain,,,411,
+94,l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum,D,Shared-memory capacity and working-set size,higher -> more gain,,,411,
+95,derived__local_spilling_requests_pct,D,Shared-memory capacity and working-set size,higher -> more gain,,,411,
+96,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_active,G,Memory-bound or compute-bound,depends,,,411,
+97,smsp__average_warps_issue_stalled_membar_per_issue_active.ratio,H,Synchronisation and coordination,higher -> more gain,,,411,
+98,smsp__average_warps_issue_stalled_sleeping_per_issue_active.ratio,H,Synchronisation and coordination,higher -> more gain,,,411,
+99,launch__occupancy_limit_blocks,I,Occupancy and scheduling headroom,depends,,,411,
+100,launch__occupancy_limit_barriers,I,Occupancy and scheduling headroom,depends,,,411,

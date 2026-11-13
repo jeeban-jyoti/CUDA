@@ -1,0 +1,421 @@
+app,variant,tag,N,tile,block,cluster,kernel_base,kernel,block_dim,grid_dim,launches,mean_gpu_time_ms,min_gpu_time_ms,gflops
+mm,mm,mm_N1024_tile32_block16_cluster1,1024,32,16,1,matmul_global,"void matmul_global<32, 16>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,0.68348800,0.68348800,3141.9478
+mm,mm,mm_N1024_tile32_block16_cluster1,1024,32,16,1,matmul_baseline,"void matmul_baseline<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,0.49696000,0.49696000,4321.2404
+mm,mm,mm_N1024_tile32_block16_cluster1,1024,32,16,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,1.11996800,1.11996800,1917.4509
+mm,mm,mm_N1024_tile32_block16_cluster1,1024,32,16,1,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,1.11116800,1.11116800,1932.6363
+mm,mm,mm_N1024_tile32_block16_cluster2,1024,32,16,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,2.14771200,2.14771200,999.8937
+mm,mm,mm_N1024_tile32_block16_cluster2,1024,32,16,2,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,1.04518400,1.04518400,2054.6465
+mm,mm,mm_N1024_tile32_block16_cluster4,1024,32,16,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,4.11891200,4.11891200,521.3716
+mm,mm,mm_N1024_tile32_block16_cluster4,1024,32,16,4,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,1.50924800,1.50924800,1422.8832
+mm,mm,mm_N1024_tile32_block16_cluster8,1024,32,16,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,7.39958400,7.39958400,290.2168
+mm,mm,mm_N1024_tile32_block16_cluster8,1024,32,16,8,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,2.02774400,2.02774400,1059.0507
+mm,mm,mm_N1024_tile32_block32_cluster1,1024,32,32,1,matmul_global,"void matmul_global<32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,1.21276800,1.21276800,1770.7291
+mm,mm,mm_N1024_tile32_block32_cluster1,1024,32,32,1,matmul_baseline,"void matmul_baseline<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,0.81459200,0.81459200,2636.2690
+mm,mm,mm_N1024_tile32_block32_cluster1,1024,32,32,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,1.75353600,1.75353600,1224.6590
+mm,mm,mm_N1024_tile32_block32_cluster1,1024,32,32,1,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,1.65769600,1.65769600,1295.4629
+mm,mm,mm_N1024_tile32_block32_cluster2,1024,32,32,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,2.51270400,2.51270400,854.6505
+mm,mm,mm_N1024_tile32_block32_cluster2,1024,32,32,2,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,1.65475200,1.65475200,1297.7677
+mm,mm,mm_N1024_tile32_block32_cluster4,1024,32,32,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,8.90982400,8.90982400,241.0243
+mm,mm,mm_N1024_tile32_block32_cluster4,1024,32,32,4,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,2.30124800,2.30124800,933.1822
+mm,mm,mm_N1024_tile32_block32_cluster8,1024,32,32,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,14.16035200,14.16035200,151.6547
+mm,mm,mm_N1024_tile32_block32_cluster8,1024,32,32,8,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,3.55926400,3.55926400,603.3505
+mm,mm,mm_N1024_tile64_block16_cluster1,1024,64,16,1,matmul_global,"void matmul_global<64, 16>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,0.42742400,0.42742400,5024.2468
+mm,mm,mm_N1024_tile64_block16_cluster1,1024,64,16,1,matmul_baseline,"void matmul_baseline<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,0.29238400,0.29238400,7344.7372
+mm,mm,mm_N1024_tile64_block16_cluster1,1024,64,16,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,0.58115200,0.58115200,3695.2185
+mm,mm,mm_N1024_tile64_block16_cluster1,1024,64,16,1,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,0.56608000,0.56608000,3793.6045
+mm,mm,mm_N1024_tile64_block16_cluster2,1024,64,16,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,1.10060800,1.10060800,1951.1794
+mm,mm,mm_N1024_tile64_block16_cluster2,1024,64,16,2,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,0.58787200,0.58787200,3652.9783
+mm,mm,mm_N1024_tile64_block16_cluster4,1024,64,16,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,2.14470400,2.14470400,1001.2961
+mm,mm,mm_N1024_tile64_block16_cluster4,1024,64,16,4,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,0.78640000,0.78640000,2730.7778
+mm,mm,mm_N1024_tile64_block16_cluster8,1024,64,16,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,3.82022400,3.82022400,562.1355
+mm,mm,mm_N1024_tile64_block16_cluster8,1024,64,16,8,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,1.03897600,1.03897600,2066.9232
+mm,mm,mm_N1024_tile64_block32_cluster1,1024,64,32,1,matmul_global,"void matmul_global<64, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,0.86412800,0.86412800,2485.1453
+mm,mm,mm_N1024_tile64_block32_cluster1,1024,64,32,1,matmul_baseline,"void matmul_baseline<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,0.50496000,0.50496000,4252.7797
+mm,mm,mm_N1024_tile64_block32_cluster1,1024,64,32,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,0.82972800,0.82972800,2588.1779
+mm,mm,mm_N1024_tile64_block32_cluster1,1024,64,32,1,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,0.72422400,0.72422400,2965.2202
+mm,mm,mm_N1024_tile64_block32_cluster2,1024,64,32,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,1.28380800,1.28380800,1672.7452
+mm,mm,mm_N1024_tile64_block32_cluster2,1024,64,32,2,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,0.77052800,0.77052800,2787.0287
+mm,mm,mm_N1024_tile64_block32_cluster4,1024,64,32,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,4.80732800,4.80732800,446.7104
+mm,mm,mm_N1024_tile64_block32_cluster4,1024,64,32,4,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,1.13235200,1.13235200,1896.4806
+mm,mm,mm_N1024_tile64_block32_cluster8,1024,64,32,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,7.79520000,7.79520000,275.4879
+mm,mm,mm_N1024_tile64_block32_cluster8,1024,64,32,8,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,1.86976000,1.86976000,1148.5344
+mm,mm,mm_N1024_tile128_block16_cluster1,1024,128,16,1,matmul_global,"void matmul_global<128, 16>(float *, float *, float *, int)","(16, 16, 1)","(8, 8, 1)",1,1.80380800,1.80380800,1190.5278
+mm,mm,mm_N1024_tile128_block16_cluster1,1024,128,16,1,matmul_baseline,"void matmul_baseline<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(8, 8, 1)",1,2.57795200,2.57795200,833.0193
+mm,mm,mm_N1024_tile128_block16_cluster1,1024,128,16,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(8, 8, 1)",1,3.31820800,3.31820800,647.1817
+mm,mm,mm_N1024_tile128_block16_cluster1,1024,128,16,1,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(8, 8, 1)",1,2.36883200,2.36883200,906.5580
+mm,mm,mm_N1024_tile128_block16_cluster2,1024,128,16,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(8, 8, 1)",1,3.29600000,3.29600000,651.5424
+mm,mm,mm_N1024_tile128_block16_cluster2,1024,128,16,2,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(8, 8, 1)",1,2.40038400,2.40038400,894.6417
+mm,mm,mm_N1024_tile128_block16_cluster4,1024,128,16,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(8, 8, 1)",1,3.22873600,3.22873600,665.1159
+mm,mm,mm_N1024_tile128_block16_cluster4,1024,128,16,4,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(8, 8, 1)",1,2.35811200,2.35811200,910.6792
+mm,mm,mm_N1024_tile128_block16_cluster8,1024,128,16,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(8, 8, 1)",1,4.93212800,4.93212800,435.4071
+mm,mm,mm_N1024_tile128_block16_cluster8,1024,128,16,8,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(8, 8, 1)",1,4.36489600,4.36489600,491.9896
+mm,mm,mm_N1024_tile128_block32_cluster1,1024,128,32,1,matmul_global,"void matmul_global<128, 32>(float *, float *, float *, int)","(32, 32, 1)","(8, 8, 1)",1,0.54928000,0.54928000,3909.6338
+mm,mm,mm_N1024_tile128_block32_cluster1,1024,128,32,1,matmul_baseline,"void matmul_baseline<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(8, 8, 1)",1,0.27955200,0.27955200,7681.8755
+mm,mm,mm_N1024_tile128_block32_cluster1,1024,128,32,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(8, 8, 1)",1,0.40524800,0.40524800,5299.1838
+mm,mm,mm_N1024_tile128_block32_cluster1,1024,128,32,1,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(8, 8, 1)",1,0.34995200,0.34995200,6136.5091
+mm,mm,mm_N1024_tile128_block32_cluster2,1024,128,32,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(8, 8, 1)",1,0.64979200,0.64979200,3304.8786
+mm,mm,mm_N1024_tile128_block32_cluster2,1024,128,32,2,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(8, 8, 1)",1,0.39920000,0.39920000,5379.4681
+mm,mm,mm_N1024_tile128_block32_cluster4,1024,128,32,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(8, 8, 1)",1,2.40534400,2.40534400,892.7969
+mm,mm,mm_N1024_tile128_block32_cluster4,1024,128,32,4,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(8, 8, 1)",1,0.55705600,0.55705600,3855.0588
+mm,mm,mm_N1024_tile128_block32_cluster8,1024,128,32,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(8, 8, 1)",1,5.40368000,5.40368000,397.4113
+mm,mm,mm_N1024_tile128_block32_cluster8,1024,128,32,8,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(8, 8, 1)",1,1.19209600,1.19209600,1801.4352
+mm,mm,mm_N1536_tile32_block16_cluster1,1536,32,16,1,matmul_global,"void matmul_global<32, 16>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,2.15555200,2.15555200,3362.3672
+mm,mm,mm_N1536_tile32_block16_cluster1,1536,32,16,1,matmul_baseline,"void matmul_baseline<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,1.55894400,1.55894400,4649.1454
+mm,mm,mm_N1536_tile32_block16_cluster1,1536,32,16,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,3.62851200,3.62851200,1997.4461
+mm,mm,mm_N1536_tile32_block16_cluster1,1536,32,16,1,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,3.61801600,3.61801600,2003.2408
+mm,mm,mm_N1536_tile32_block16_cluster2,1536,32,16,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,7.05081600,7.05081600,1027.9317
+mm,mm,mm_N1536_tile32_block16_cluster2,1536,32,16,2,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,3.37888000,3.37888000,2145.0177
+mm,mm,mm_N1536_tile32_block16_cluster4,1536,32,16,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,13.60800000,13.60800000,532.6100
+mm,mm,mm_N1536_tile32_block16_cluster4,1536,32,16,4,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,4.92953600,4.92953600,1470.2717
+mm,mm,mm_N1536_tile32_block16_cluster8,1536,32,16,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,24.69888000,24.69888000,293.4448
+mm,mm,mm_N1536_tile32_block16_cluster8,1536,32,16,8,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,6.61571200,6.61571200,1095.5370
+mm,mm,mm_N1536_tile32_block32_cluster1,1536,32,32,1,matmul_global,"void matmul_global<32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,3.92102400,3.92102400,1848.4348
+mm,mm,mm_N1536_tile32_block32_cluster1,1536,32,32,1,matmul_baseline,"void matmul_baseline<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,2.71753600,2.71753600,2667.0327
+mm,mm,mm_N1536_tile32_block32_cluster1,1536,32,32,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,5.79894400,5.79894400,1249.8409
+mm,mm,mm_N1536_tile32_block32_cluster1,1536,32,32,1,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,5.45276800,5.45276800,1329.1886
+mm,mm,mm_N1536_tile32_block32_cluster2,1536,32,32,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,8.35219200,8.35219200,867.7671
+mm,mm,mm_N1536_tile32_block32_cluster2,1536,32,32,2,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,5.43401600,5.43401600,1333.7755
+mm,mm,mm_N1536_tile32_block32_cluster4,1536,32,32,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,29.93840000,29.93840000,242.0890
+mm,mm,mm_N1536_tile32_block32_cluster4,1536,32,32,4,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,7.76998400,7.76998400,932.7892
+mm,mm,mm_N1536_tile32_block32_cluster8,1536,32,32,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,47.88323200,47.88323200,151.3632
+mm,mm,mm_N1536_tile32_block32_cluster8,1536,32,32,8,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,11.80380800,11.80380800,614.0186
+mm,mm,mm_N1536_tile64_block16_cluster1,1536,64,16,1,matmul_global,"void matmul_global<64, 16>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,1.35161600,1.35161600,5362.2903
+mm,mm,mm_N1536_tile64_block16_cluster1,1536,64,16,1,matmul_baseline,"void matmul_baseline<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,1.02729600,1.02729600,7055.1791
+mm,mm,mm_N1536_tile64_block16_cluster1,1536,64,16,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,1.90713600,1.90713600,3800.3359
+mm,mm,mm_N1536_tile64_block16_cluster1,1536,64,16,1,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,1.85577600,1.85577600,3905.5130
+mm,mm,mm_N1536_tile64_block16_cluster2,1536,64,16,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,3.72204800,3.72204800,1947.2498
+mm,mm,mm_N1536_tile64_block16_cluster2,1536,64,16,2,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,1.73075200,1.73075200,4187.6348
+mm,mm,mm_N1536_tile64_block16_cluster4,1536,64,16,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,6.94704000,6.94704000,1043.2871
+mm,mm,mm_N1536_tile64_block16_cluster4,1536,64,16,4,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,2.63587200,2.63587200,2749.6621
+mm,mm,mm_N1536_tile64_block16_cluster8,1536,64,16,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,12.72624000,12.72624000,569.5129
+mm,mm,mm_N1536_tile64_block16_cluster8,1536,64,16,8,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,3.46531200,3.46531200,2091.5165
+mm,mm,mm_N1536_tile64_block32_cluster1,1536,64,32,1,matmul_global,"void matmul_global<64, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,2.64534400,2.64534400,2739.8166
+mm,mm,mm_N1536_tile64_block32_cluster1,1536,64,32,1,matmul_baseline,"void matmul_baseline<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,1.64710400,1.64710400,4400.3034
+mm,mm,mm_N1536_tile64_block32_cluster1,1536,64,32,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,2.73299200,2.73299200,2651.9497
+mm,mm,mm_N1536_tile64_block32_cluster1,1536,64,32,1,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,2.38899200,2.38899200,3033.8140
+mm,mm,mm_N1536_tile64_block32_cluster2,1536,64,32,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,4.19782400,4.19782400,1726.5510
+mm,mm,mm_N1536_tile64_block32_cluster2,1536,64,32,2,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,2.44995200,2.44995200,2958.3262
+mm,mm,mm_N1536_tile64_block32_cluster4,1536,64,32,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,15.21404800,15.21404800,476.3859
+mm,mm,mm_N1536_tile64_block32_cluster4,1536,64,32,4,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,3.72944000,3.72944000,1943.3902
+mm,mm,mm_N1536_tile64_block32_cluster8,1536,64,32,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,24.04889600,24.04889600,301.3759
+mm,mm,mm_N1536_tile64_block32_cluster8,1536,64,32,8,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,5.74048000,5.74048000,1262.5699
+mm,mm,mm_N1536_tile128_block16_cluster1,1536,128,16,1,matmul_global,"void matmul_global<128, 16>(float *, float *, float *, int)","(16, 16, 1)","(12, 12, 1)",1,4.15360000,4.15360000,1744.9339
+mm,mm,mm_N1536_tile128_block16_cluster1,1536,128,16,1,matmul_baseline,"void matmul_baseline<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(12, 12, 1)",1,8.92947200,8.92947200,811.6670
+mm,mm,mm_N1536_tile128_block16_cluster1,1536,128,16,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(12, 12, 1)",1,12.22396800,12.22396800,592.9136
+mm,mm,mm_N1536_tile128_block16_cluster1,1536,128,16,1,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(12, 12, 1)",1,9.46592000,9.46592000,765.6686
+mm,mm,mm_N1536_tile128_block16_cluster2,1536,128,16,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(12, 12, 1)",1,12.37843200,12.37843200,585.5150
+mm,mm,mm_N1536_tile128_block16_cluster2,1536,128,16,2,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(12, 12, 1)",1,9.39974400,9.39974400,771.0590
+mm,mm,mm_N1536_tile128_block16_cluster4,1536,128,16,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(12, 12, 1)",1,12.22835200,12.22835200,592.7011
+mm,mm,mm_N1536_tile128_block16_cluster4,1536,128,16,4,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(12, 12, 1)",1,9.13113600,9.13113600,793.7410
+mm,mm,mm_N1536_tile128_block16_cluster8,1536,128,16,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(12, 12, 1)",1,11.74297600,11.74297600,617.1994
+mm,mm,mm_N1536_tile128_block16_cluster8,1536,128,16,8,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(12, 12, 1)",1,9.82198400,9.82198400,737.9117
+mm,mm,mm_N1536_tile128_block32_cluster1,1536,128,32,1,matmul_global,"void matmul_global<128, 32>(float *, float *, float *, int)","(32, 32, 1)","(12, 12, 1)",1,1.84492800,1.84492800,3928.4771
+mm,mm,mm_N1536_tile128_block32_cluster1,1536,128,32,1,matmul_baseline,"void matmul_baseline<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(12, 12, 1)",1,1.11212800,1.11212800,6517.0172
+mm,mm,mm_N1536_tile128_block32_cluster1,1536,128,32,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(12, 12, 1)",1,1.68707200,1.68707200,4296.0569
+mm,mm,mm_N1536_tile128_block32_cluster1,1536,128,32,1,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(12, 12, 1)",1,1.40508800,1.40508800,5158.2231
+mm,mm,mm_N1536_tile128_block32_cluster2,1536,128,32,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(12, 12, 1)",1,2.56454400,2.56454400,2826.1388
+mm,mm,mm_N1536_tile128_block32_cluster2,1536,128,32,2,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(12, 12, 1)",1,1.45958400,1.45958400,4965.6322
+mm,mm,mm_N1536_tile128_block32_cluster4,1536,128,32,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(12, 12, 1)",1,8.48291200,8.48291200,854.3950
+mm,mm,mm_N1536_tile128_block32_cluster4,1536,128,32,4,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(12, 12, 1)",1,2.23158400,2.23158400,3247.8084
+mm,mm,mm_N1536_tile128_block32_cluster8,1536,128,32,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(12, 12, 1)",1,12.51302400,12.51302400,579.2171
+mm,mm,mm_N1536_tile128_block32_cluster8,1536,128,32,8,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(12, 12, 1)",1,2.88316800,2.88316800,2513.8172
+mm,mm,mm_N2048_tile32_block16_cluster1,2048,32,16,1,matmul_global,"void matmul_global<32, 16>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,4.98732800,4.98732800,3444.7041
+mm,mm,mm_N2048_tile32_block16_cluster1,2048,32,16,1,matmul_baseline,"void matmul_baseline<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,3.53776000,3.53776000,4856.1432
+mm,mm,mm_N2048_tile32_block16_cluster1,2048,32,16,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,8.25542400,8.25542400,2081.0402
+mm,mm,mm_N2048_tile32_block16_cluster1,2048,32,16,1,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,8.04524800,8.04524800,2135.4058
+mm,mm,mm_N2048_tile32_block16_cluster2,2048,32,16,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,16.59763200,16.59763200,1035.0795
+mm,mm,mm_N2048_tile32_block16_cluster2,2048,32,16,2,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,7.84672000,7.84672000,2189.4332
+mm,mm,mm_N2048_tile32_block16_cluster4,2048,32,16,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,32.15084800,32.15084800,534.3520
+mm,mm,mm_N2048_tile32_block16_cluster4,2048,32,16,4,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,11.55177600,11.55177600,1487.2059
+mm,mm,mm_N2048_tile32_block16_cluster8,2048,32,16,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,58.10073600,58.10073600,295.6911
+mm,mm,mm_N2048_tile32_block16_cluster8,2048,32,16,8,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,15.57280000,15.57280000,1103.1972
+mm,mm,mm_N2048_tile32_block32_cluster1,2048,32,32,1,matmul_global,"void matmul_global<32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,9.14387200,9.14387200,1878.8396
+mm,mm,mm_N2048_tile32_block32_cluster1,2048,32,32,1,matmul_baseline,"void matmul_baseline<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,6.20889600,6.20889600,2766.9765
+mm,mm,mm_N2048_tile32_block32_cluster1,2048,32,32,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,13.52262400,13.52262400,1270.4538
+mm,mm,mm_N2048_tile32_block32_cluster1,2048,32,32,1,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,12.72083200,12.72083200,1350.5303
+mm,mm,mm_N2048_tile32_block32_cluster2,2048,32,32,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,19.58819200,19.58819200,877.0523
+mm,mm,mm_N2048_tile32_block32_cluster2,2048,32,32,2,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,12.78416000,12.78416000,1343.8403
+mm,mm,mm_N2048_tile32_block32_cluster4,2048,32,32,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,70.19449600,70.19449600,244.7467
+mm,mm,mm_N2048_tile32_block32_cluster4,2048,32,32,4,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,18.24272000,18.24272000,941.7384
+mm,mm,mm_N2048_tile32_block32_cluster8,2048,32,32,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,112.51852800,112.51852800,152.6848
+mm,mm,mm_N2048_tile32_block32_cluster8,2048,32,32,8,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,27.76982400,27.76982400,618.6524
+mm,mm,mm_N2048_tile64_block16_cluster1,2048,64,16,1,matmul_global,"void matmul_global<64, 16>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,3.01152000,3.01152000,5704.7169
+mm,mm,mm_N2048_tile64_block16_cluster1,2048,64,16,1,matmul_baseline,"void matmul_baseline<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,1.96384000,1.96384000,8748.1002
+mm,mm,mm_N2048_tile64_block16_cluster1,2048,64,16,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,3.93132800,3.93132800,4369.9913
+mm,mm,mm_N2048_tile64_block16_cluster1,2048,64,16,1,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,3.79792000,3.79792000,4523.4942
+mm,mm,mm_N2048_tile64_block16_cluster2,2048,64,16,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,8.10899200,8.10899200,2118.6196
+mm,mm,mm_N2048_tile64_block16_cluster2,2048,64,16,2,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,3.76054400,3.76054400,4568.4532
+mm,mm,mm_N2048_tile64_block16_cluster4,2048,64,16,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,15.55587200,15.55587200,1104.3977
+mm,mm,mm_N2048_tile64_block16_cluster4,2048,64,16,4,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,5.85059200,5.85059200,2936.4326
+mm,mm,mm_N2048_tile64_block16_cluster8,2048,64,16,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,28.82739200,28.82739200,595.9564
+mm,mm,mm_N2048_tile64_block16_cluster8,2048,64,16,8,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,7.71219200,7.71219200,2227.6247
+mm,mm,mm_N2048_tile64_block32_cluster1,2048,64,32,1,matmul_global,"void matmul_global<64, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,5.87328000,5.87328000,2925.0894
+mm,mm,mm_N2048_tile64_block32_cluster1,2048,64,32,1,matmul_baseline,"void matmul_baseline<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,3.43856000,3.43856000,4996.2395
+mm,mm,mm_N2048_tile64_block32_cluster1,2048,64,32,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,5.90694400,5.90694400,2908.4192
+mm,mm,mm_N2048_tile64_block32_cluster1,2048,64,32,1,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,5.10592000,5.10592000,3364.6961
+mm,mm,mm_N2048_tile64_block32_cluster2,2048,64,32,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,9.57449600,9.57449600,1794.3367
+mm,mm,mm_N2048_tile64_block32_cluster2,2048,64,32,2,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,5.60710400,5.60710400,3063.9469
+mm,mm,mm_N2048_tile64_block32_cluster4,2048,64,32,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,35.67417600,35.67417600,481.5772
+mm,mm,mm_N2048_tile64_block32_cluster4,2048,64,32,4,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,8.41942400,8.41942400,2040.5041
+mm,mm,mm_N2048_tile64_block32_cluster8,2048,64,32,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,55.50451200,55.50451200,309.5220
+mm,mm,mm_N2048_tile64_block32_cluster8,2048,64,32,8,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,13.74889600,13.74889600,1249.5454
+mm,mm,mm_N2048_tile128_block16_cluster1,2048,128,16,1,matmul_global,"void matmul_global<128, 16>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,5.90764800,5.90764800,2908.0726
+mm,mm,mm_N2048_tile128_block16_cluster1,2048,128,16,1,matmul_baseline,"void matmul_baseline<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,24.74243200,24.74243200,694.3484
+mm,mm,mm_N2048_tile128_block16_cluster1,2048,128,16,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,21.45248000,21.45248000,800.8337
+mm,mm,mm_N2048_tile128_block16_cluster1,2048,128,16,1,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,18.07328000,18.07328000,950.5673
+mm,mm,mm_N2048_tile128_block16_cluster2,2048,128,16,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,21.37804800,21.37804800,803.6220
+mm,mm,mm_N2048_tile128_block16_cluster2,2048,128,16,2,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,17.99590400,17.99590400,954.6544
+mm,mm,mm_N2048_tile128_block16_cluster4,2048,128,16,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,21.29088000,21.29088000,806.9121
+mm,mm,mm_N2048_tile128_block16_cluster4,2048,128,16,4,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,18.63843200,18.63843200,921.7443
+mm,mm,mm_N2048_tile128_block16_cluster8,2048,128,16,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,22.03625600,22.03625600,779.6183
+mm,mm,mm_N2048_tile128_block16_cluster8,2048,128,16,8,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(16, 16, 1)",1,25.43875200,25.43875200,675.3425
+mm,mm,mm_N2048_tile128_block32_cluster1,2048,128,32,1,matmul_global,"void matmul_global<128, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,3.23817600,3.23817600,5305.4155
+mm,mm,mm_N2048_tile128_block32_cluster1,2048,128,32,1,matmul_baseline,"void matmul_baseline<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,2.01990400,2.01990400,8505.2899
+mm,mm,mm_N2048_tile128_block32_cluster1,2048,128,32,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,3.02176000,3.02176000,5685.3851
+mm,mm,mm_N2048_tile128_block32_cluster1,2048,128,32,1,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,2.53539200,2.53539200,6776.0209
+mm,mm,mm_N2048_tile128_block32_cluster2,2048,128,32,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,4.99958400,4.99958400,3436.2597
+mm,mm,mm_N2048_tile128_block32_cluster2,2048,128,32,2,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,2.78265600,2.78265600,6173.9105
+mm,mm,mm_N2048_tile128_block32_cluster4,2048,128,32,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,18.69257600,18.69257600,919.0745
+mm,mm,mm_N2048_tile128_block32_cluster4,2048,128,32,4,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,4.26310400,4.26310400,4029.8968
+mm,mm,mm_N2048_tile128_block32_cluster8,2048,128,32,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,31.85478400,31.85478400,539.3183
+mm,mm,mm_N2048_tile128_block32_cluster8,2048,128,32,8,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(16, 16, 1)",1,7.22598400,7.22598400,2377.5128
+mm,mm,mm_N3072_tile32_block16_cluster1,3072,32,16,1,matmul_global,"void matmul_global<32, 16>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,16.81766400,16.81766400,3447.6880
+mm,mm,mm_N3072_tile32_block16_cluster1,3072,32,16,1,matmul_baseline,"void matmul_baseline<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,11.66966400,11.66966400,4968.6142
+mm,mm,mm_N3072_tile32_block16_cluster1,3072,32,16,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,27.45443200,27.45443200,2111.9380
+mm,mm,mm_N3072_tile32_block16_cluster1,3072,32,16,1,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,26.95664000,26.95664000,2150.9379
+mm,mm,mm_N3072_tile32_block16_cluster2,3072,32,16,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,55.61753600,55.61753600,1042.5140
+mm,mm,mm_N3072_tile32_block16_cluster2,3072,32,16,2,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,26.17289600,26.17289600,2215.3475
+mm,mm,mm_N3072_tile32_block16_cluster4,3072,32,16,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,107.87363200,107.87363200,537.4998
+mm,mm,mm_N3072_tile32_block16_cluster4,3072,32,16,4,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,38.74537600,38.74537600,1496.4898
+mm,mm,mm_N3072_tile32_block16_cluster8,3072,32,16,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,193.99699200,193.99699200,298.8812
+mm,mm,mm_N3072_tile32_block16_cluster8,3072,32,16,8,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,52.06105600,52.06105600,1113.7319
+mm,mm,mm_N3072_tile32_block32_cluster1,3072,32,32,1,matmul_global,"void matmul_global<32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,30.53894400,30.53894400,1898.6268
+mm,mm,mm_N3072_tile32_block32_cluster1,3072,32,32,1,matmul_baseline,"void matmul_baseline<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,20.90614400,20.90614400,2773.4459
+mm,mm,mm_N3072_tile32_block32_cluster1,3072,32,32,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,45.34384000,45.34384000,1278.7196
+mm,mm,mm_N3072_tile32_block32_cluster1,3072,32,32,1,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,42.69849600,42.69849600,1357.9415
+mm,mm,mm_N3072_tile32_block32_cluster2,3072,32,32,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,65.91020800,65.91020800,879.7129
+mm,mm,mm_N3072_tile32_block32_cluster2,3072,32,32,2,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,42.83648000,42.83648000,1353.5673
+mm,mm,mm_N3072_tile32_block32_cluster4,3072,32,32,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,236.90694400,236.90694400,244.7461
+mm,mm,mm_N3072_tile32_block32_cluster4,3072,32,32,4,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,61.37686400,61.37686400,944.6892
+mm,mm,mm_N3072_tile32_block32_cluster8,3072,32,32,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,379.51907200,379.51907200,152.7777
+mm,mm,mm_N3072_tile32_block32_cluster8,3072,32,32,8,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,93.36617600,93.36617600,621.0178
+mm,mm,mm_N3072_tile64_block16_cluster1,3072,64,16,1,matmul_global,"void matmul_global<64, 16>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,9.84128000,9.84128000,5891.7192
+mm,mm,mm_N3072_tile64_block16_cluster1,3072,64,16,1,matmul_baseline,"void matmul_baseline<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,6.31814400,6.31814400,9177.0714
+mm,mm,mm_N3072_tile64_block16_cluster1,3072,64,16,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,12.87862400,12.87862400,4502.1936
+mm,mm,mm_N3072_tile64_block16_cluster1,3072,64,16,1,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,12.68377600,12.68377600,4571.3562
+mm,mm,mm_N3072_tile64_block16_cluster2,3072,64,16,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,26.66099200,26.66099200,2174.7900
+mm,mm,mm_N3072_tile64_block16_cluster2,3072,64,16,2,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,12.20358400,12.20358400,4751.2320
+mm,mm,mm_N3072_tile64_block16_cluster4,3072,64,16,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,52.32316800,52.32316800,1108.1527
+mm,mm,mm_N3072_tile64_block16_cluster4,3072,64,16,4,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,18.93507200,18.93507200,3062.1515
+mm,mm,mm_N3072_tile64_block16_cluster8,3072,64,16,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,93.46947200,93.46947200,620.3315
+mm,mm,mm_N3072_tile64_block16_cluster8,3072,64,16,8,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,25.68825600,25.68825600,2257.1427
+mm,mm,mm_N3072_tile64_block32_cluster1,3072,64,32,1,matmul_global,"void matmul_global<64, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,19.09283200,19.09283200,3036.8496
+mm,mm,mm_N3072_tile64_block32_cluster1,3072,64,32,1,matmul_baseline,"void matmul_baseline<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,11.56768000,11.56768000,5012.4190
+mm,mm,mm_N3072_tile64_block32_cluster1,3072,64,32,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,19.66441600,19.66441600,2948.5777
+mm,mm,mm_N3072_tile64_block32_cluster1,3072,64,32,1,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,17.05600000,17.05600000,3399.5109
+mm,mm,mm_N3072_tile64_block32_cluster2,3072,64,32,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,31.81737600,31.81737600,1822.3394
+mm,mm,mm_N3072_tile64_block32_cluster2,3072,64,32,2,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,18.47952000,18.47952000,3137.6388
+mm,mm,mm_N3072_tile64_block32_cluster4,3072,64,32,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,117.71334400,117.71334400,492.5700
+mm,mm,mm_N3072_tile64_block32_cluster4,3072,64,32,4,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,27.81027200,27.81027200,2084.9152
+mm,mm,mm_N3072_tile64_block32_cluster8,3072,64,32,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,187.37964800,187.37964800,309.4363
+mm,mm,mm_N3072_tile64_block32_cluster8,3072,64,32,8,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,45.26867200,45.26867200,1280.8429
+mm,mm,mm_N3072_tile128_block16_cluster1,3072,128,16,1,matmul_global,"void matmul_global<128, 16>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,24.81484800,24.81484800,2336.5873
+mm,mm,mm_N3072_tile128_block16_cluster1,3072,128,16,1,matmul_baseline,"void matmul_baseline<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,73.55606400,73.55606400,788.2703
+mm,mm,mm_N3072_tile128_block16_cluster1,3072,128,16,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,76.12313600,76.12313600,761.6877
+mm,mm,mm_N3072_tile128_block16_cluster1,3072,128,16,1,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,60.37104000,60.37104000,960.4284
+mm,mm,mm_N3072_tile128_block16_cluster2,3072,128,16,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,79.08950400,79.08950400,733.1195
+mm,mm,mm_N3072_tile128_block16_cluster2,3072,128,16,2,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,66.45872000,66.45872000,872.4522
+mm,mm,mm_N3072_tile128_block16_cluster4,3072,128,16,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,77.13164800,77.13164800,751.7285
+mm,mm,mm_N3072_tile128_block16_cluster4,3072,128,16,4,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,62.72854400,62.72854400,924.3329
+mm,mm,mm_N3072_tile128_block16_cluster8,3072,128,16,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,81.56985600,81.56985600,710.8270
+mm,mm,mm_N3072_tile128_block16_cluster8,3072,128,16,8,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(24, 24, 1)",1,78.45292800,78.45292800,739.0681
+mm,mm,mm_N3072_tile128_block32_cluster1,3072,128,32,1,matmul_global,"void matmul_global<128, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,10.50940800,10.50940800,5517.1574
+mm,mm,mm_N3072_tile128_block32_cluster1,3072,128,32,1,matmul_baseline,"void matmul_baseline<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,6.63024000,6.63024000,8745.0920
+mm,mm,mm_N3072_tile128_block32_cluster1,3072,128,32,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,10.06137600,10.06137600,5762.8359
+mm,mm,mm_N3072_tile128_block32_cluster1,3072,128,32,1,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,8.42329600,8.42329600,6883.5357
+mm,mm,mm_N3072_tile128_block32_cluster2,3072,128,32,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,16.81043200,16.81043200,3449.1712
+mm,mm,mm_N3072_tile128_block32_cluster2,3072,128,32,2,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,9.09907200,9.09907200,6372.3046
+mm,mm,mm_N3072_tile128_block32_cluster4,3072,128,32,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,62.00182400,62.00182400,935.1670
+mm,mm,mm_N3072_tile128_block32_cluster4,3072,128,32,4,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,14.32176000,14.32176000,4048.5288
+mm,mm,mm_N3072_tile128_block32_cluster8,3072,128,32,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,96.34697600,96.34697600,601.8047
+mm,mm,mm_N3072_tile128_block32_cluster8,3072,128,32,8,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(24, 24, 1)",1,21.89740800,21.89740800,2647.8960
+mm,mm,mm_N4096_tile32_block16_cluster1,4096,32,16,1,matmul_global,"void matmul_global<32, 16>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,45.19769600,45.19769600,3040.8398
+mm,mm,mm_N4096_tile32_block16_cluster1,4096,32,16,1,matmul_baseline,"void matmul_baseline<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,29.31728000,29.31728000,4687.9845
+mm,mm,mm_N4096_tile32_block16_cluster1,4096,32,16,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,74.45334400,74.45334400,1845.9742
+mm,mm,mm_N4096_tile32_block16_cluster1,4096,32,16,1,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,77.03497600,77.03497600,1784.1111
+mm,mm,mm_N4096_tile32_block16_cluster2,4096,32,16,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,137.94707200,137.94707200,996.3166
+mm,mm,mm_N4096_tile32_block16_cluster2,4096,32,16,2,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,73.08192000,73.08192000,1880.6150
+mm,mm,mm_N4096_tile32_block16_cluster4,4096,32,16,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,257.50192000,257.50192000,533.7395
+mm,mm,mm_N4096_tile32_block16_cluster4,4096,32,16,4,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,96.69990400,96.69990400,1421.2936
+mm,mm,mm_N4096_tile32_block16_cluster8,4096,32,16,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,463.84233600,463.84233600,296.3053
+mm,mm,mm_N4096_tile32_block16_cluster8,4096,32,16,8,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,128.17075200,128.17075200,1072.3114
+mm,mm,mm_N4096_tile32_block32_cluster1,4096,32,32,1,matmul_global,"void matmul_global<32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,109.43216000,109.43216000,1255.9284
+mm,mm,mm_N4096_tile32_block32_cluster1,4096,32,32,1,matmul_baseline,"void matmul_baseline<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,55.99065600,55.99065600,2454.6766
+mm,mm,mm_N4096_tile32_block32_cluster1,4096,32,32,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,112.79334400,112.79334400,1218.5023
+mm,mm,mm_N4096_tile32_block32_cluster1,4096,32,32,1,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,107.42016000,107.42016000,1279.4521
+mm,mm,mm_N4096_tile32_block32_cluster2,4096,32,32,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,162.07004800,162.07004800,848.0219
+mm,mm,mm_N4096_tile32_block32_cluster2,4096,32,32,2,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,108.16985600,108.16985600,1270.5846
+mm,mm,mm_N4096_tile32_block32_cluster4,4096,32,32,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,565.14358400,565.14358400,243.1930
+mm,mm,mm_N4096_tile32_block32_cluster4,4096,32,32,4,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,149.16083200,149.16083200,921.4145
+mm,mm,mm_N4096_tile32_block32_cluster8,4096,32,32,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,904.88176000,904.88176000,151.8861
+mm,mm,mm_N4096_tile32_block32_cluster8,4096,32,32,8,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,227.31363200,227.31363200,604.6226
+mm,mm,mm_N4096_tile64_block16_cluster1,4096,64,16,1,matmul_global,"void matmul_global<64, 16>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,24.17075200,24.17075200,5686.1679
+mm,mm,mm_N4096_tile64_block16_cluster1,4096,64,16,1,matmul_baseline,"void matmul_baseline<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,17.35660800,17.35660800,7918.5376
+mm,mm,mm_N4096_tile64_block16_cluster1,4096,64,16,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,36.05276800,36.05276800,3812.1609
+mm,mm,mm_N4096_tile64_block16_cluster1,4096,64,16,1,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,36.07504000,36.07504000,3809.8074
+mm,mm,mm_N4096_tile64_block16_cluster2,4096,64,16,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,64.51600000,64.51600000,2130.3080
+mm,mm,mm_N4096_tile64_block16_cluster2,4096,64,16,2,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,32.08678400,32.08678400,4283.3508
+mm,mm,mm_N4096_tile64_block16_cluster4,4096,64,16,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,125.52380800,125.52380800,1094.9234
+mm,mm,mm_N4096_tile64_block16_cluster4,4096,64,16,4,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,46.71056000,46.71056000,2942.3529
+mm,mm,mm_N4096_tile64_block16_cluster8,4096,64,16,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,220.49692800,220.49692800,623.3146
+mm,mm,mm_N4096_tile64_block16_cluster8,4096,64,16,8,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,62.27590400,62.27590400,2206.9363
+mm,mm,mm_N4096_tile64_block32_cluster1,4096,64,32,1,matmul_global,"void matmul_global<64, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,66.85929600,66.85929600,2055.6446
+mm,mm,mm_N4096_tile64_block32_cluster1,4096,64,32,1,matmul_baseline,"void matmul_baseline<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,33.61616000,33.61616000,4088.4787
+mm,mm,mm_N4096_tile64_block32_cluster1,4096,64,32,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,52.10889600,52.10889600,2637.5334
+mm,mm,mm_N4096_tile64_block32_cluster1,4096,64,32,1,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,46.24153600,46.24153600,2972.1970
+mm,mm,mm_N4096_tile64_block32_cluster2,4096,64,32,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,78.34908800,78.34908800,1754.1870
+mm,mm,mm_N4096_tile64_block32_cluster2,4096,64,32,2,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,46.80880000,46.80880000,2936.1777
+mm,mm,mm_N4096_tile64_block32_cluster4,4096,64,32,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,280.23859200,280.23859200,490.4355
+mm,mm,mm_N4096_tile64_block32_cluster4,4096,64,32,4,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,67.75465600,67.75465600,2028.4798
+mm,mm,mm_N4096_tile64_block32_cluster8,4096,64,32,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,443.05926400,443.05926400,310.2044
+mm,mm,mm_N4096_tile64_block32_cluster8,4096,64,32,8,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,110.14684800,110.14684800,1247.7793
+mm,mm,mm_N4096_tile128_block16_cluster1,4096,128,16,1,matmul_global,"void matmul_global<128, 16>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,57.53139200,57.53139200,2388.9384
+mm,mm,mm_N4096_tile128_block16_cluster1,4096,128,16,1,matmul_baseline,"void matmul_baseline<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,183.08473600,183.08473600,750.6849
+mm,mm,mm_N4096_tile128_block16_cluster1,4096,128,16,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,185.26144000,185.26144000,741.8649
+mm,mm,mm_N4096_tile128_block16_cluster1,4096,128,16,1,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,140.33315200,140.33315200,979.3762
+mm,mm,mm_N4096_tile128_block16_cluster2,4096,128,16,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,184.77888000,184.77888000,743.8023
+mm,mm,mm_N4096_tile128_block16_cluster2,4096,128,16,2,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,148.81100800,148.81100800,923.5806
+mm,mm,mm_N4096_tile128_block16_cluster4,4096,128,16,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,186.06972800,186.06972800,738.6422
+mm,mm,mm_N4096_tile128_block16_cluster4,4096,128,16,4,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,147.24793600,147.24793600,933.3846
+mm,mm,mm_N4096_tile128_block16_cluster8,4096,128,16,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,186.40019200,186.40019200,737.3327
+mm,mm,mm_N4096_tile128_block16_cluster8,4096,128,16,8,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(32, 32, 1)",1,188.58956800,188.58956800,728.7728
+mm,mm,mm_N4096_tile128_block32_cluster1,4096,128,32,1,matmul_global,"void matmul_global<128, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,32.19616000,32.19616000,4268.7996
+mm,mm,mm_N4096_tile128_block32_cluster1,4096,128,32,1,matmul_baseline,"void matmul_baseline<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,16.93728000,16.93728000,8114.5824
+mm,mm,mm_N4096_tile128_block32_cluster1,4096,128,32,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,24.46220800,24.46220800,5618.4198
+mm,mm,mm_N4096_tile128_block32_cluster1,4096,128,32,1,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,20.85219200,20.85219200,6591.1034
+mm,mm,mm_N4096_tile128_block32_cluster2,4096,128,32,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,38.30563200,38.30563200,3587.9568
+mm,mm,mm_N4096_tile128_block32_cluster2,4096,128,32,2,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,21.22675200,21.22675200,6474.7990
+mm,mm,mm_N4096_tile128_block32_cluster4,4096,128,32,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,141.46627200,141.46627200,971.5316
+mm,mm,mm_N4096_tile128_block32_cluster4,4096,128,32,4,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,33.08528000,33.08528000,4154.0816
+mm,mm,mm_N4096_tile128_block32_cluster8,4096,128,32,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,231.58684800,231.58684800,593.4661
+mm,mm,mm_N4096_tile128_block32_cluster8,4096,128,32,8,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(32, 32, 1)",1,53.67846400,53.67846400,2560.4114
+mm,mm,mm_N6144_tile32_block16_cluster1,6144,32,16,1,matmul_global,"void matmul_global<32, 16>(float *, float *, float *, int)","(16, 16, 1)","(192, 192, 1)",1,162.53027200,162.53027200,2853.9697
+mm,mm,mm_N6144_tile32_block16_cluster1,6144,32,16,1,matmul_baseline,"void matmul_baseline<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(192, 192, 1)",1,108.61635200,108.61635200,4270.5952
+mm,mm,mm_N6144_tile32_block16_cluster1,6144,32,16,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(192, 192, 1)",1,250.96304000,250.96304000,1848.3059
+mm,mm,mm_N6144_tile32_block16_cluster1,6144,32,16,1,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(192, 192, 1)",1,250.09350400,250.09350400,1854.7322
+mm,mm,mm_N6144_tile32_block16_cluster2,6144,32,16,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(192, 192, 1)",1,465.21603200,465.21603200,997.0776
+mm,mm,mm_N6144_tile32_block16_cluster2,6144,32,16,2,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(192, 192, 1)",1,246.06006400,246.06006400,1885.1351
+mm,mm,mm_N6144_tile32_block16_cluster4,6144,32,16,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(192, 192, 1)",1,868.04729600,868.04729600,534.3677
+mm,mm,mm_N6144_tile32_block16_cluster4,6144,32,16,4,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(192, 192, 1)",1,326.30822400,326.30822400,1421.5286
+mm,mm,mm_N6144_tile32_block16_cluster8,6144,32,16,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(192, 192, 1)",1,1567.02118400,1567.02118400,296.0116
+mm,mm,mm_N6144_tile32_block16_cluster8,6144,32,16,8,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(192, 192, 1)",1,431.78483200,431.78483200,1074.2769
+mm,mm,mm_N6144_tile32_block32_cluster1,6144,32,32,1,matmul_global,"void matmul_global<32, 32>(float *, float *, float *, int)","(32, 32, 1)","(192, 192, 1)",1,386.83222400,386.83222400,1199.1154
+mm,mm,mm_N6144_tile32_block32_cluster1,6144,32,32,1,matmul_baseline,"void matmul_baseline<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(192, 192, 1)",1,190.74016000,190.74016000,2431.8763
+mm,mm,mm_N6144_tile32_block32_cluster1,6144,32,32,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(192, 192, 1)",1,380.92841600,380.92841600,1217.6998
+mm,mm,mm_N6144_tile32_block32_cluster1,6144,32,32,1,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(192, 192, 1)",1,362.81612800,362.81612800,1278.4891
+mm,mm,mm_N6144_tile32_block32_cluster2,6144,32,32,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(192, 192, 1)",1,546.79625600,546.79625600,848.3168
+mm,mm,mm_N6144_tile32_block32_cluster2,6144,32,32,2,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(192, 192, 1)",1,364.54032000,364.54032000,1272.4421
+mm,mm,mm_N6144_tile32_block32_cluster4,6144,32,32,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(192, 192, 1)",1,1906.17990400,1906.17990400,243.3435
+mm,mm,mm_N6144_tile32_block32_cluster4,6144,32,32,4,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(192, 192, 1)",1,504.67804800,504.67804800,919.1136
+mm,mm,mm_N6144_tile32_block32_cluster8,6144,32,32,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(192, 192, 1)",1,3051.02512000,3051.02512000,152.0330
+mm,mm,mm_N6144_tile32_block32_cluster8,6144,32,32,8,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(192, 192, 1)",1,766.47148800,766.47148800,605.1842
+mm,mm,mm_N6144_tile64_block16_cluster1,6144,64,16,1,matmul_global,"void matmul_global<64, 16>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,82.63094400,82.63094400,5613.5927
+mm,mm,mm_N6144_tile64_block16_cluster1,6144,64,16,1,matmul_baseline,"void matmul_baseline<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,56.96387200,56.96387200,8142.9940
+mm,mm,mm_N6144_tile64_block16_cluster1,6144,64,16,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,119.78585600,119.78585600,3872.3810
+mm,mm,mm_N6144_tile64_block16_cluster1,6144,64,16,1,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,119.59769600,119.59769600,3878.4733
+mm,mm,mm_N6144_tile64_block16_cluster2,6144,64,16,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,221.23596800,221.23596800,2096.6594
+mm,mm,mm_N6144_tile64_block16_cluster2,6144,64,16,2,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,106.92412800,106.92412800,4338.1833
+mm,mm,mm_N6144_tile64_block16_cluster4,6144,64,16,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,418.34832000,418.34832000,1108.7805
+mm,mm,mm_N6144_tile64_block16_cluster4,6144,64,16,4,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,158.04000000,158.04000000,2935.0574
+mm,mm,mm_N6144_tile64_block16_cluster8,6144,64,16,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,742.77558400,742.77558400,624.4907
+mm,mm,mm_N6144_tile64_block16_cluster8,6144,64,16,8,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(96, 96, 1)",1,208.72435200,208.72435200,2222.3400
+mm,mm,mm_N6144_tile64_block32_cluster1,6144,64,32,1,matmul_global,"void matmul_global<64, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,231.61580800,231.61580800,2002.6978
+mm,mm,mm_N6144_tile64_block32_cluster1,6144,64,32,1,matmul_baseline,"void matmul_baseline<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,114.57203200,114.57203200,4048.6012
+mm,mm,mm_N6144_tile64_block32_cluster1,6144,64,32,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,177.11849600,177.11849600,2618.9047
+mm,mm,mm_N6144_tile64_block32_cluster1,6144,64,32,1,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,157.34816000,157.34816000,2947.9625
+mm,mm,mm_N6144_tile64_block32_cluster2,6144,64,32,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,263.77216000,263.77216000,1758.5498
+mm,mm,mm_N6144_tile64_block32_cluster2,6144,64,32,2,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,157.58652800,157.58652800,2943.5033
+mm,mm,mm_N6144_tile64_block32_cluster4,6144,64,32,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,946.32662400,946.32662400,490.1653
+mm,mm,mm_N6144_tile64_block32_cluster4,6144,64,32,4,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,227.79926400,227.79926400,2036.2510
+mm,mm,mm_N6144_tile64_block32_cluster8,6144,64,32,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,1501.89945600,1501.89945600,308.8466
+mm,mm,mm_N6144_tile64_block32_cluster8,6144,64,32,8,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(96, 96, 1)",1,370.92915200,370.92915200,1250.5258
+mm,mm,mm_N6144_tile128_block16_cluster1,6144,128,16,1,matmul_global,"void matmul_global<128, 16>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,180.90336000,180.90336000,2564.1120
+mm,mm,mm_N6144_tile128_block16_cluster1,6144,128,16,1,matmul_baseline,"void matmul_baseline<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,649.39740800,649.39740800,714.2875
+mm,mm,mm_N6144_tile128_block16_cluster1,6144,128,16,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,649.82185600,649.82185600,713.8210
+mm,mm,mm_N6144_tile128_block16_cluster1,6144,128,16,1,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,485.92985600,485.92985600,954.5749
+mm,mm,mm_N6144_tile128_block16_cluster2,6144,128,16,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,650.38262400,650.38262400,713.2055
+mm,mm,mm_N6144_tile128_block16_cluster2,6144,128,16,2,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,478.32246400,478.32246400,969.7568
+mm,mm,mm_N6144_tile128_block16_cluster4,6144,128,16,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,651.06288000,651.06288000,712.4603
+mm,mm,mm_N6144_tile128_block16_cluster4,6144,128,16,4,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,484.88592000,484.88592000,956.6301
+mm,mm,mm_N6144_tile128_block16_cluster8,6144,128,16,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,643.42688000,643.42688000,720.9156
+mm,mm,mm_N6144_tile128_block16_cluster8,6144,128,16,8,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(48, 48, 1)",1,626.89107200,626.89107200,739.9315
+mm,mm,mm_N6144_tile128_block32_cluster1,6144,128,32,1,matmul_global,"void matmul_global<128, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,106.04083200,106.04083200,4374.3194
+mm,mm,mm_N6144_tile128_block32_cluster1,6144,128,32,1,matmul_baseline,"void matmul_baseline<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,56.43340800,56.43340800,8219.5367
+mm,mm,mm_N6144_tile128_block32_cluster1,6144,128,32,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,81.06684800,81.06684800,5721.9009
+mm,mm,mm_N6144_tile128_block32_cluster1,6144,128,32,1,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,69.23619200,69.23619200,6699.6242
+mm,mm,mm_N6144_tile128_block32_cluster2,6144,128,32,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,128.04035200,128.04035200,3622.7366
+mm,mm,mm_N6144_tile128_block32_cluster2,6144,128,32,2,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,72.40611200,72.40611200,6406.3165
+mm,mm,mm_N6144_tile128_block32_cluster4,6144,128,32,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,467.93760000,467.93760000,991.2785
+mm,mm,mm_N6144_tile128_block32_cluster4,6144,128,32,4,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,108.69552000,108.69552000,4267.4847
+mm,mm,mm_N6144_tile128_block32_cluster8,6144,128,32,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,763.51472000,763.51472000,607.5279
+mm,mm,mm_N6144_tile128_block32_cluster8,6144,128,32,8,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(48, 48, 1)",1,176.17542400,176.17542400,2632.9238
+mm,mm,mm_N8192_tile32_block16_cluster1,8192,32,16,1,matmul_global,"void matmul_global<32, 16>(float *, float *, float *, int)","(16, 16, 1)","(256, 256, 1)",1,424.03865600,424.03865600,2592.9514
+mm,mm,mm_N8192_tile32_block16_cluster1,8192,32,16,1,matmul_baseline,"void matmul_baseline<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(256, 256, 1)",1,270.78953600,270.78953600,4060.3919
+mm,mm,mm_N8192_tile32_block16_cluster1,8192,32,16,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(256, 256, 1)",1,593.07974400,593.07974400,1853.9018
+mm,mm,mm_N8192_tile32_block16_cluster1,8192,32,16,1,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(256, 256, 1)",1,590.77446400,590.77446400,1861.1360
+mm,mm,mm_N8192_tile32_block16_cluster2,8192,32,16,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(256, 256, 1)",1,1100.88972800,1100.88972800,998.7482
+mm,mm,mm_N8192_tile32_block16_cluster2,8192,32,16,2,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(256, 256, 1)",1,581.93635200,581.93635200,1889.4019
+mm,mm,mm_N8192_tile32_block16_cluster4,8192,32,16,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(256, 256, 1)",1,2081.50771200,2081.50771200,528.2285
+mm,mm,mm_N8192_tile32_block16_cluster4,8192,32,16,4,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(256, 256, 1)",1,770.69977600,770.69977600,1426.6406
+mm,mm,mm_N8192_tile32_block16_cluster8,8192,32,16,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(256, 256, 1)",1,3707.03475200,3707.03475200,296.6014
+mm,mm,mm_N8192_tile32_block16_cluster8,8192,32,16,8,matmul_dsm_push,"void matmul_dsm_push<32, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(256, 256, 1)",1,1022.92150400,1022.92150400,1074.8739
+mm,mm,mm_N8192_tile32_block32_cluster1,8192,32,32,1,matmul_global,"void matmul_global<32, 32>(float *, float *, float *, int)","(32, 32, 1)","(256, 256, 1)",1,916.11945600,916.11945600,1200.1837
+mm,mm,mm_N8192_tile32_block32_cluster1,8192,32,32,1,matmul_baseline,"void matmul_baseline<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(256, 256, 1)",1,449.87491200,449.87491200,2444.0386
+mm,mm,mm_N8192_tile32_block32_cluster1,8192,32,32,1,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(256, 256, 1)",1,944.39609600,944.39609600,1164.2484
+mm,mm,mm_N8192_tile32_block32_cluster1,8192,32,32,1,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(256, 256, 1)",1,908.28275200,908.28275200,1210.5389
+mm,mm,mm_N8192_tile32_block32_cluster2,8192,32,32,2,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(256, 256, 1)",1,1293.36416000,1293.36416000,850.1176
+mm,mm,mm_N8192_tile32_block32_cluster2,8192,32,32,2,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(256, 256, 1)",1,861.78665600,861.78665600,1275.8513
+mm,mm,mm_N8192_tile32_block32_cluster4,8192,32,32,4,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(256, 256, 1)",1,4513.89916800,4513.89916800,243.5836
+mm,mm,mm_N8192_tile32_block32_cluster4,8192,32,32,4,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(256, 256, 1)",1,1190.69667200,1190.69667200,923.4187
+mm,mm,mm_N8192_tile32_block32_cluster8,8192,32,32,8,matmul_dsm_pull,"void matmul_dsm_pull<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(256, 256, 1)",1,7226.60732800,7226.60732800,152.1477
+mm,mm,mm_N8192_tile32_block32_cluster8,8192,32,32,8,matmul_dsm_push,"void matmul_dsm_push<32, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(256, 256, 1)",1,1813.38409600,1813.38409600,606.3314
+mm,mm,mm_N8192_tile64_block16_cluster1,8192,64,16,1,matmul_global,"void matmul_global<64, 16>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,209.77523200,209.77523200,5241.3796
+mm,mm,mm_N8192_tile64_block16_cluster1,8192,64,16,1,matmul_baseline,"void matmul_baseline<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,136.77062400,136.77062400,8039.0920
+mm,mm,mm_N8192_tile64_block16_cluster1,8192,64,16,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,281.40259200,281.40259200,3907.2548
+mm,mm,mm_N8192_tile64_block16_cluster1,8192,64,16,1,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,283.87516800,283.87516800,3873.2223
+mm,mm,mm_N8192_tile64_block16_cluster2,8192,64,16,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,526.04038400,526.04038400,2090.1658
+mm,mm,mm_N8192_tile64_block16_cluster2,8192,64,16,2,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,265.75584000,265.75584000,4137.3000
+mm,mm,mm_N8192_tile64_block16_cluster4,8192,64,16,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,991.48467200,991.48467200,1108.9547
+mm,mm,mm_N8192_tile64_block16_cluster4,8192,64,16,4,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,373.69830400,373.69830400,2942.2441
+mm,mm,mm_N8192_tile64_block16_cluster8,8192,64,16,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,1760.43152000,1760.43152000,624.5694
+mm,mm,mm_N8192_tile64_block16_cluster8,8192,64,16,8,matmul_dsm_push,"void matmul_dsm_push<64, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(128, 128, 1)",1,492.43932800,492.43932800,2232.7860
+mm,mm,mm_N8192_tile64_block32_cluster1,8192,64,32,1,matmul_global,"void matmul_global<64, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,544.82336000,544.82336000,2018.1066
+mm,mm,mm_N8192_tile64_block32_cluster1,8192,64,32,1,matmul_baseline,"void matmul_baseline<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,269.76374400,269.76374400,4075.8317
+mm,mm,mm_N8192_tile64_block32_cluster1,8192,64,32,1,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,418.52051200,418.52051200,2627.1392
+mm,mm,mm_N8192_tile64_block32_cluster1,8192,64,32,1,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,371.32192000,371.32192000,2961.0739
+mm,mm,mm_N8192_tile64_block32_cluster2,8192,64,32,2,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,623.21670400,623.21670400,1764.2525
+mm,mm,mm_N8192_tile64_block32_cluster2,8192,64,32,2,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,371.53769600,371.53769600,2959.3542
+mm,mm,mm_N8192_tile64_block32_cluster4,8192,64,32,4,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,2240.94870400,2240.94870400,490.6456
+mm,mm,mm_N8192_tile64_block32_cluster4,8192,64,32,4,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,539.02873600,539.02873600,2039.8015
+mm,mm,mm_N8192_tile64_block32_cluster8,8192,64,32,8,matmul_dsm_pull,"void matmul_dsm_pull<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,3523.76131200,3523.76131200,312.0278
+mm,mm,mm_N8192_tile64_block32_cluster8,8192,64,32,8,matmul_dsm_push,"void matmul_dsm_push<64, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(128, 128, 1)",1,876.43251200,876.43251200,1254.5309
+mm,mm,mm_N8192_tile128_block16_cluster1,8192,128,16,1,matmul_global,"void matmul_global<128, 16>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,425.52313600,425.52313600,2583.9056
+mm,mm,mm_N8192_tile128_block16_cluster1,8192,128,16,1,matmul_baseline,"void matmul_baseline<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,1581.57449600,1581.57449600,695.2007
+mm,mm,mm_N8192_tile128_block16_cluster1,8192,128,16,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,1546.98508800,1546.98508800,710.7448
+mm,mm,mm_N8192_tile128_block16_cluster1,8192,128,16,1,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,1129.71507200,1129.71507200,973.2645
+mm,mm,mm_N8192_tile128_block16_cluster2,8192,128,16,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,1554.65651200,1554.65651200,707.2377
+mm,mm,mm_N8192_tile128_block16_cluster2,8192,128,16,2,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,1131.67027200,1131.67027200,971.5830
+mm,mm,mm_N8192_tile128_block16_cluster4,8192,128,16,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,1554.08889600,1554.08889600,707.4960
+mm,mm,mm_N8192_tile128_block16_cluster4,8192,128,16,4,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,1156.33142400,1156.33142400,950.8620
+mm,mm,mm_N8192_tile128_block16_cluster8,8192,128,16,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,1567.82547200,1567.82547200,701.2972
+mm,mm,mm_N8192_tile128_block16_cluster8,8192,128,16,8,matmul_dsm_push,"void matmul_dsm_push<128, 16, 32>(float *, float *, float *, int)","(16, 16, 1)","(64, 64, 1)",1,1470.93737600,1470.93737600,747.4904
+mm,mm,mm_N8192_tile128_block32_cluster1,8192,128,32,1,matmul_global,"void matmul_global<128, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,262.40803200,262.40803200,4190.0837
+mm,mm,mm_N8192_tile128_block32_cluster1,8192,128,32,1,matmul_baseline,"void matmul_baseline<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,136.51622400,136.51622400,8054.0730
+mm,mm,mm_N8192_tile128_block32_cluster1,8192,128,32,1,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,194.61753600,194.61753600,5649.6020
+mm,mm,mm_N8192_tile128_block32_cluster1,8192,128,32,1,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,166.12764800,166.12764800,6618.4747
+mm,mm,mm_N8192_tile128_block32_cluster2,8192,128,32,2,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,306.02636800,306.02636800,3592.8657
+mm,mm,mm_N8192_tile128_block32_cluster2,8192,128,32,2,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,172.98624000,172.98624000,6356.0641
+mm,mm,mm_N8192_tile128_block32_cluster4,8192,128,32,4,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,1117.52508800,1117.52508800,983.8809
+mm,mm,mm_N8192_tile128_block32_cluster4,8192,128,32,4,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,259.69961600,259.69961600,4233.7823
+mm,mm,mm_N8192_tile128_block32_cluster8,8192,128,32,8,matmul_dsm_pull,"void matmul_dsm_pull<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,1806.61456000,1806.61456000,608.6033
+mm,mm,mm_N8192_tile128_block32_cluster8,8192,128,32,8,matmul_dsm_push,"void matmul_dsm_push<128, 32, 32>(float *, float *, float *, int)","(32, 32, 1)","(64, 64, 1)",1,420.49075200,420.49075200,2614.8295
