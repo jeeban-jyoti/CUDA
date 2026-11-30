@@ -1,0 +1,14 @@
+app: srad - Rodinia SRAD v2 anisotropic diffusion (reduction + 2-stage stencil per iteration)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=37 ny=45 iters=4 steps=1 tile_x=8 tile_y=8 bx=32 by=1 lambda=500 cluster=2 cshape=2 reps=1 warmup=0 check=2 run=0 seed=1
+stencil: radius 1, 2 steps per launch (ghost zone 2), 4 launches; cluster 1x2 covers 8x16 cells
+
+baseline_non_dsm_kernel  grid 5x6x1  block 32x1x1  smem 2304 B
+    8 launches  blocks/SM 24  time 0.0876 ms (min 0.0876 ms)
+    check vs CPU reference: ✓ OK (3330 values, max abs diff 2.38e-07)
+dsm_implemented_kernel   grid 5x6x1  block 32x1x1  cluster 1x2x1  smem 2688 B
+    8 launches  max active clusters 70  time 0.0888 ms (min 0.0888 ms)
+    check vs CPU reference: ✓ OK (3330 values, max abs diff 2.38e-07)
+    check vs baseline:      ✓ OK (3330 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.9863
+RESULT app=srad status=OK base_ms=0.08762 dsm_ms=0.08883 speedup=0.98631 base_launches=8 dsm_launches=8 base_smem=2304 dsm_smem=2688 cluster_dims=1x2x1 max_active_clusters=70 base_blocks_per_sm=24 nx=37 ny=45 iters=4 steps=1 tile_x=8 tile_y=8 bx=32 by=1 lambda=500 cluster=2 cshape=2 reps=1 warmup=0 check=2 run=0 seed=1

@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+needleman_wunsch,needleman_wunsch,baseline_non_dsm_kernel,n=2048,2,needleman_wunsch_base_s0a1_c1,role=base point=s0a1 cluster=1 n=2048 tile=16,0.00828288,0.00969984,1.1711,
+needleman_wunsch,needleman_wunsch,baseline_non_dsm_kernel,n=4096,2,needleman_wunsch_base_s1a1_c1,role=base point=s1a1 cluster=1 n=4096 tile=16,0.00826368,0.00953280,1.1536,
+needleman_wunsch,needleman_wunsch,baseline_non_dsm_kernel,n=8192,2,needleman_wunsch_base_s2a1_c1,role=base point=s2a1 cluster=1 n=8192 tile=16,0.00813696,0.00960256,1.1801,
+needleman_wunsch,needleman_wunsch,dsm_implemented_kernel,n=2048,8,needleman_wunsch_dsm_s0a1_c1,role=dsm point=s0a1 cluster=1 n=2048 tile=16,0.01063744,0.10977493,10.3197,
+needleman_wunsch,needleman_wunsch,dsm_implemented_kernel,n=4096,8,needleman_wunsch_dsm_s1a1_c1,role=dsm point=s1a1 cluster=1 n=4096 tile=16,0.01072128,0.11002942,10.2627,
+needleman_wunsch,needleman_wunsch,dsm_implemented_kernel,n=8192,8,needleman_wunsch_dsm_s2a1_c1,role=dsm point=s2a1 cluster=1 n=8192 tile=16,0.01057984,0.17147072,16.2073,

@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+transpose,transpose,baseline_non_dsm_kernel,rows=2048 cols=2048,2,transpose_base_s0a1_c1,role=base point=s0a1 cluster=1 rows=2048 cols=2048 tile=16,0.03648000,0.03705600,1.0158,
+transpose,transpose,baseline_non_dsm_kernel,rows=4096 cols=4096,2,transpose_base_s1a1_c1,role=base point=s1a1 cluster=1 rows=4096 cols=4096 tile=16,0.20780800,0.20988800,1.0100,
+transpose,transpose,baseline_non_dsm_kernel,rows=8192 cols=8192,2,transpose_base_s2a1_c1,role=base point=s2a1 cluster=1 rows=8192 cols=8192 tile=16,0.99913600,1.00076800,1.0016,
+transpose,transpose,dsm_implemented_kernel,rows=2048 cols=2048,8,transpose_dsm_s0a0_c1,role=dsm point=s0a0 cluster=1 rows=2048 cols=2048 tile=32,0.11187200,1.31712000,11.7735,
+transpose,transpose,dsm_implemented_kernel,rows=4096 cols=4096,8,transpose_dsm_s1a0_c1,role=dsm point=s1a0 cluster=1 rows=4096 cols=4096 tile=32,0.48176000,5.21516800,10.8252,
+transpose,transpose,dsm_implemented_kernel,rows=8192 cols=8192,8,transpose_dsm_s2a0_c1,role=dsm point=s2a0 cluster=1 rows=8192 cols=8192 tile=32,1.96460800,20.69043200,10.5316,

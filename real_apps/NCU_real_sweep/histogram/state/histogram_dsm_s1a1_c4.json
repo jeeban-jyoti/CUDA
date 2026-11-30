@@ -1,0 +1,26 @@
+{
+ "tag": "histogram_dsm_s1a1_c4",
+ "app": "histogram",
+ "variant": "histogram",
+ "params": {
+  "role": "dsm",
+  "point": "s1a1",
+  "cluster": 4,
+  "n": 16777216,
+  "bins": 16384
+ },
+ "status": "OK",
+ "exit_code": 0,
+ "profile_s": 3,
+ "report_bytes": 405056,
+ "report": "",
+ "csv": true,
+ "launches": 1,
+ "kernels": "dsm_implemented_kernel",
+ "fingerprint": "58f96859c69dea3f",
+ "gpu": "[1] NVIDIA RTX PRO 4000 Blackwell, 12.0, 595.99.02",
+ "host": "jeevan@10.10.68.102",
+ "command": "cd '/home/jeevan/cuda/btp_apps/Application Codes/build/real_apps' && CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 timeout -k 30 600 /opt/nvidia/nsight-compute/2026.2.1/ncu --force-overwrite --export '/home/jeevan/cuda/btp_apps/Application Codes/NCU_jobs_filtered/histogram_dsm_s1a1_c4/report' --target-processes all --section LaunchStats --section Occupancy --section MemoryWorkloadAnalysis --section SourceCounters --metrics lts__t_sectors_srcunit_tex_op_read.sum,lts__t_requests_srcunit_tex_op_read.sum,dram__sectors_op_read.sum,lts__t_sector_op_read_hit_rate.pct,lts__t_sectors_srcunit_tex_op_read_lookup_hit.sum,lts__t_sectors_srcunit_tex_op_read_lookup_miss.sum,lts__t_sector_hit_rate.pct,l1tex__t_sector_pipe_lsu_mem_global_op_ld_hit_rate.pct,l1tex__t_sectors_pipe_lsu_mem_global_op_ld_lookup_miss.sum,l1tex__t_sectors_pipe_lsu_mem_global_op_ld.sum,l1tex__t_requests_pipe_lsu_mem_global_op_ld.sum,smsp__sass_inst_executed_op_global_ld.sum,l1tex__m_xbar2l1tex_read_bytes.sum,smsp__inst_executed_op_ldgsts.sum,sm__sass_l1tex_t_sectors_pipe_lsu_mem_global_op_ldgsts_cache_bypass.sum,lts__t_sectors_srcunit_tex_op_write.sum,lts__t_requests_srcunit_tex_op_write.sum,lts__t_sector_op_write_hit_rate.pct,dram__sectors_op_write.sum,smsp__sass_inst_executed_op_global_st.sum,l1tex__m_l1tex2xbar_write_bytes.sum,l1tex__t_requests_pipe_lsu_mem_global_op_atom.sum,l1tex__t_sectors_pipe_lsu_mem_global_op_atom.sum,l1tex__t_requests_pipe_lsu_mem_global_op_red.sum,l1tex__t_sectors_pipe_lsu_mem_global_op_red.sum,smsp__inst_executed_op_global_red.sum,smsp__inst_executed_op_generic_atom_dot_alu.sum,smsp__inst_executed_op_generic_atom_dot_cas.sum,lts__t_sectors_srcunit_tex_op_atom.sum,lts__t_sectors_srcunit_tex_op_red.sum,lts__t_requests_srcunit_tex_op_atom_dot_cas.sum,lts__d_atomic_input_cycles_active.avg.pct_of_peak_sustained_elapsed,lts__t_sectors_srcunit_tex_op_atom.sum.pct_of_peak_sustained_elapsed,smsp__sass_inst_executed_op_local_ld.sum,l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum,l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum,smsp__sass_inst_executed_op_shared_ld.sum,smsp__sass_inst_executed_op_shared_st.sum,smsp__inst_executed_op_shared_atom.sum,l1tex__data_pipe_lsu_wavefronts_mem_shared.sum.pct_of_peak_sustained_elapsed,l1tex__data_bank_conflicts_pipe_lsu_mem_shared.sum,l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_atom.sum,sm__mio_inst_issued.avg.pct_of_peak_sustained_elapsed,smsp__average_warps_issue_stalled_mio_throttle_per_issue_active.ratio,smsp__average_warps_issue_stalled_short_scoreboard_per_issue_active.ratio,smsp__average_warps_issue_stalled_long_scoreboard_per_issue_active.ratio,smsp__average_warps_issue_stalled_lg_throttle_per_issue_active.ratio,smsp__average_warp_latency_per_inst_issued.ratio,smsp__warps_eligible.avg.per_cycle_active,smsp__issue_active.avg.pct_of_peak_sustained_active,l1tex__lsuin_requests.avg.pct_of_peak_sustained_elapsed,gpu__compute_memory_throughput.avg.pct_of_peak_sustained_elapsed,sm__throughput.avg.pct_of_peak_sustained_elapsed,gpu__dram_throughput.avg.pct_of_peak_sustained_elapsed,lts__throughput.avg.pct_of_peak_sustained_elapsed,l1tex__throughput.avg.pct_of_peak_sustained_elapsed,sm__memory_throughput.avg.pct_of_peak_sustained_elapsed,sm__pipe_fma_cycles_active.avg.pct_of_peak_sustained_active,sm__inst_executed_pipe_alu.avg.pct_of_peak_sustained_active,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_active,sm__inst_executed_pipe_lsu.avg.pct_of_peak_sustained_active,smsp__sass_thread_inst_executed_op_ffma_pred_on.sum.per_cycle_elapsed,smsp__average_warps_issue_stalled_math_pipe_throttle_per_issue_active.ratio,smsp__average_warps_issue_stalled_barrier_per_issue_active.ratio,smsp__average_warps_issue_stalled_membar_per_issue_active.ratio,smsp__average_warps_issue_stalled_sleeping_per_issue_active.ratio,sm__warps_active.avg.pct_of_peak_sustained_active,sm__cycles_active.avg,sm__cycles_elapsed.avg,smsp__sass_average_data_bytes_per_sector_mem_global_op_ld.ratio,smsp__sass_average_data_bytes_per_sector_mem_global_op_st.ratio,l1tex__t_output_wavefronts_pipe_lsu_mem_global_op_ld.sum,gpu__time_duration.sum,smsp__inst_executed.sum,smsp__cycles_active.avg,lts__t_sectors_srcunit_tex.sum,dram__bytes_op_read.sum,smsp__thread_inst_executed_per_inst_executed.ratio --kernel-name regex:dsm_implemented_kernel --launch-count 50 '/home/jeevan/cuda/btp_apps/Application Codes/build/real_apps/histogram.bin' n=16777216 bins=16384 cluster=4 run=2 check=0 reps=1 warmup=0",
+ "note": "",
+ "finished": "2026-11-29T22:32:21"
+}

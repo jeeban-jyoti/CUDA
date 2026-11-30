@@ -1,0 +1,13 @@
+app: transpose - out-of-place tiled matrix transpose
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: rows=40 cols=20 tile=16 by=2 cluster=1 reps=1 warmup=0 check=2 run=0 seed=1
+
+baseline_non_dsm_kernel  grid 2x3x1  block 16x2x1  smem 1088 B
+    1 launches  blocks/SM 24  time 0.0147 ms (min 0.0147 ms)
+    check vs CPU reference: ✓ OK (800 values, max abs diff 0)
+dsm_implemented_kernel   grid 2x3x1  block 16x2x1  cluster 1x1x1  smem 1088 B
+    1 launches  max active clusters 140  time 0.0070 ms (min 0.0070 ms)
+    check vs CPU reference: ✓ OK (800 values, max abs diff 0)
+    check vs baseline:      ✓ OK (800 values, max abs diff 0)
+speedup (baseline time / DSM time): 2.1009
+RESULT app=transpose status=OK base_ms=0.01466 dsm_ms=0.00698 speedup=2.10092 base_launches=1 dsm_launches=1 base_smem=1088 dsm_smem=1088 cluster_dims=1x1x1 max_active_clusters=140 base_blocks_per_sm=24 rows=40 cols=20 tile=16 by=2 cluster=1 reps=1 warmup=0 check=2 run=0 seed=1

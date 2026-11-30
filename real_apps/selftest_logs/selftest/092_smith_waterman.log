@@ -1,0 +1,10 @@
+app: smith_waterman - Smith-Waterman local alignment, affine gaps (tiled wavefront)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=208 tile=16 open=11 ext=1 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1
+
+baseline_non_dsm_kernel  grid 13x1x1  block 16x1x1  smem 6108 B
+    25 launches  blocks/SM 14  time 0.1484 ms (min 0.1484 ms)
+    check vs CPU reference: ✓ OK (43682 values, max abs diff 0) [H matrix + best score 684]
+dsm_implemented_kernel   grid 16x1x1  block 16x1x1  cluster 16x1x1  smem 6364 B
+    SKIPPED: a 16x1x1 cluster cannot be scheduled (max active clusters 0)
+RESULT app=smith_waterman status=DSM_SKIPPED base_ms=0.14838 dsm_ms=-1.00000 speedup=-1.00000 base_launches=25 dsm_launches=0 base_smem=6108 dsm_smem=6364 cluster_dims=16x1x1 max_active_clusters=0 base_blocks_per_sm=14 n=208 tile=16 open=11 ext=1 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1

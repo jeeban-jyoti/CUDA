@@ -1,0 +1,14 @@
+app: jacobi2d - 2-D Jacobi 5-point relaxation with temporal blocking
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=50 ny=45 iters=9 steps=4 tile_x=8 tile_y=8 bx=32 by=1 cluster=8 cshape=1 reps=1 warmup=0 check=2 run=0 seed=1
+stencil: radius 1, 4 steps per launch (ghost zone 4), 3 launches; cluster 8x1 covers 64x8 cells
+
+baseline_non_dsm_kernel  grid 7x6x1  block 32x1x1  smem 2048 B
+    3 launches  blocks/SM 24  time 0.0539 ms (min 0.0539 ms)
+    check vs CPU reference: ✓ OK (2250 values, max abs diff 0)
+dsm_implemented_kernel   grid 8x6x1  block 32x1x1  cluster 8x1x1  smem 2016 B
+    3 launches  max active clusters 17  time 0.0607 ms (min 0.0607 ms)
+    check vs CPU reference: ✓ OK (2250 values, max abs diff 0)
+    check vs baseline:      ✓ OK (2250 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.8872
+RESULT app=jacobi2d status=OK base_ms=0.05386 dsm_ms=0.06070 speedup=0.88719 base_launches=3 dsm_launches=3 base_smem=2048 dsm_smem=2016 cluster_dims=8x1x1 max_active_clusters=17 base_blocks_per_sm=24 nx=50 ny=45 iters=9 steps=4 tile_x=8 tile_y=8 bx=32 by=1 cluster=8 cshape=1 reps=1 warmup=0 check=2 run=0 seed=1

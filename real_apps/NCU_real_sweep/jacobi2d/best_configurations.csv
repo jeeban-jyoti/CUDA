@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+jacobi2d,jacobi2d,baseline_non_dsm_kernel,nx=1024 ny=1024,2,jacobi2d_base_s0a1_c1,role=base point=s0a1 cluster=1 nx=1024 ny=1024 steps=2 iters=32,0.02625200,0.03994000,1.5214,
+jacobi2d,jacobi2d,baseline_non_dsm_kernel,nx=2048 ny=2048,2,jacobi2d_base_s1a1_c1,role=base point=s1a1 cluster=1 nx=2048 ny=2048 steps=2 iters=32,0.08295600,0.12191600,1.4696,
+jacobi2d,jacobi2d,baseline_non_dsm_kernel,nx=4096 ny=4096,2,jacobi2d_base_s2a1_c1,role=base point=s2a1 cluster=1 nx=4096 ny=4096 steps=2 iters=32,0.31618400,0.45575600,1.4414,
+jacobi2d,jacobi2d,dsm_implemented_kernel,nx=1024 ny=1024,8,jacobi2d_dsm_s0a1_c1,role=dsm point=s0a1 cluster=1 nx=1024 ny=1024 steps=2 iters=32,0.04778800,0.08374800,1.7525,
+jacobi2d,jacobi2d,dsm_implemented_kernel,nx=2048 ny=2048,8,jacobi2d_dsm_s1a1_c1,role=dsm point=s1a1 cluster=1 nx=2048 ny=2048 steps=2 iters=32,0.17003600,0.31530400,1.8543,
+jacobi2d,jacobi2d,dsm_implemented_kernel,nx=4096 ny=4096,8,jacobi2d_dsm_s2a1_c1,role=dsm point=s2a1 cluster=1 nx=4096 ny=4096 steps=2 iters=32,0.68243800,1.24894400,1.8301,

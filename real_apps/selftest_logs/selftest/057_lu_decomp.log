@@ -1,0 +1,13 @@
+app: lu_decomp - blocked LU decomposition without pivoting (Rodinia lud)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=48 tile=16 by=4 cluster=1 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1
+
+baseline_non_dsm_kernel  grid 2x2x1  block 16x4x1  smem 2176 B
+    7 launches  blocks/SM 16  time 0.0821 ms (min 0.0821 ms)
+    check vs CPU reference: ✓ OK (2304 values, max abs diff 1.41e-05) [L*U vs A, sampled]
+dsm_implemented_kernel   grid 2x2x1  block 16x4x1  cluster 1x1x1  smem 2176 B
+    7 launches  max active clusters 140  time 0.0757 ms (min 0.0757 ms)
+    check vs CPU reference: ✓ OK (2304 values, max abs diff 1.41e-05) [L*U vs A, sampled]
+    check vs baseline:      ✓ OK (2304 values, max abs diff 0)
+speedup (baseline time / DSM time): 1.0854
+RESULT app=lu_decomp status=OK base_ms=0.08214 dsm_ms=0.07568 speedup=1.08541 base_launches=7 dsm_launches=7 base_smem=2176 dsm_smem=2176 cluster_dims=1x1x1 max_active_clusters=140 base_blocks_per_sm=16 n=48 tile=16 by=4 cluster=1 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1

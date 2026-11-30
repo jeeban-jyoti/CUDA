@@ -1,0 +1,14 @@
+app: game_of_life - Conway's Game of Life on a torus, temporal blocking
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=100 ny=60 iters=9 steps=4 tile_x=16 tile_y=8 bx=16 by=4 density=30 cluster=4 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1
+stencil: radius 1, 4 steps per launch (ghost zone 4), 3 launches; cluster 2x2 covers 32x16 cells
+
+baseline_non_dsm_kernel  grid 7x8x1  block 16x4x1  smem 768 B
+    3 launches  blocks/SM 24  time 0.0259 ms (min 0.0259 ms)
+    check vs CPU reference: ✓ OK (6000 values, max abs diff 0)
+dsm_implemented_kernel   grid 8x8x1  block 16x4x1  cluster 2x2x1  smem 616 B
+    3 launches  max active clusters 35  time 0.0292 ms (min 0.0292 ms)
+    check vs CPU reference: ✓ OK (6000 values, max abs diff 0)
+    check vs baseline:      ✓ OK (6000 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.8880
+RESULT app=game_of_life status=OK base_ms=0.02589 dsm_ms=0.02915 speedup=0.88804 base_launches=3 dsm_launches=3 base_smem=768 dsm_smem=616 cluster_dims=2x2x1 max_active_clusters=35 base_blocks_per_sm=24 nx=100 ny=60 iters=9 steps=4 tile_x=16 tile_y=8 bx=16 by=4 density=30 cluster=4 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1

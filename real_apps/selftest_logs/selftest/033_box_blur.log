@@ -1,0 +1,14 @@
+app: box_blur - box (mean) filter of an 8-bit image, integer separable sums
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=33 ny=41 radius=3 tile_x=8 tile_y=8 bx=32 by=1 cluster=2 cshape=1 reps=1 warmup=0 check=2 run=0 seed=1
+filter: radius 3, tile 8x8 (+halo 14x14), cluster 2x1 covers 16x8 pixels
+
+baseline_non_dsm_kernel  grid 5x6x1  block 32x1x1  smem 656 B
+    1 launches  blocks/SM 24  time 0.0220 ms (min 0.0220 ms)
+    check vs CPU reference: ✓ OK (1353 values, max abs diff 0)
+dsm_implemented_kernel   grid 6x6x1  block 32x1x1  cluster 2x1x1  smem 656 B
+    1 launches  max active clusters 70  time 0.0146 ms (min 0.0146 ms)
+    check vs CPU reference: ✓ OK (1353 values, max abs diff 0)
+    check vs baseline:      ✓ OK (1353 values, max abs diff 0)
+speedup (baseline time / DSM time): 1.5088
+RESULT app=box_blur status=OK base_ms=0.02202 dsm_ms=0.01459 speedup=1.50877 base_launches=1 dsm_launches=1 base_smem=656 dsm_smem=656 cluster_dims=2x1x1 max_active_clusters=70 base_blocks_per_sm=24 nx=33 ny=41 radius=3 tile_x=8 tile_y=8 bx=32 by=1 cluster=2 cshape=1 reps=1 warmup=0 check=2 run=0 seed=1

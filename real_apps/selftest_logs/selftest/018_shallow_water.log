@@ -1,0 +1,14 @@
+app: shallow_water - 2-D shallow-water equations, Lax-Friedrichs, temporal blocking
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=80 ny=60 iters=8 steps=3 tile_x=16 tile_y=8 bx=16 by=4 cluster=4 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1
+stencil: radius 1, 3 steps per launch (ghost zone 3), 3 launches; cluster 2x2 covers 32x16 cells
+
+baseline_non_dsm_kernel  grid 5x8x1  block 16x4x1  smem 7392 B
+    3 launches  blocks/SM 12  time 0.0338 ms (min 0.0338 ms)
+    check vs CPU reference: ✓ OK (14400 values, max abs diff 2.41e-07)
+dsm_implemented_kernel   grid 6x8x1  block 16x4x1  cluster 2x2x1  smem 6552 B
+    3 launches  max active clusters 35  time 0.0352 ms (min 0.0352 ms)
+    check vs CPU reference: ✓ OK (14400 values, max abs diff 2.41e-07)
+    check vs baseline:      ✓ OK (14400 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.9591
+RESULT app=shallow_water status=OK base_ms=0.03376 dsm_ms=0.03520 speedup=0.95909 base_launches=3 dsm_launches=3 base_smem=7392 dsm_smem=6552 cluster_dims=2x2x1 max_active_clusters=35 base_blocks_per_sm=12 nx=80 ny=60 iters=8 steps=3 tile_x=16 tile_y=8 bx=16 by=4 cluster=4 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1

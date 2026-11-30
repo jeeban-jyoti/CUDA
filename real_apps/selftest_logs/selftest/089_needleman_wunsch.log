@@ -1,0 +1,13 @@
+app: needleman_wunsch - Needleman-Wunsch alignment matrix (tiled wavefront, Rodinia nw)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=272 tile=16 pen=4 cluster=8 reps=1 warmup=0 check=2 run=0 seed=1
+
+baseline_non_dsm_kernel  grid 17x1x1  block 16x1x1  smem 3656 B
+    33 launches  blocks/SM 21  time 0.1860 ms (min 0.1860 ms)
+    check vs CPU reference: ✓ OK (74529 values, max abs diff 0)
+dsm_implemented_kernel   grid 24x1x1  block 16x1x1  cluster 8x1x1  smem 3784 B
+    5 launches  max active clusters 17  time 0.2300 ms (min 0.2300 ms)
+    check vs CPU reference: ✓ OK (74529 values, max abs diff 0)
+    check vs baseline:      ✓ OK (74529 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.8087
+RESULT app=needleman_wunsch status=OK base_ms=0.18605 dsm_ms=0.23005 speedup=0.80874 base_launches=33 dsm_launches=5 base_smem=3656 dsm_smem=3784 cluster_dims=8x1x1 max_active_clusters=17 base_blocks_per_sm=21 n=272 tile=16 pen=4 cluster=8 reps=1 warmup=0 check=2 run=0 seed=1

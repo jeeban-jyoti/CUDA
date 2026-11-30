@@ -1,0 +1,12 @@
+app: bfs - BFS distances, region-local asynchronous relaxation (grid + shortcuts)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: side=32 rewire=50000 vb=32 bx=32 src=517 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1
+bfs: 1024 vertices, 4048 edge entries (40 shortcuts), regions of 32 (baseline) / 512 (DSM) vertices
+bfs: 1024 vertices reached, eccentricity of the source 18
+
+baseline_non_dsm_kernel  grid 32x1x1  block 32x1x1  smem 208 B
+    7 launches  blocks/SM 24  time 0.2633 ms (min 0.2633 ms)
+    check vs CPU reference: ✓ OK (1024 values, max abs diff 0) [7 rounds]
+dsm_implemented_kernel   grid 32x1x1  block 32x1x1  cluster 16x1x1  smem 208 B
+    SKIPPED: a 16x1x1 cluster cannot be scheduled (max active clusters 0)
+RESULT app=bfs status=DSM_SKIPPED base_ms=0.26333 dsm_ms=-1.00000 speedup=-1.00000 base_launches=7 dsm_launches=0 base_smem=208 dsm_smem=208 cluster_dims=16x1x1 max_active_clusters=0 base_blocks_per_sm=24 side=32 rewire=50000 vb=32 bx=32 src=517 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1

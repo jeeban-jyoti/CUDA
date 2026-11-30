@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+game_of_life,game_of_life,baseline_non_dsm_kernel,nx=2048 ny=2048,2,game_of_life_base_s0a1_c1,role=base point=s0a1 cluster=1 nx=2048 ny=2048 steps=4 iters=32,0.12214800,0.25046400,2.0505,
+game_of_life,game_of_life,baseline_non_dsm_kernel,nx=4096 ny=4096,2,game_of_life_base_s1a1_c1,role=base point=s1a1 cluster=1 nx=4096 ny=4096 steps=4 iters=32,0.44153200,0.94484000,2.1399,
+game_of_life,game_of_life,baseline_non_dsm_kernel,nx=8192 ny=8192,2,game_of_life_base_s2a1_c1,role=base point=s2a1 cluster=1 nx=8192 ny=8192 steps=4 iters=32,1.71435600,3.71201600,2.1653,
+game_of_life,game_of_life,dsm_implemented_kernel,nx=2048 ny=2048,8,game_of_life_dsm_s0a1_c1,role=dsm point=s0a1 cluster=1 nx=2048 ny=2048 steps=4 iters=32,0.18384800,0.36809600,2.0022,
+game_of_life,game_of_life,dsm_implemented_kernel,nx=4096 ny=4096,8,game_of_life_dsm_s1a1_c1,role=dsm point=s1a1 cluster=1 nx=4096 ny=4096 steps=4 iters=32,0.67865600,1.42514400,2.1000,
+game_of_life,game_of_life,dsm_implemented_kernel,nx=8192 ny=8192,8,game_of_life_dsm_s2a1_c1,role=dsm point=s2a1 cluster=1 nx=8192 ny=8192 steps=4 iters=32,2.66433200,5.64607200,2.1191,

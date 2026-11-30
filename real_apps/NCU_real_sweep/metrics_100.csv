@@ -1,0 +1,101 @@
+metric_id,group,group_name,metric,expected_by_research,collected_via
+1,A,Inter-block data reuse: the traffic DSM can remove,lts__t_sectors_srcunit_tex_op_read.sum,higher -> more gain,--metrics
+2,A,Inter-block data reuse: the traffic DSM can remove,lts__t_requests_srcunit_tex_op_read.sum,higher -> more gain,--metrics
+3,A,Inter-block data reuse: the traffic DSM can remove,dram__sectors_op_read.sum,depends,--metrics
+4,A,Inter-block data reuse: the traffic DSM can remove,lts__t_sector_op_read_hit_rate.pct,higher -> more gain,--metrics
+5,A,Inter-block data reuse: the traffic DSM can remove,lts__t_sectors_srcunit_tex_op_read_lookup_hit.sum,higher -> more gain,--metrics
+6,A,Inter-block data reuse: the traffic DSM can remove,lts__t_sectors_srcunit_tex_op_read_lookup_miss.sum,higher -> less gain,--metrics
+7,A,Inter-block data reuse: the traffic DSM can remove,lts__t_sector_hit_rate.pct,higher -> more gain,--metrics
+8,A,Inter-block data reuse: the traffic DSM can remove,l1tex__t_sector_pipe_lsu_mem_global_op_ld_hit_rate.pct,higher -> less gain,--metrics
+9,A,Inter-block data reuse: the traffic DSM can remove,l1tex__t_sectors_pipe_lsu_mem_global_op_ld_lookup_miss.sum,higher -> more gain,--metrics
+10,A,Inter-block data reuse: the traffic DSM can remove,l1tex__t_sectors_pipe_lsu_mem_global_op_ld.sum,higher -> more gain,--metrics
+11,A,Inter-block data reuse: the traffic DSM can remove,l1tex__t_requests_pipe_lsu_mem_global_op_ld.sum,higher -> more gain,--metrics
+12,A,Inter-block data reuse: the traffic DSM can remove,smsp__sass_inst_executed_op_global_ld.sum,higher -> more gain,--metrics
+13,A,Inter-block data reuse: the traffic DSM can remove,l1tex__m_xbar2l1tex_read_bytes.sum,higher -> more gain,--metrics
+14,A,Inter-block data reuse: the traffic DSM can remove,smsp__inst_executed_op_ldgsts.sum,higher -> more gain,--metrics
+15,A,Inter-block data reuse: the traffic DSM can remove,sm__sass_l1tex_t_sectors_pipe_lsu_mem_global_op_ldgsts_cache_bypass.sum,higher -> more gain,--metrics
+16,B,Writes and block-to-block handoff through global memory,lts__t_sectors_srcunit_tex_op_write.sum,higher -> more gain,--metrics
+17,B,Writes and block-to-block handoff through global memory,lts__t_requests_srcunit_tex_op_write.sum,higher -> more gain,--metrics
+18,B,Writes and block-to-block handoff through global memory,lts__t_sector_op_write_hit_rate.pct,higher -> more gain,--metrics
+19,B,Writes and block-to-block handoff through global memory,dram__sectors_op_write.sum,higher -> less gain,--metrics
+20,B,Writes and block-to-block handoff through global memory,smsp__sass_inst_executed_op_global_st.sum,higher -> more gain,--metrics
+21,B,Writes and block-to-block handoff through global memory,l1tex__m_l1tex2xbar_write_bytes.sum,higher -> more gain,--metrics
+22,C,Global atomics and reductions,l1tex__t_requests_pipe_lsu_mem_global_op_atom.sum,higher -> more gain,--metrics
+23,C,Global atomics and reductions,l1tex__t_sectors_pipe_lsu_mem_global_op_atom.sum,higher -> more gain,--metrics
+24,C,Global atomics and reductions,l1tex__t_requests_pipe_lsu_mem_global_op_red.sum,higher -> more gain,--metrics
+25,C,Global atomics and reductions,l1tex__t_sectors_pipe_lsu_mem_global_op_red.sum,higher -> more gain,--metrics
+26,C,Global atomics and reductions,smsp__inst_executed_op_global_red.sum,higher -> more gain,--metrics
+27,C,Global atomics and reductions,smsp__inst_executed_op_generic_atom_dot_alu.sum,higher -> more gain,--metrics
+28,C,Global atomics and reductions,smsp__inst_executed_op_generic_atom_dot_cas.sum,higher -> more gain,--metrics
+29,C,Global atomics and reductions,lts__t_sectors_srcunit_tex_op_atom.sum,higher -> more gain,--metrics
+30,C,Global atomics and reductions,lts__t_sectors_srcunit_tex_op_red.sum,higher -> more gain,--metrics
+31,C,Global atomics and reductions,lts__t_requests_srcunit_tex_op_atom_dot_cas.sum,higher -> more gain,--metrics
+32,C,Global atomics and reductions,lts__d_atomic_input_cycles_active.avg.pct_of_peak_sustained_elapsed,higher -> more gain,--metrics
+33,C,Global atomics and reductions,lts__t_sectors_srcunit_tex_op_atom.sum.pct_of_peak_sustained_elapsed,higher -> more gain,--metrics
+34,D,Shared-memory capacity and working-set size,launch__shared_mem_per_block,higher -> more gain,section LaunchStats / Occupancy
+35,D,Shared-memory capacity and working-set size,launch__shared_mem_per_block_dynamic,higher -> more gain,section LaunchStats / Occupancy
+36,D,Shared-memory capacity and working-set size,launch__shared_mem_per_block_static,depends,section LaunchStats / Occupancy
+37,D,Shared-memory capacity and working-set size,launch__occupancy_limit_shared_mem,higher -> less gain,section LaunchStats / Occupancy
+38,D,Shared-memory capacity and working-set size,launch__shared_mem_config_size,higher -> more gain,section LaunchStats / Occupancy
+39,D,Shared-memory capacity and working-set size,launch__registers_per_thread,higher -> more gain,section LaunchStats / Occupancy
+40,D,Shared-memory capacity and working-set size,launch__occupancy_limit_registers,depends,section LaunchStats / Occupancy
+41,D,Shared-memory capacity and working-set size,sass__inst_executed_register_spilling,higher -> more gain,section MemoryWorkloadAnalysis
+42,D,Shared-memory capacity and working-set size,smsp__sass_inst_executed_op_local_ld.sum,higher -> more gain,--metrics
+43,D,Shared-memory capacity and working-set size,l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum,higher -> more gain,--metrics
+44,D,Shared-memory capacity and working-set size,l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum,higher -> more gain,--metrics
+45,D,Shared-memory capacity and working-set size,derived__local_spilling_requests_pct,higher -> more gain,section MemoryWorkloadAnalysis
+46,E,Existing shared-memory use and its contention,smsp__sass_inst_executed_op_shared_ld.sum,depends,--metrics
+47,E,Existing shared-memory use and its contention,smsp__sass_inst_executed_op_shared_st.sum,depends,--metrics
+48,E,Existing shared-memory use and its contention,smsp__inst_executed_op_shared_atom.sum,depends,--metrics
+49,E,Existing shared-memory use and its contention,l1tex__data_pipe_lsu_wavefronts_mem_shared.sum.pct_of_peak_sustained_elapsed,higher -> less gain,--metrics
+50,E,Existing shared-memory use and its contention,l1tex__data_bank_conflicts_pipe_lsu_mem_shared.sum,higher -> less gain,--metrics
+51,E,Existing shared-memory use and its contention,l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_atom.sum,higher -> less gain,--metrics
+52,E,Existing shared-memory use and its contention,derived__memory_l1_conflicts_shared_nway,higher -> less gain,section SourceCounters
+53,E,Existing shared-memory use and its contention,derived__memory_l1_wavefronts_shared_excessive,higher -> less gain,section SourceCounters
+54,E,Existing shared-memory use and its contention,sm__mio_inst_issued.avg.pct_of_peak_sustained_elapsed,higher -> less gain,--metrics
+55,E,Existing shared-memory use and its contention,smsp__average_warps_issue_stalled_mio_throttle_per_issue_active.ratio,higher -> less gain,--metrics
+56,E,Existing shared-memory use and its contention,smsp__average_warps_issue_stalled_short_scoreboard_per_issue_active.ratio,higher -> less gain,--metrics
+57,F,Memory latency sensitivity,smsp__average_warps_issue_stalled_long_scoreboard_per_issue_active.ratio,higher -> more gain,--metrics
+58,F,Memory latency sensitivity,smsp__average_warps_issue_stalled_lg_throttle_per_issue_active.ratio,higher -> more gain,--metrics
+59,F,Memory latency sensitivity,smsp__average_warp_latency_per_inst_issued.ratio,higher -> more gain,--metrics
+60,F,Memory latency sensitivity,smsp__warps_eligible.avg.per_cycle_active,higher -> less gain,--metrics
+61,F,Memory latency sensitivity,smsp__issue_active.avg.pct_of_peak_sustained_active,higher -> less gain,--metrics
+62,F,Memory latency sensitivity,l1tex__lsuin_requests.avg.pct_of_peak_sustained_elapsed,depends,--metrics
+63,G,Memory-bound or compute-bound,gpu__compute_memory_throughput.avg.pct_of_peak_sustained_elapsed,higher -> more gain,--metrics
+64,G,Memory-bound or compute-bound,sm__throughput.avg.pct_of_peak_sustained_elapsed,higher -> less gain,--metrics
+65,G,Memory-bound or compute-bound,gpu__dram_throughput.avg.pct_of_peak_sustained_elapsed,depends,--metrics
+66,G,Memory-bound or compute-bound,lts__throughput.avg.pct_of_peak_sustained_elapsed,higher -> more gain,--metrics
+67,G,Memory-bound or compute-bound,l1tex__throughput.avg.pct_of_peak_sustained_elapsed,higher -> less gain,--metrics
+68,G,Memory-bound or compute-bound,sm__memory_throughput.avg.pct_of_peak_sustained_elapsed,higher -> less gain,--metrics
+69,G,Memory-bound or compute-bound,sm__pipe_fma_cycles_active.avg.pct_of_peak_sustained_active,higher -> less gain,--metrics
+70,G,Memory-bound or compute-bound,sm__inst_executed_pipe_alu.avg.pct_of_peak_sustained_active,higher -> less gain,--metrics
+71,G,Memory-bound or compute-bound,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_active,depends,--metrics
+72,G,Memory-bound or compute-bound,sm__inst_executed_pipe_lsu.avg.pct_of_peak_sustained_active,depends,--metrics
+73,G,Memory-bound or compute-bound,smsp__sass_thread_inst_executed_op_ffma_pred_on.sum.per_cycle_elapsed,higher -> less gain,--metrics
+74,G,Memory-bound or compute-bound,smsp__average_warps_issue_stalled_math_pipe_throttle_per_issue_active.ratio,higher -> less gain,--metrics
+75,H,Synchronisation and coordination,smsp__average_warps_issue_stalled_barrier_per_issue_active.ratio,higher -> less gain,--metrics
+76,H,Synchronisation and coordination,smsp__average_warps_issue_stalled_membar_per_issue_active.ratio,higher -> more gain,--metrics
+77,H,Synchronisation and coordination,smsp__average_warps_issue_stalled_sleeping_per_issue_active.ratio,higher -> more gain,--metrics
+78,H,Synchronisation and coordination,launch__barrier_count,higher -> less gain,section LaunchStats / Occupancy
+79,H,Synchronisation and coordination,smsp__pcsamp_warps_issue_stalled_barrier,higher -> less gain,section SourceCounters
+80,I,Occupancy and scheduling headroom,sm__warps_active.avg.pct_of_peak_sustained_active,higher -> less gain,--metrics
+81,I,Occupancy and scheduling headroom,sm__maximum_warps_per_active_cycle_pct,depends,section LaunchStats / Occupancy
+82,I,Occupancy and scheduling headroom,launch__occupancy_limit_blocks,depends,section LaunchStats / Occupancy
+83,I,Occupancy and scheduling headroom,launch__occupancy_limit_warps,depends,section LaunchStats / Occupancy
+84,I,Occupancy and scheduling headroom,launch__occupancy_limit_barriers,depends,section LaunchStats / Occupancy
+85,I,Occupancy and scheduling headroom,launch__block_size,depends,section LaunchStats / Occupancy
+86,I,Occupancy and scheduling headroom,launch__grid_size,higher -> more gain,section LaunchStats / Occupancy
+87,I,Occupancy and scheduling headroom,launch__waves_per_multiprocessor,higher -> less gain,section LaunchStats / Occupancy
+88,I,Occupancy and scheduling headroom,launch__thread_count,higher -> more gain,section LaunchStats / Occupancy
+89,I,Occupancy and scheduling headroom,sm__cycles_active.avg,depends,--metrics
+90,I,Occupancy and scheduling headroom,sm__cycles_elapsed.avg,depends,--metrics
+91,J,Access-pattern quality,smsp__sass_average_data_bytes_per_sector_mem_global_op_ld.ratio,higher -> more gain,--metrics
+92,J,Access-pattern quality,smsp__sass_average_data_bytes_per_sector_mem_global_op_st.ratio,higher -> more gain,--metrics
+93,J,Access-pattern quality,derived__memory_l2_theoretical_sectors_global_excessive,higher -> less gain,section SourceCounters
+94,J,Access-pattern quality,l1tex__t_output_wavefronts_pipe_lsu_mem_global_op_ld.sum,higher -> less gain,--metrics
+95,K,Run time and total work,gpu__time_duration.sum,higher -> more gain,--metrics
+96,K,Run time and total work,smsp__inst_executed.sum,depends,--metrics
+97,K,Run time and total work,smsp__cycles_active.avg,depends,--metrics
+98,K,Run time and total work,lts__t_sectors_srcunit_tex.sum,higher -> more gain,--metrics
+99,K,Run time and total work,dram__bytes_op_read.sum,depends,--metrics
+100,K,Run time and total work,smsp__thread_inst_executed_per_inst_executed.ratio,depends,--metrics

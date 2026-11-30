@@ -1,0 +1,14 @@
+app: pathfinder - Rodinia pathfinder DP (pyramid vs DSM edge exchange)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: cols=777 rows=33 ph=10 bx=32 cluster=2 reps=1 warmup=0 check=2 run=0 seed=1
+pathfinder: 777 cols x 33 rows, 10 rows per launch, baseline 12 useful columns per block
+
+baseline_non_dsm_kernel  grid 65x1x1  block 32x1x1  smem 256 B
+    4 launches  blocks/SM 24  time 0.0188 ms (min 0.0188 ms)
+    check vs CPU reference: ✓ OK (777 values, max abs diff 0)
+dsm_implemented_kernel   grid 26x1x1  block 32x1x1  cluster 2x1x1  smem 416 B
+    4 launches  max active clusters 70  time 0.0384 ms (min 0.0384 ms)
+    check vs CPU reference: ✓ OK (777 values, max abs diff 0)
+    check vs baseline:      ✓ OK (777 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.4896
+RESULT app=pathfinder status=OK base_ms=0.01878 dsm_ms=0.03837 speedup=0.48957 base_launches=4 dsm_launches=4 base_smem=256 dsm_smem=416 cluster_dims=2x1x1 max_active_clusters=70 base_blocks_per_sm=24 cols=777 rows=33 ph=10 bx=32 cluster=2 reps=1 warmup=0 check=2 run=0 seed=1

@@ -1,0 +1,14 @@
+app: histogram - privatised histogram (shared vs distributed shared bins)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=9999 bins=77 skew=5 bx=32 grid=3 cluster=1 reps=1 warmup=0 check=2 run=0 seed=1
+histogram: 9999 keys, 77 bins, 3 blocks; baseline bins privatised in shared memory
+
+baseline_non_dsm_kernel  grid 3x1x1  block 32x1x1  smem 308 B
+    1 launches  blocks/SM 24  time 0.0174 ms (min 0.0174 ms)
+    check vs CPU reference: ✓ OK (77 values, max abs diff 0)
+dsm_implemented_kernel   grid 3x1x1  block 32x1x1  cluster 1x1x1  smem 308 B
+    1 launches  max active clusters 140  time 0.0084 ms (min 0.0084 ms)
+    check vs CPU reference: ✓ OK (77 values, max abs diff 0)
+    check vs baseline:      ✓ OK (77 values, max abs diff 0)
+speedup (baseline time / DSM time): 2.0725
+RESULT app=histogram status=OK base_ms=0.01738 dsm_ms=0.00838 speedup=2.07252 base_launches=1 dsm_launches=1 base_smem=308 dsm_smem=308 cluster_dims=1x1x1 max_active_clusters=140 base_blocks_per_sm=24 n=9999 bins=77 skew=5 bx=32 grid=3 cluster=1 reps=1 warmup=0 check=2 run=0 seed=1

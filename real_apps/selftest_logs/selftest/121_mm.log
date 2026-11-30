@@ -1,0 +1,14 @@
+app: mm - SGEMM C = A*B, register-tiled, A/B tiles shared over the cluster
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: m=384 n=256 k=32 tile=128 bk=16 cluster=8 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1
+mm: 384 x 256 x 32, tile 128, bk 16, 0.0 GFLOP
+
+baseline_non_dsm_kernel  grid 2x3x1  block 256x1x1  smem 33280 B
+    1 launches  blocks/SM 2  time 0.0188 ms (min 0.0188 ms)
+    check vs CPU reference: ✓ OK (98304 values, max abs diff 1.86e-06)
+dsm_implemented_kernel   grid 4x4x1  block 256x1x1  cluster 4x2x1  smem 33280 B
+    1 launches  max active clusters 17  time 0.0193 ms (min 0.0193 ms)
+    check vs CPU reference: ✓ OK (98304 values, max abs diff 1.86e-06)
+    check vs baseline:      ✓ OK (98304 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.9735
+RESULT app=mm status=OK base_ms=0.01882 dsm_ms=0.01933 speedup=0.97351 base_launches=1 dsm_launches=1 base_smem=33280 dsm_smem=33280 cluster_dims=4x2x1 max_active_clusters=17 base_blocks_per_sm=2 m=384 n=256 k=32 tile=128 bk=16 cluster=8 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1

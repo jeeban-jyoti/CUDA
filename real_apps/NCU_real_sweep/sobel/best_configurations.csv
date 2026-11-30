@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+sobel,sobel,baseline_non_dsm_kernel,nx=2048 ny=2048,2,sobel_base_s0a0_c1,role=base point=s0a0 cluster=1 nx=2048 ny=2048 ksize=3,0.12268800,0.20217600,1.6479,
+sobel,sobel,baseline_non_dsm_kernel,nx=4096 ny=4096,2,sobel_base_s1a0_c1,role=base point=s1a0 cluster=1 nx=4096 ny=4096 ksize=3,0.48486400,0.78601600,1.6211,
+sobel,sobel,baseline_non_dsm_kernel,nx=8192 ny=8192,2,sobel_base_s2a0_c1,role=base point=s2a0 cluster=1 nx=8192 ny=8192 ksize=3,1.93913600,3.11952000,1.6087,
+sobel,sobel,dsm_implemented_kernel,nx=2048 ny=2048,8,sobel_dsm_s0a0_c1,role=dsm point=s0a0 cluster=1 nx=2048 ny=2048 ksize=3,0.29059200,0.37142400,1.2782,
+sobel,sobel,dsm_implemented_kernel,nx=4096 ny=4096,8,sobel_dsm_s1a0_c1,role=dsm point=s1a0 cluster=1 nx=4096 ny=4096 ksize=3,1.16198400,1.47088000,1.2658,
+sobel,sobel,dsm_implemented_kernel,nx=8192 ny=8192,8,sobel_dsm_s2a0_c1,role=dsm point=s2a0 cluster=1 nx=8192 ny=8192 ksize=3,4.63168000,5.87251200,1.2679,

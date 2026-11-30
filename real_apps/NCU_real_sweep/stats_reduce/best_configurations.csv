@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+stats_reduce,stats_reduce,baseline_non_dsm_kernel,len=16384,8,stats_reduce_base_s1a1_c1,role=base point=s1a1 cluster=1 len=16384 bx=128 nseg=4096,0.44710400,0.59468800,1.3301,
+stats_reduce,stats_reduce,baseline_non_dsm_kernel,len=4096,8,stats_reduce_base_s0a1_c1,role=base point=s0a1 cluster=1 len=4096 bx=128 nseg=4096,0.11712000,0.55580800,4.7456,
+stats_reduce,stats_reduce,baseline_non_dsm_kernel,len=65536,8,stats_reduce_base_s2a1_c1,role=base point=s2a1 cluster=1 len=65536 bx=128 nseg=4096,1.74086400,1.81680000,1.0436,
+stats_reduce,stats_reduce,dsm_implemented_kernel,len=16384,8,stats_reduce_dsm_s1a1_c1,role=dsm point=s1a1 cluster=1 len=16384 bx=128 nseg=4096,0.44720000,1.47552000,3.2995,
+stats_reduce,stats_reduce,dsm_implemented_kernel,len=4096,8,stats_reduce_dsm_s0a1_c1,role=dsm point=s0a1 cluster=1 len=4096 bx=128 nseg=4096,0.14675200,1.20006400,8.1775,
+stats_reduce,stats_reduce,dsm_implemented_kernel,len=65536,8,stats_reduce_dsm_s2a1_c1,role=dsm point=s2a1 cluster=1 len=65536 bx=128 nseg=4096,1.74169600,1.81072000,1.0396,

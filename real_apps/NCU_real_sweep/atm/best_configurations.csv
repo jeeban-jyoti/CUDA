@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+atm,atm,baseline_non_dsm_kernel,accounts=2048,8,atm_base_s0a0_c2,role=base point=s0a0 cluster=2 accounts=2048 hot=0,2.60025600,41.53267200,15.9725,
+atm,atm,baseline_non_dsm_kernel,accounts=32768,8,atm_base_s2a0_c8,role=base point=s2a0 cluster=8 accounts=32768 hot=0,2.07059200,32.36534400,15.6310,
+atm,atm,baseline_non_dsm_kernel,accounts=8192,8,atm_base_s1a0_c2,role=base point=s1a0 cluster=2 accounts=8192 hot=0,2.23612800,33.14633600,14.8231,
+atm,atm,dsm_implemented_kernel,accounts=2048,8,atm_dsm_s0a0_c1,role=dsm point=s0a0 cluster=1 accounts=2048 hot=0,1.14348800,84.93548800,74.2776,
+atm,atm,dsm_implemented_kernel,accounts=32768,4,atm_dsm_s2a0_c4,role=dsm point=s2a0 cluster=4 accounts=32768 hot=0,6.68681600,74.77264000,11.1821,
+atm,atm,dsm_implemented_kernel,accounts=8192,8,atm_dsm_s1a0_c1,role=dsm point=s1a0 cluster=1 accounts=8192 hot=0,1.51763200,76.28080000,50.2630,

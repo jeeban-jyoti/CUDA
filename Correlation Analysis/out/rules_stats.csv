@@ -1,0 +1,41 @@
+dataset,rule,group,pairs,apps,median_speedup,share_gt_0_9,share_gt_1
+real,A: L2 throughput < 8% AND no shared atomics,matches rule,108,7,0.732,0.213,0.0
+real,A: L2 throughput < 8% AND no shared atomics,does not match,454,28,0.472,0.066,0.015
+real,B: A AND registers/thread <= 50,matches rule,63,4,0.725,0.238,0.0
+real,B: A AND registers/thread <= 50,does not match,499,29,0.485,0.076,0.014
+real,C: L2 throughput < 6% AND no shared atomics,matches rule,90,7,0.752,0.256,0.0
+real,C: L2 throughput < 6% AND no shared atomics,does not match,472,29,0.478,0.064,0.015
+real,D: L1 throughput < 13.5% AND no shared atomics,matches rule,50,5,0.965,0.62,0.12
+real,D: L1 throughput < 13.5% AND no shared atomics,does not match,512,31,0.488,0.043,0.002
+real,E: L2 >= 6% AND warp latency > 74 cyc AND regs > 32,matches rule,42,3,0.993,0.619,0.167
+real,E: L2 >= 6% AND warp latency > 74 cyc AND regs > 32,does not match,520,31,0.505,0.052,0.0
+real,F: rule C OR rule E,matches rule,132,10,0.811,0.371,0.053
+real,F: rule C OR rule E,does not match,430,28,0.474,0.009,0.0
+real,G: any shared atomics (avoid),matches rule,72,4,0.386,0.014,0.0
+real,G: any shared atomics (avoid),does not match,490,28,0.528,0.106,0.014
+real,H: L2 throughput > 8% (avoid),matches rule,430,27,0.469,0.07,0.016
+real,H: L2 throughput > 8% (avoid),does not match,132,9,0.705,0.174,0.0
+real,I: cluster size 2,matches rule,186,32,0.555,0.134,0.016
+real,I: cluster size 2,does not match,376,32,0.487,0.074,0.011
+real,J: cluster size 8 (avoid),matches rule,188,32,0.469,0.053,0.011
+real,J: cluster size 8 (avoid),does not match,374,32,0.538,0.115,0.013
+vapp,A: L2 throughput < 8% AND no shared atomics,matches rule,1113,8,0.901,0.501,0.319
+vapp,A: L2 throughput < 8% AND no shared atomics,does not match,2457,8,0.506,0.148,0.028
+vapp,B: A AND registers/thread <= 50,matches rule,1113,8,0.901,0.501,0.319
+vapp,B: A AND registers/thread <= 50,does not match,2457,8,0.506,0.148,0.028
+vapp,C: L2 throughput < 6% AND no shared atomics,matches rule,892,8,0.939,0.572,0.368
+vapp,C: L2 throughput < 6% AND no shared atomics,does not match,2678,8,0.527,0.153,0.035
+vapp,D: L1 throughput < 13.5% AND no shared atomics,matches rule,1308,8,0.873,0.462,0.282
+vapp,D: L1 throughput < 13.5% AND no shared atomics,does not match,2262,8,0.503,0.14,0.024
+vapp,E: L2 >= 6% AND warp latency > 74 cyc AND regs > 32,matches rule,204,2,0.749,0.358,0.054
+vapp,E: L2 >= 6% AND warp latency > 74 cyc AND regs > 32,does not match,3366,8,0.626,0.252,0.122
+vapp,F: rule C OR rule E,matches rule,1096,8,0.918,0.532,0.309
+vapp,F: rule C OR rule E,does not match,2474,8,0.511,0.137,0.034
+vapp,G: any shared atomics (avoid),matches rule,339,1,0.182,0.018,0.009
+vapp,G: any shared atomics (avoid),does not match,3231,8,0.678,0.283,0.13
+vapp,H: L2 throughput > 8% (avoid),matches rule,2390,8,0.509,0.152,0.028
+vapp,H: L2 throughput > 8% (avoid),does not match,1180,8,0.883,0.473,0.301
+vapp,I: cluster size 2,matches rule,1181,8,0.747,0.336,0.143
+vapp,I: cluster size 2,does not match,2389,8,0.585,0.219,0.106
+vapp,J: cluster size 8 (avoid),matches rule,1196,8,0.523,0.151,0.084
+vapp,J: cluster size 8 (avoid),does not match,2374,8,0.706,0.312,0.136

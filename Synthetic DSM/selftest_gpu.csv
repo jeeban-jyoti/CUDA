@@ -1,0 +1,65 @@
+id,pattern,status,base_ms,dsm_ms,speedup,base_ms_min,dsm_ms_min,base_launches,dsm_launches,smem_base,smem_dsm,base_blocks_per_sm,dsm_max_active_clusters,check_base,check_dsm,check_pair,note,config
+indep_c1,indep,OK,0.00448,0.003968,1.12903,0.004,0.003776,1,1,1024,1024,12,140,OK,OK,OK,,id=indep_c1 pattern=indep cluster=1 blocks=64 tpb=128 ept=2 syncs=2 access=1 intensity=4
+stencil_s0_c1,stencil,OK,0.026048,0.029696,0.877155,0.025728,0.028576,3,3,4608,4608,12,140,OK,OK,OK,,id=stencil_s0_c1 pattern=stencil cluster=1 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=0 intensity=2
+stencil_min_s0_c1,stencil,OK,0.037888,0.048672,0.778435,0.037696,0.047808,4,4,640,640,24,140,OK,OK,OK,,id=stencil_min_s0_c1 pattern=stencil cluster=1 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=0
+tile_s0_c1,tile,OK,0.02912,0.039392,0.739236,0.028288,0.038592,1,1,3072,3072,12,140,OK,OK,OK,,id=tile_s0_c1 pattern=tile cluster=1 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=0 base_impl=0
+stencil_s1_c1,stencil,OK,0.026432,0.029792,0.887218,0.025824,0.028608,3,3,4608,4608,12,140,OK,OK,OK,,id=stencil_s1_c1 pattern=stencil cluster=1 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=1 intensity=2
+stencil_min_s1_c1,stencil,OK,0.0384,0.048128,0.797872,0.037248,0.048,4,4,640,640,24,140,OK,OK,OK,,id=stencil_min_s1_c1 pattern=stencil cluster=1 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=1
+tile_s1_c1,tile,OK,0.016256,0.034912,0.465628,0.016224,0.034368,1,1,0,4096,12,140,OK,OK,OK,,id=tile_s1_c1 pattern=tile cluster=1 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=1 base_impl=1
+tile_odd_c1,tile,OK,0.051488,0.063648,0.808949,0.050784,0.063296,1,1,2080,2080,24,140,OK,OK,OK,,id=tile_odd_c1 pattern=tile cluster=1 tpb=64 ept=1 bn=64 bk=8 gx=16 gy=2 kdim=200
+hist_c1,hist,OK,0.008416,0.010688,0.787425,0.00784,0.009856,1,1,4000,4000,6,140,OK,OK,OK,base=smem-privatised,id=hist_c1 pattern=hist cluster=1 blocks=32 tpb=256 n=200000 bins=1000 skew=30 intensity=2
+hist_glob_c1,hist,DSM_SKIPPED,0.00592,,,0.00576,,1,0,0,200000,6,0,OK,n/a,n/a,DSM kernel needs 200000 B shared memory per block; GPU allows 101376,id=hist_glob_c1 pattern=hist cluster=1 blocks=32 tpb=256 n=100000 bins=50000 base_impl=0
+rmw_add_c1,rmw,OK,0.030784,0.020288,1.51735,0.030496,0.020192,1,1,0,4000,6,140,OK,OK,OK,,id=rmw_add_c1 pattern=rmw cluster=1 blocks=2 tpb=256 table=1000 tx=20000 rmw_op=0 skew=20
+rmw_cas_c1,rmw,OK,0.16576,0.065568,2.52806,0.157472,0.063488,1,1,0,3108,6,140,OK,OK,OK,,id=rmw_cas_c1 pattern=rmw cluster=1 blocks=1 tpb=256 table=777 tx=20000 rmw_op=1
+butterfly_c1,butterfly,OK,0.010592,0.010528,1.00608,0.008224,0.00912,5,5,2048,2048,12,140,OK,OK,OK,,id=butterfly_c1 pattern=butterfly cluster=1 blocks=16 tpb=128 ept=2 op=0 intensity=2
+bitonic_c1,butterfly,OK,0.012192,0.011936,1.02145,0.011616,0.011552,6,6,2048,2048,24,140,OK,OK,OK,,id=bitonic_c1 pattern=butterfly cluster=1 blocks=32 tpb=64 ept=4 op=1
+gather_c1,gather,OK,0.00464,0.005952,0.77957,0.004416,0.005792,1,1,1024,1024,12,140,OK,OK,OK,,id=gather_c1 pattern=gather cluster=1 blocks=64 tpb=128 ept=2 deg=6 p_local=40 p_near=40 near_w=2
+scan_c1,scan,OK,0.010016,0.012736,0.786432,0.009856,0.012448,1,1,2576,2576,12,140,OK,OK,OK,,id=scan_c1 pattern=scan cluster=1 blocks=256 tpb=128 ept=4 intensity=2
+indep_c2,indep,OK,0.003936,0.003968,0.991936,0.003744,0.003648,1,1,1024,1024,12,70,OK,OK,OK,,id=indep_c2 pattern=indep cluster=2 blocks=64 tpb=128 ept=2 syncs=2 access=2 intensity=4
+stencil_s0_c2,stencil,OK,0.026496,0.03056,0.867016,0.025888,0.029536,3,3,4608,4416,12,70,OK,OK,OK,,id=stencil_s0_c2 pattern=stencil cluster=2 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=0 intensity=2
+stencil_min_s0_c2,stencil,OK,0.038304,0.046144,0.830097,0.037664,0.044128,4,4,640,584,24,70,OK,OK,OK,,id=stencil_min_s0_c2 pattern=stencil cluster=2 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=0
+tile_s0_c2,tile,OK,0.029184,0.041184,0.708625,0.028704,0.040992,1,1,3072,3072,12,70,OK,OK,OK,,id=tile_s0_c2 pattern=tile cluster=2 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=0 base_impl=0
+stencil_s1_c2,stencil,OK,0.025792,0.029888,0.862955,0.025728,0.028512,3,3,4608,4416,12,70,OK,OK,OK,,id=stencil_s1_c2 pattern=stencil cluster=2 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=1 intensity=2
+stencil_min_s1_c2,stencil,OK,0.037696,0.046112,0.817488,0.03712,0.044224,4,4,640,584,24,70,OK,OK,OK,,id=stencil_min_s1_c2 pattern=stencil cluster=2 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=1
+tile_s1_c2,tile,OK,0.01664,0.03072,0.541667,0.016,0.030624,1,1,0,4096,12,70,OK,OK,OK,,id=tile_s1_c2 pattern=tile cluster=2 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=1 base_impl=1
+tile_odd_c2,tile,OK,0.0512,0.054976,0.931315,0.050976,0.054944,1,1,2080,2080,24,70,OK,OK,OK,,id=tile_odd_c2 pattern=tile cluster=2 tpb=64 ept=1 bn=64 bk=8 gx=16 gy=2 kdim=200
+hist_c2,hist,OK,0.008384,0.03056,0.274346,0.008096,0.030304,1,1,4000,2000,6,70,OK,OK,OK,base=smem-privatised,id=hist_c2 pattern=hist cluster=2 blocks=32 tpb=256 n=200000 bins=1000 skew=30 intensity=2
+hist_glob_c2,hist,OK,0.006432,0.020448,0.314554,0.005824,0.020128,1,1,0,100000,6,35,OK,OK,OK,base=global-atomics,id=hist_glob_c2 pattern=hist cluster=2 blocks=32 tpb=256 n=100000 bins=50000 base_impl=0
+rmw_add_c2,rmw,OK,0.016352,0.065888,0.248179,0.016064,0.065152,1,1,0,2000,6,70,OK,OK,OK,,id=rmw_add_c2 pattern=rmw cluster=2 blocks=4 tpb=256 table=1000 tx=20000 rmw_op=0 skew=20
+rmw_cas_c2,rmw,OK,0.110816,0.141024,0.785795,0.106432,0.137376,1,1,0,1556,6,70,OK,OK,OK,,id=rmw_cas_c2 pattern=rmw cluster=2 blocks=2 tpb=256 table=777 tx=20000 rmw_op=1
+butterfly_c2,butterfly,OK,0.010432,0.009408,1.10884,0.00848,0.009184,5,4,2048,2048,12,70,OK,OK,OK,,id=butterfly_c2 pattern=butterfly cluster=2 blocks=16 tpb=128 ept=2 op=0 intensity=2
+bitonic_c2,butterfly,OK,0.012352,0.012608,0.979695,0.01152,0.01216,6,5,2048,2048,24,70,OK,OK,OK,,id=bitonic_c2 pattern=butterfly cluster=2 blocks=32 tpb=64 ept=4 op=1
+gather_c2,gather,OK,0.005728,0.00608,0.942105,0.004384,0.00576,1,1,1024,1024,12,70,OK,OK,OK,,id=gather_c2 pattern=gather cluster=2 blocks=64 tpb=128 ept=2 deg=6 p_local=40 p_near=40 near_w=2
+scan_c2,scan,OK,0.010048,0.01264,0.794937,0.008608,0.011872,1,1,2576,2576,12,70,OK,OK,OK,,id=scan_c2 pattern=scan cluster=2 blocks=256 tpb=128 ept=4 intensity=2
+indep_c4,indep,OK,0.004064,0.004064,1,0.00368,0.003936,1,1,1024,1024,12,35,OK,OK,OK,,id=indep_c4 pattern=indep cluster=4 blocks=64 tpb=128 ept=2 syncs=2 access=1 intensity=4
+stencil_s0_c4,stencil,OK,0.026656,0.030432,0.87592,0.026144,0.029632,3,3,4608,4416,12,35,OK,OK,OK,,id=stencil_s0_c4 pattern=stencil cluster=4 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=0 intensity=2
+stencil_min_s0_c4,stencil,OK,0.037952,0.046016,0.824757,0.036352,0.045184,4,4,640,584,24,35,OK,OK,OK,,id=stencil_min_s0_c4 pattern=stencil cluster=4 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=0
+tile_s0_c4,tile,OK,0.02864,0.055776,0.513483,0.028384,0.055488,1,1,3072,3072,12,35,OK,OK,OK,,id=tile_s0_c4 pattern=tile cluster=4 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=0 base_impl=0
+stencil_s1_c4,stencil,OK,0.025856,0.030464,0.84874,0.025536,0.028736,3,3,4608,4416,12,35,OK,OK,OK,,id=stencil_s1_c4 pattern=stencil cluster=4 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=1 intensity=2
+stencil_min_s1_c4,stencil,OK,0.037824,0.046016,0.821975,0.03712,0.045152,4,4,640,584,24,35,OK,OK,OK,,id=stencil_min_s1_c4 pattern=stencil cluster=4 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=1
+tile_s1_c4,tile,OK,0.016256,0.0312,0.521026,0.01616,0.030848,1,1,0,4096,12,35,OK,OK,OK,,id=tile_s1_c4 pattern=tile cluster=4 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=1 base_impl=1
+tile_odd_c4,tile,OK,0.0512,0.053088,0.964436,0.050848,0.051712,1,1,2080,2080,24,35,OK,OK,OK,,id=tile_odd_c4 pattern=tile cluster=4 tpb=64 ept=1 bn=64 bk=8 gx=16 gy=2 kdim=200
+hist_c4,hist,OK,0.00832,0.047136,0.176511,0.008064,0.0448,1,1,4000,1000,6,35,OK,OK,OK,base=smem-privatised,id=hist_c4 pattern=hist cluster=4 blocks=32 tpb=256 n=200000 bins=1000 skew=30 intensity=2
+hist_glob_c4,hist,OK,0.006016,0.022624,0.265912,0.00576,0.022336,1,1,0,50000,6,35,OK,OK,OK,base=global-atomics,id=hist_glob_c4 pattern=hist cluster=4 blocks=32 tpb=256 n=100000 bins=50000 base_impl=0
+rmw_add_c4,rmw,OK,0.010048,0.055008,0.182664,0.009824,0.05488,1,1,0,1000,6,35,OK,OK,OK,,id=rmw_add_c4 pattern=rmw cluster=4 blocks=8 tpb=256 table=1000 tx=20000 rmw_op=0 skew=20
+rmw_cas_c4,rmw,OK,0.076064,0.137664,0.552534,0.075616,0.135296,1,1,0,780,6,35,OK,OK,OK,,id=rmw_cas_c4 pattern=rmw cluster=4 blocks=4 tpb=256 table=777 tx=20000 rmw_op=1
+butterfly_c4,butterfly,OK,0.0096,0.009536,1.00671,0.008384,0.009248,5,3,2048,2048,12,35,OK,OK,OK,,id=butterfly_c4 pattern=butterfly cluster=4 blocks=16 tpb=128 ept=2 op=0 intensity=2
+bitonic_c4,butterfly,OK,0.011584,0.012608,0.918782,0.011488,0.01104,6,4,2048,2048,24,35,OK,OK,OK,,id=bitonic_c4 pattern=butterfly cluster=4 blocks=32 tpb=64 ept=4 op=1
+gather_c4,gather,OK,0.006016,0.007808,0.770492,0.00592,0.006624,1,1,1024,1024,12,35,OK,OK,OK,,id=gather_c4 pattern=gather cluster=4 blocks=64 tpb=128 ept=2 deg=6 p_local=40 p_near=40 near_w=2
+scan_c4,scan,OK,0.010016,0.011872,0.843666,0.00992,0.010656,1,1,2576,2576,12,35,OK,OK,OK,,id=scan_c4 pattern=scan cluster=4 blocks=256 tpb=128 ept=4 intensity=2
+indep_c8,indep,OK,0.003872,0.003904,0.991803,0.003616,0.003872,1,1,1024,1024,12,17,OK,OK,OK,,id=indep_c8 pattern=indep cluster=8 blocks=64 tpb=128 ept=2 syncs=2 access=2 intensity=4
+stencil_s0_c8,stencil,OK,0.025792,0.029952,0.861111,0.0256,0.029472,3,3,4608,4416,12,17,OK,OK,OK,,id=stencil_s0_c8 pattern=stencil cluster=8 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=0 intensity=2
+stencil_min_s0_c8,stencil,OK,0.038016,0.04624,0.822145,0.037088,0.045248,4,4,640,584,24,17,OK,OK,OK,,id=stencil_min_s0_c8 pattern=stencil cluster=8 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=0
+tile_s0_c8,tile,OK,0.028608,0.136768,0.209172,0.028256,0.133312,1,1,3072,3072,12,17,OK,OK,OK,,id=tile_s0_c8 pattern=tile cluster=8 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=0 base_impl=0
+stencil_s1_c8,stencil,OK,0.025952,0.02992,0.86738,0.025856,0.028896,3,3,4608,4416,12,17,OK,OK,OK,,id=stencil_s1_c8 pattern=stencil cluster=8 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=1 intensity=2
+stencil_min_s1_c8,stencil,OK,0.03808,0.046112,0.825815,0.03712,0.045184,4,4,640,584,24,17,OK,OK,OK,,id=stencil_min_s1_c8 pattern=stencil cluster=8 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=1
+tile_s1_c8,tile,OK,0.016224,0.036992,0.438581,0.016064,0.036576,1,1,0,4096,12,17,OK,OK,OK,,id=tile_s1_c8 pattern=tile cluster=8 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=1 base_impl=1
+tile_odd_c8,tile,OK,0.051168,0.051488,0.993785,0.050784,0.050816,1,1,2080,2080,24,17,OK,OK,OK,,id=tile_odd_c8 pattern=tile cluster=8 tpb=64 ept=1 bn=64 bk=8 gx=16 gy=2 kdim=200
+hist_c8,hist,OK,0.009952,0.055584,0.179044,0.008864,0.055104,1,1,4000,500,6,17,OK,OK,OK,base=smem-privatised,id=hist_c8 pattern=hist cluster=8 blocks=32 tpb=256 n=200000 bins=1000 skew=30 intensity=2
+hist_glob_c8,hist,OK,0.00624,0.022688,0.275035,0.005728,0.022304,1,1,0,25000,6,17,OK,OK,OK,base=global-atomics,id=hist_glob_c8 pattern=hist cluster=8 blocks=32 tpb=256 n=100000 bins=50000 base_impl=0
+rmw_add_c8,rmw,OK,0.00592,0.043168,0.137139,0.005664,0.042624,1,1,0,500,6,17,OK,OK,OK,,id=rmw_add_c8 pattern=rmw cluster=8 blocks=16 tpb=256 table=1000 tx=20000 rmw_op=0 skew=20
+rmw_cas_c8,rmw,OK,0.05536,0.126656,0.437089,0.05504,0.12272,1,1,0,392,6,17,OK,OK,OK,,id=rmw_cas_c8 pattern=rmw cluster=8 blocks=8 tpb=256 table=777 tx=20000 rmw_op=1
+butterfly_c8,butterfly,OK,0.010368,0.008224,1.2607,0.008544,0.007456,5,2,2048,2048,12,17,OK,OK,OK,,id=butterfly_c8 pattern=butterfly cluster=8 blocks=16 tpb=128 ept=2 op=0 intensity=2
+bitonic_c8,butterfly,OK,0.011648,0.01136,1.02535,0.011104,0.010528,6,3,2048,2048,24,17,OK,OK,OK,,id=bitonic_c8 pattern=butterfly cluster=8 blocks=32 tpb=64 ept=4 op=1
+gather_c8,gather,OK,0.00592,0.010016,0.591054,0.00432,0.00992,1,1,1024,1024,12,17,OK,OK,OK,,id=gather_c8 pattern=gather cluster=8 blocks=64 tpb=128 ept=2 deg=6 p_local=40 p_near=40 near_w=2
+scan_c8,scan,OK,0.010112,0.010464,0.966361,0.009984,0.010016,1,1,2576,2576,12,17,OK,OK,OK,,id=scan_c8 pattern=scan cluster=8 blocks=256 tpb=128 ept=4 intensity=2

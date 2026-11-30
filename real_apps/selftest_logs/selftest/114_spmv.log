@@ -1,0 +1,14 @@
+app: spmv - CSR sparse matrix-vector product, x window in (distributed) shared memory
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=2000 nnz=33 band=1000 far=10000 rpb=300 bx=64 tpr=32 halo=-1 cluster=1 reps=1 warmup=0 check=2 run=0 seed=1
+spmv: 2000 rows, 49693 entries (24.8 per row), band 1000, x window halo 1000
+
+baseline_non_dsm_kernel  grid 7x1x1  block 64x1x1  smem 8000 B
+    1 launches  blocks/SM 11  time 0.1176 ms (min 0.1176 ms)
+    check vs CPU reference: ✓ OK (2000 values, max abs diff 4.84e-07)
+dsm_implemented_kernel   grid 7x1x1  block 64x1x1  cluster 1x1x1  smem 8000 B
+    1 launches  max active clusters 140  time 0.1017 ms (min 0.1017 ms)
+    check vs CPU reference: ✓ OK (2000 values, max abs diff 4.84e-07)
+    check vs baseline:      ✓ OK (2000 values, max abs diff 0)
+speedup (baseline time / DSM time): 1.1571
+RESULT app=spmv status=OK base_ms=0.11763 dsm_ms=0.10166 speedup=1.15707 base_launches=1 dsm_launches=1 base_smem=8000 dsm_smem=8000 cluster_dims=1x1x1 max_active_clusters=140 base_blocks_per_sm=11 n=2000 nnz=33 band=1000 far=10000 rpb=300 bx=64 tpr=32 halo=-1 cluster=1 reps=1 warmup=0 check=2 run=0 seed=1

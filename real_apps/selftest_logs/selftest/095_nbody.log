@@ -1,0 +1,14 @@
+app: nbody - all-pairs gravitational n-body (shared-memory tiles)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=1000 iters=2 bx=64 tile=256 cluster=4 reps=1 warmup=0 check=2 run=0 seed=1
+nbody: 1000 bodies, 4 rounds of 256 bodies per step, 2 steps
+
+baseline_non_dsm_kernel  grid 16x1x1  block 64x1x1  smem 4096 B
+    2 launches  blocks/SM 20  time 0.0686 ms (min 0.0686 ms)
+    check vs CPU reference: ✓ OK (6000 values, max abs diff 2.98e-08) [last step, sampled bodies]
+dsm_implemented_kernel   grid 16x1x1  block 64x1x1  cluster 4x1x1  smem 8192 B
+    2 launches  max active clusters 35  time 0.0622 ms (min 0.0622 ms)
+    check vs CPU reference: ✓ OK (6000 values, max abs diff 2.98e-08) [last step, sampled bodies]
+    check vs baseline:      ✓ OK (8000 values, max abs diff 0)
+speedup (baseline time / DSM time): 1.1029
+RESULT app=nbody status=OK base_ms=0.06858 dsm_ms=0.06218 speedup=1.10293 base_launches=2 dsm_launches=2 base_smem=4096 dsm_smem=8192 cluster_dims=4x1x1 max_active_clusters=35 base_blocks_per_sm=20 n=1000 iters=2 bx=64 tile=256 cluster=4 reps=1 warmup=0 check=2 run=0 seed=1

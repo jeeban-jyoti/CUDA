@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+box_blur,box_blur,baseline_non_dsm_kernel,nx=2048 ny=2048,2,box_blur_base_s0a1_c1,role=base point=s0a1 cluster=1 nx=2048 ny=2048 radius=4,0.10144000,0.22163200,2.1849,
+box_blur,box_blur,baseline_non_dsm_kernel,nx=4096 ny=4096,2,box_blur_base_s1a1_c1,role=base point=s1a1 cluster=1 nx=4096 ny=4096 radius=4,0.38774400,0.86582400,2.2330,
+box_blur,box_blur,baseline_non_dsm_kernel,nx=8192 ny=8192,2,box_blur_base_s2a1_c1,role=base point=s2a1 cluster=1 nx=8192 ny=8192 radius=4,1.53699200,3.42547200,2.2287,
+box_blur,box_blur,dsm_implemented_kernel,nx=2048 ny=2048,8,box_blur_dsm_s0a1_c1,role=dsm point=s0a1 cluster=1 nx=2048 ny=2048 radius=4,0.28995200,0.60419200,2.0838,
+box_blur,box_blur,dsm_implemented_kernel,nx=4096 ny=4096,8,box_blur_dsm_s1a1_c1,role=dsm point=s1a1 cluster=1 nx=4096 ny=4096 radius=4,1.15100800,2.39216000,2.0783,
+box_blur,box_blur,dsm_implemented_kernel,nx=8192 ny=8192,8,box_blur_dsm_s2a1_c1,role=dsm point=s2a1 cluster=1 nx=8192 ny=8192 radius=4,4.54208000,9.52854400,2.0978,

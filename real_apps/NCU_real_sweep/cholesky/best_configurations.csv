@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+cholesky,cholesky,baseline_non_dsm_kernel,n=1024,2,cholesky_base_s1a1_c1,role=base point=s1a1 cluster=1 n=1024 tile=16,0.01586496,0.02256832,1.4225,
+cholesky,cholesky,baseline_non_dsm_kernel,n=2048,2,cholesky_base_s2a1_c1,role=base point=s2a1 cluster=1 n=2048 tile=16,0.04545536,0.04894336,1.0767,
+cholesky,cholesky,baseline_non_dsm_kernel,n=512,2,cholesky_base_s0a1_c1,role=base point=s0a1 cluster=1 n=512 tile=16,0.00945152,0.01747200,1.8486,
+cholesky,cholesky,dsm_implemented_kernel,n=1024,8,cholesky_dsm_s1a0_c1,role=dsm point=s1a0 cluster=1 n=1024 tile=32,0.02449344,0.03136448,1.2805,
+cholesky,cholesky,dsm_implemented_kernel,n=2048,8,cholesky_dsm_s2a0_c1,role=dsm point=s2a0 cluster=1 n=2048 tile=32,0.06089280,0.11280448,1.8525,
+cholesky,cholesky,dsm_implemented_kernel,n=512,8,cholesky_dsm_s0a1_c2,role=dsm point=s0a1 cluster=2 n=512 tile=16,0.01167808,0.01871513,1.6026,

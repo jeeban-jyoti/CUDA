@@ -1,0 +1,14 @@
+app: wave_fd - 2-D acoustic wave equation, high-order finite differences, temporal blocking
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=50 ny=50 iters=4 steps=1 radius=1 tile_x=12 tile_y=10 bx=32 by=2 cluster=2 cshape=2 reps=1 warmup=0 check=2 run=0 seed=1
+stencil: radius 1, 1 steps per launch (ghost zone 1), 4 launches; cluster 1x2 covers 12x20 cells
+
+baseline_non_dsm_kernel  grid 5x5x1  block 32x2x1  smem 2688 B
+    4 launches  blocks/SM 24  time 0.0324 ms (min 0.0324 ms)
+    check vs CPU reference: ✓ OK (5000 values, max abs diff 1.79e-07)
+dsm_implemented_kernel   grid 5x6x1  block 32x2x1  cluster 1x2x1  smem 3328 B
+    4 launches  max active clusters 70  time 0.0314 ms (min 0.0314 ms)
+    check vs CPU reference: ✓ OK (5000 values, max abs diff 1.79e-07)
+    check vs baseline:      ✓ OK (5000 values, max abs diff 0)
+speedup (baseline time / DSM time): 1.0337
+RESULT app=wave_fd status=OK base_ms=0.03242 dsm_ms=0.03136 speedup=1.03367 base_launches=4 dsm_launches=4 base_smem=2688 dsm_smem=3328 cluster_dims=1x2x1 max_active_clusters=70 base_blocks_per_sm=24 nx=50 ny=50 iters=4 steps=1 radius=1 tile_x=12 tile_y=10 bx=32 by=2 cluster=2 cshape=2 reps=1 warmup=0 check=2 run=0 seed=1

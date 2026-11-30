@@ -1,0 +1,11 @@
+app: stats_reduce - segmented mean/variance/min/max (one pass, cross-block merge)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nseg=4 len=8192 bx=128 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1
+stats: 4 segments of 8192 floats, 16 blocks per segment (512 values each)
+
+baseline_non_dsm_kernel  grid 16x4x1  block 128x1x1  smem 784 B
+    1 launches  blocks/SM 10  time 0.0191 ms (min 0.0191 ms)
+    check vs CPU reference: ✓ OK (16 values, max abs diff 0)
+dsm_implemented_kernel   grid 16x4x1  block 128x1x1  cluster 16x1x1  smem 1152 B
+    SKIPPED: a 16x1x1 cluster cannot be scheduled (max active clusters 0)
+RESULT app=stats_reduce status=DSM_SKIPPED base_ms=0.01910 dsm_ms=-1.00000 speedup=-1.00000 base_launches=1 dsm_launches=0 base_smem=784 dsm_smem=1152 cluster_dims=16x1x1 max_active_clusters=0 base_blocks_per_sm=10 nseg=4 len=8192 bx=128 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1

@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+fft,fft,baseline_non_dsm_kernel,n=1024 batch=16384,8,fft_base_s0a1_c2,role=base point=s0a1 cluster=2 n=1024 batch=16384 bx=128,0.50196800,0.88363200,1.7603,
+fft,fft,baseline_non_dsm_kernel,n=16384 batch=1024,6,fft_base_s2a0_c8,role=base point=s2a0 cluster=8 n=16384 batch=1024 bx=256,0.62416000,1.23126400,1.9727,
+fft,fft,baseline_non_dsm_kernel,n=4096 batch=4096,8,fft_base_s1a1_c4,role=base point=s1a1 cluster=4 n=4096 batch=4096 bx=128,0.53633600,1.25753600,2.3447,
+fft,fft,dsm_implemented_kernel,n=1024 batch=16384,8,fft_dsm_s0a0_c1,role=dsm point=s0a0 cluster=1 n=1024 batch=16384 bx=256,0.98332800,12.86528000,13.0834,
+fft,fft,dsm_implemented_kernel,n=16384 batch=1024,6,fft_dsm_s2a0_c4,role=dsm point=s2a0 cluster=4 n=16384 batch=1024 bx=256,1.70179200,3.35811200,1.9733,
+fft,fft,dsm_implemented_kernel,n=4096 batch=4096,8,fft_dsm_s1a0_c1,role=dsm point=s1a0 cluster=1 n=4096 batch=4096 bx=256,0.90630400,4.41622400,4.8728,

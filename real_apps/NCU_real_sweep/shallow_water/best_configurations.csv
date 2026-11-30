@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+shallow_water,shallow_water,baseline_non_dsm_kernel,nx=1024 ny=1024,2,shallow_water_base_s0a1_c1,role=base point=s0a1 cluster=1 nx=1024 ny=1024 steps=2 iters=16,0.05948400,0.11908800,2.0020,
+shallow_water,shallow_water,baseline_non_dsm_kernel,nx=2048 ny=2048,2,shallow_water_base_s1a1_c1,role=base point=s1a1 cluster=1 nx=2048 ny=2048 steps=2 iters=16,0.21232400,0.44481600,2.0950,
+shallow_water,shallow_water,baseline_non_dsm_kernel,nx=4096 ny=4096,2,shallow_water_base_s2a1_c1,role=base point=s2a1 cluster=1 nx=4096 ny=4096 steps=2 iters=16,0.87552000,1.74651200,1.9948,
+shallow_water,shallow_water,dsm_implemented_kernel,nx=1024 ny=1024,8,shallow_water_dsm_s0a1_c1,role=dsm point=s0a1 cluster=1 nx=1024 ny=1024 steps=2 iters=16,0.09092000,0.19216800,2.1136,
+shallow_water,shallow_water,dsm_implemented_kernel,nx=2048 ny=2048,8,shallow_water_dsm_s1a1_c1,role=dsm point=s1a1 cluster=1 nx=2048 ny=2048 steps=2 iters=16,0.34090800,0.73973600,2.1699,
+shallow_water,shallow_water,dsm_implemented_kernel,nx=4096 ny=4096,8,shallow_water_dsm_s2a1_c1,role=dsm point=s2a1 cluster=1 nx=4096 ny=4096 steps=2 iters=16,1.34554800,2.93367200,2.1803,

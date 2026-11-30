@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+lu_decomp,lu_decomp,baseline_non_dsm_kernel,n=1024,2,lu_decomp_base_s1a1_c1,role=base point=s1a1 cluster=1 n=1024 tile=16,0.02458048,0.03222400,1.3110,
+lu_decomp,lu_decomp,baseline_non_dsm_kernel,n=2048,2,lu_decomp_base_s2a1_c1,role=base point=s2a1 cluster=1 n=2048 tile=16,0.08275776,0.08553728,1.0336,
+lu_decomp,lu_decomp,baseline_non_dsm_kernel,n=512,2,lu_decomp_base_s0a1_c1,role=base point=s0a1 cluster=1 n=512 tile=16,0.01123456,0.02186713,1.9464,
+lu_decomp,lu_decomp,dsm_implemented_kernel,n=1024,8,lu_decomp_dsm_s1a0_c1,role=dsm point=s1a0 cluster=1 n=1024 tile=32,0.03578496,0.04992000,1.3950,
+lu_decomp,lu_decomp,dsm_implemented_kernel,n=2048,8,lu_decomp_dsm_s2a0_c1,role=dsm point=s2a0 cluster=1 n=2048 tile=32,0.10515072,0.19882240,1.8908,
+lu_decomp,lu_decomp,dsm_implemented_kernel,n=512,8,lu_decomp_dsm_s0a1_c2,role=dsm point=s0a1 cluster=2 n=512 tile=16,0.01499072,0.02368070,1.5797,

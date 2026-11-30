@@ -1,0 +1,10 @@
+app: atm - bank transfers with two-account locks (global vs DSM accounts)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: accounts=300 branches=2 tx=3000 hot=0 bx=64 dist=0 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1
+
+baseline_non_dsm_kernel  grid 16x2x1  block 64x1x1  smem 0 B
+    1 launches  blocks/SM 24  time 0.0870 ms (min 0.0870 ms)
+    check vs CPU reference: ✓ OK (600 values, max abs diff 0) [5125 of 6000 transfers accepted; 0 bad status, 0 negative/locked accounts]
+dsm_implemented_kernel   grid 16x2x1  block 64x1x1  cluster 16x1x1  smem 2400 B
+    SKIPPED: a 16x1x1 cluster cannot be scheduled (max active clusters 0)
+RESULT app=atm status=DSM_SKIPPED base_ms=0.08701 dsm_ms=-1.00000 speedup=-1.00000 base_launches=1 dsm_launches=0 base_smem=0 dsm_smem=2400 cluster_dims=16x1x1 max_active_clusters=0 base_blocks_per_sm=24 accounts=300 branches=2 tx=3000 hot=0 bx=64 dist=0 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1

@@ -1,0 +1,14 @@
+app: kmeans - k-means clustering (Lloyd, privatised centroid sums)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=2000 d=100 k=160 iters=1 bx=64 grid=8 cluster=8 reps=1 warmup=0 check=2 run=0 seed=1
+kmeans: 2000 points x 100 features, k=160, 1 iterations, 8 blocks; baseline sums in global memory (shared copy does not fit)
+
+baseline_non_dsm_kernel  grid 8x1x1  block 64x1x1  smem 64000 B
+    2 launches  blocks/SM 1  time 0.9635 ms (min 0.9635 ms)
+    check vs CPU reference: ✓ OK (18000 values, max abs diff 0) [assignments + centroids, all iterations]
+dsm_implemented_kernel   grid 8x1x1  block 64x1x1  cluster 8x1x1  smem 72080 B
+    2 launches  max active clusters 6  time 1.9593 ms (min 1.9593 ms)
+    check vs CPU reference: ✓ OK (18000 values, max abs diff 0) [assignments + centroids, all iterations]
+    check vs baseline:      ✓ OK (34000 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.4917
+RESULT app=kmeans status=OK base_ms=0.96346 dsm_ms=1.95926 speedup=0.49174 base_launches=2 dsm_launches=2 base_smem=64000 dsm_smem=72080 cluster_dims=8x1x1 max_active_clusters=6 base_blocks_per_sm=1 n=2000 d=100 k=160 iters=1 bx=64 grid=8 cluster=8 reps=1 warmup=0 check=2 run=0 seed=1

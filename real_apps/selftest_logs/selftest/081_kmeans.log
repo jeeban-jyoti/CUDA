@@ -1,0 +1,11 @@
+app: kmeans - k-means clustering (Lloyd, privatised centroid sums)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=1500 d=3 k=20 iters=3 bx=64 grid=16 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1
+kmeans: 1500 points x 3 features, k=20, 3 iterations, 16 blocks; baseline sums privatised in shared memory
+
+baseline_non_dsm_kernel  grid 16x1x1  block 64x1x1  smem 560 B
+    6 launches  blocks/SM 18  time 0.0459 ms (min 0.0459 ms)
+    check vs CPU reference: ✓ OK (1560 values, max abs diff 0) [assignments + centroids, all iterations]
+dsm_implemented_kernel   grid 16x1x1  block 64x1x1  cluster 16x1x1  smem 272 B
+    SKIPPED: a 16x1x1 cluster cannot be scheduled (max active clusters 0)
+RESULT app=kmeans status=DSM_SKIPPED base_ms=0.04586 dsm_ms=-1.00000 speedup=-1.00000 base_launches=6 dsm_launches=0 base_smem=560 dsm_smem=272 cluster_dims=16x1x1 max_active_clusters=0 base_blocks_per_sm=18 n=1500 d=3 k=20 iters=3 bx=64 grid=16 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1

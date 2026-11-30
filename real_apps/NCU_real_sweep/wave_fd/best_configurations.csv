@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+wave_fd,wave_fd,baseline_non_dsm_kernel,nx=1024 ny=1024,2,wave_fd_base_s0a1_c1,role=base point=s0a1 cluster=1 nx=1024 ny=1024 radius=2 iters=16 steps=2,0.05658000,0.12121600,2.1424,
+wave_fd,wave_fd,baseline_non_dsm_kernel,nx=2048 ny=2048,2,wave_fd_base_s1a1_c1,role=base point=s1a1 cluster=1 nx=2048 ny=2048 radius=2 iters=16 steps=2,0.20529600,0.45093200,2.1965,
+wave_fd,wave_fd,baseline_non_dsm_kernel,nx=4096 ny=4096,2,wave_fd_base_s2a1_c1,role=base point=s2a1 cluster=1 nx=4096 ny=4096 radius=2 iters=16 steps=2,0.79969600,1.80692800,2.2595,
+wave_fd,wave_fd,dsm_implemented_kernel,nx=1024 ny=1024,8,wave_fd_dsm_s0a1_c4,role=dsm point=s0a1 cluster=4 nx=1024 ny=1024 radius=2 iters=16 steps=2,0.07651200,0.24361200,3.1840,
+wave_fd,wave_fd,dsm_implemented_kernel,nx=2048 ny=2048,8,wave_fd_dsm_s1a1_c4,role=dsm point=s1a1 cluster=4 nx=2048 ny=2048 radius=2 iters=16 steps=2,0.27950800,0.95446400,3.4148,
+wave_fd,wave_fd,dsm_implemented_kernel,nx=4096 ny=4096,8,wave_fd_dsm_s2a1_c4,role=dsm point=s2a1 cluster=4 nx=4096 ny=4096 radius=2 iters=16 steps=2,1.14054000,3.83642000,3.3637,

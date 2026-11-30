@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+lbm_d2q9,lbm_d2q9,baseline_non_dsm_kernel,nx=1024 ny=1024,2,lbm_d2q9_base_s0a1_c1,role=base point=s0a1 cluster=1 nx=1024 ny=1024 steps=1 iters=16,0.10154000,0.18896400,1.8610,
+lbm_d2q9,lbm_d2q9,baseline_non_dsm_kernel,nx=2048 ny=2048,2,lbm_d2q9_base_s1a1_c1,role=base point=s1a1 cluster=1 nx=2048 ny=2048 steps=1 iters=16,0.52586400,0.84093200,1.5991,
+lbm_d2q9,lbm_d2q9,baseline_non_dsm_kernel,nx=4096 ny=4096,2,lbm_d2q9_base_s2a1_c1,role=base point=s2a1 cluster=1 nx=4096 ny=4096 steps=1 iters=16,2.20134600,3.36122800,1.5269,
+lbm_d2q9,lbm_d2q9,dsm_implemented_kernel,nx=1024 ny=1024,8,lbm_d2q9_dsm_s0a1_c4,role=dsm point=s0a1 cluster=4 nx=1024 ny=1024 steps=1 iters=16,0.15417600,0.61019600,3.9578,
+lbm_d2q9,lbm_d2q9,dsm_implemented_kernel,nx=2048 ny=2048,8,lbm_d2q9_dsm_s1a1_c4,role=dsm point=s1a1 cluster=4 nx=2048 ny=2048 steps=1 iters=16,0.61117600,2.45965600,4.0245,
+lbm_d2q9,lbm_d2q9,dsm_implemented_kernel,nx=4096 ny=4096,8,lbm_d2q9_dsm_s2a1_c4,role=dsm point=s2a1 cluster=4 nx=4096 ny=4096 steps=1 iters=16,2.42449400,9.82021200,4.0504,

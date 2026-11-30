@@ -1,0 +1,11 @@
+app: lavamd - Rodinia lavaMD particle potential (27-box neighbourhoods)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: boxes=3 ppb=10 bx=32 alpha=500 cluster=16 cshape=3 reps=1 warmup=0 check=2 run=0 seed=1
+lavamd: 3^3 boxes x 10 particles, cluster 4x2x2 boxes
+
+baseline_non_dsm_kernel  grid 3x3x3  block 32x1x1  smem 416 B
+    1 launches  blocks/SM 24  time 0.0297 ms (min 0.0297 ms)
+    check vs CPU reference: ✓ OK (1080 values, max abs diff 7.63e-05)
+dsm_implemented_kernel   grid 4x4x4  block 32x1x1  cluster 4x2x2  smem 416 B
+    SKIPPED: a 4x2x2 cluster cannot be scheduled (max active clusters 0)
+RESULT app=lavamd status=DSM_SKIPPED base_ms=0.02973 dsm_ms=-1.00000 speedup=-1.00000 base_launches=1 dsm_launches=0 base_smem=416 dsm_smem=416 cluster_dims=4x2x2 max_active_clusters=0 base_blocks_per_sm=24 boxes=3 ppb=10 bx=32 alpha=500 cluster=16 cshape=3 reps=1 warmup=0 check=2 run=0 seed=1

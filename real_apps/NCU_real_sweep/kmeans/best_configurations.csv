@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+kmeans,kmeans,baseline_non_dsm_kernel,n=1048576,8,kmeans_base_s1a0_c8,role=base point=s1a0 cluster=8 n=1048576 k=16 iters=5,0.45776320,1.75714240,3.8385,
+kmeans,kmeans,baseline_non_dsm_kernel,n=262144,8,kmeans_base_s0a0_c2,role=base point=s0a0 cluster=2 n=262144 k=16 iters=5,0.12548480,0.46741760,3.7249,
+kmeans,kmeans,baseline_non_dsm_kernel,n=4194304,8,kmeans_base_s2a0_c1,role=base point=s2a0 cluster=1 n=4194304 k=16 iters=5,2.22928320,8.54626240,3.8336,
+kmeans,kmeans,dsm_implemented_kernel,n=1048576,8,kmeans_dsm_s1a0_c1,role=dsm point=s1a0 cluster=1 n=1048576 k=16 iters=5,0.31816000,2.90785280,9.1396,
+kmeans,kmeans,dsm_implemented_kernel,n=262144,8,kmeans_dsm_s0a0_c1,role=dsm point=s0a0 cluster=1 n=262144 k=16 iters=5,0.09541120,0.82239360,8.6195,
+kmeans,kmeans,dsm_implemented_kernel,n=4194304,8,kmeans_dsm_s2a0_c1,role=dsm point=s2a0 cluster=1 n=4194304 k=16 iters=5,1.29791680,11.96042880,9.2151,

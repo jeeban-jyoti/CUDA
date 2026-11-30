@@ -1,0 +1,14 @@
+app: dot_product - batched dot products (block reduction + cross-block combine)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=2048 batch=3 bx=32 split=16 cluster=8 reps=1 warmup=0 check=2 run=0 seed=1
+dot: 3 vectors of 2048 floats, 16 blocks per vector (128 elements each)
+
+baseline_non_dsm_kernel  grid 16x3x1  block 32x1x1  smem 128 B
+    1 launches  blocks/SM 24  time 0.0153 ms (min 0.0153 ms)
+    check vs CPU reference: ✓ OK (3 values, max abs diff 1.3e-06)
+dsm_implemented_kernel   grid 16x3x1  block 32x1x1  cluster 8x1x1  smem 192 B
+    1 launches  max active clusters 17  time 0.0045 ms (min 0.0045 ms)
+    check vs CPU reference: ✓ OK (3 values, max abs diff 1.3e-06)
+    check vs baseline:      ✓ OK (3 values, max abs diff 0)
+speedup (baseline time / DSM time): 3.3830
+RESULT app=dot_product status=OK base_ms=0.01526 dsm_ms=0.00451 speedup=3.38298 base_launches=1 dsm_launches=1 base_smem=128 dsm_smem=192 cluster_dims=8x1x1 max_active_clusters=17 base_blocks_per_sm=24 n=2048 batch=3 bx=32 split=16 cluster=8 reps=1 warmup=0 check=2 run=0 seed=1

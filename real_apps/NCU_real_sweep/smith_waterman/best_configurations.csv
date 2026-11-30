@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+smith_waterman,smith_waterman,baseline_non_dsm_kernel,n=2048,2,smith_waterman_base_s0a1_c1,role=base point=s0a1 cluster=1 n=2048 tile=16,0.00857984,0.01012352,1.1799,
+smith_waterman,smith_waterman,baseline_non_dsm_kernel,n=4096,2,smith_waterman_base_s1a1_c1,role=base point=s1a1 cluster=1 n=4096 tile=16,0.00853504,0.01000512,1.1722,
+smith_waterman,smith_waterman,baseline_non_dsm_kernel,n=8192,2,smith_waterman_base_s2a1_c1,role=base point=s2a1 cluster=1 n=8192 tile=16,0.00857536,0.00997184,1.1628,
+smith_waterman,smith_waterman,dsm_implemented_kernel,n=2048,8,smith_waterman_dsm_s0a1_c1,role=dsm point=s0a1 cluster=1 n=2048 tile=16,0.01079104,0.10074667,9.3361,
+smith_waterman,smith_waterman,dsm_implemented_kernel,n=4096,8,smith_waterman_dsm_s1a1_c1,role=dsm point=s1a1 cluster=1 n=4096 tile=16,0.01090944,0.10116645,9.2733,
+smith_waterman,smith_waterman,dsm_implemented_kernel,n=8192,8,smith_waterman_dsm_s2a1_c1,role=dsm point=s2a1 cluster=1 n=8192 tile=16,0.01094784,0.15734720,14.3724,

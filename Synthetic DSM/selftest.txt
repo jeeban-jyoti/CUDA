@@ -1,0 +1,65 @@
+# vapp.bin selftest: every pattern / style at cluster 1, 2, 4, 8
+id=indep_c1 pattern=indep cluster=1 blocks=64 tpb=128 ept=2 syncs=2 access=1 intensity=4
+id=stencil_s0_c1 pattern=stencil cluster=1 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=0 intensity=2
+id=stencil_min_s0_c1 pattern=stencil cluster=1 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=0
+id=tile_s0_c1 pattern=tile cluster=1 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=0 base_impl=0
+id=stencil_s1_c1 pattern=stencil cluster=1 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=1 intensity=2
+id=stencil_min_s1_c1 pattern=stencil cluster=1 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=1
+id=tile_s1_c1 pattern=tile cluster=1 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=1 base_impl=1
+id=tile_odd_c1 pattern=tile cluster=1 tpb=64 ept=1 bn=64 bk=8 gx=16 gy=2 kdim=200
+id=hist_c1 pattern=hist cluster=1 blocks=32 tpb=256 n=200000 bins=1000 skew=30 intensity=2
+id=hist_glob_c1 pattern=hist cluster=1 blocks=32 tpb=256 n=100000 bins=50000 base_impl=0
+id=rmw_add_c1 pattern=rmw cluster=1 blocks=2 tpb=256 table=1000 tx=20000 rmw_op=0 skew=20
+id=rmw_cas_c1 pattern=rmw cluster=1 blocks=1 tpb=256 table=777 tx=20000 rmw_op=1
+id=butterfly_c1 pattern=butterfly cluster=1 blocks=16 tpb=128 ept=2 op=0 intensity=2
+id=bitonic_c1 pattern=butterfly cluster=1 blocks=32 tpb=64 ept=4 op=1
+id=gather_c1 pattern=gather cluster=1 blocks=64 tpb=128 ept=2 deg=6 p_local=40 p_near=40 near_w=2
+id=scan_c1 pattern=scan cluster=1 blocks=256 tpb=128 ept=4 intensity=2
+id=indep_c2 pattern=indep cluster=2 blocks=64 tpb=128 ept=2 syncs=2 access=2 intensity=4
+id=stencil_s0_c2 pattern=stencil cluster=2 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=0 intensity=2
+id=stencil_min_s0_c2 pattern=stencil cluster=2 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=0
+id=tile_s0_c2 pattern=tile cluster=2 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=0 base_impl=0
+id=stencil_s1_c2 pattern=stencil cluster=2 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=1 intensity=2
+id=stencil_min_s1_c2 pattern=stencil cluster=2 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=1
+id=tile_s1_c2 pattern=tile cluster=2 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=1 base_impl=1
+id=tile_odd_c2 pattern=tile cluster=2 tpb=64 ept=1 bn=64 bk=8 gx=16 gy=2 kdim=200
+id=hist_c2 pattern=hist cluster=2 blocks=32 tpb=256 n=200000 bins=1000 skew=30 intensity=2
+id=hist_glob_c2 pattern=hist cluster=2 blocks=32 tpb=256 n=100000 bins=50000 base_impl=0
+id=rmw_add_c2 pattern=rmw cluster=2 blocks=4 tpb=256 table=1000 tx=20000 rmw_op=0 skew=20
+id=rmw_cas_c2 pattern=rmw cluster=2 blocks=2 tpb=256 table=777 tx=20000 rmw_op=1
+id=butterfly_c2 pattern=butterfly cluster=2 blocks=16 tpb=128 ept=2 op=0 intensity=2
+id=bitonic_c2 pattern=butterfly cluster=2 blocks=32 tpb=64 ept=4 op=1
+id=gather_c2 pattern=gather cluster=2 blocks=64 tpb=128 ept=2 deg=6 p_local=40 p_near=40 near_w=2
+id=scan_c2 pattern=scan cluster=2 blocks=256 tpb=128 ept=4 intensity=2
+id=indep_c4 pattern=indep cluster=4 blocks=64 tpb=128 ept=2 syncs=2 access=1 intensity=4
+id=stencil_s0_c4 pattern=stencil cluster=4 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=0 intensity=2
+id=stencil_min_s0_c4 pattern=stencil cluster=4 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=0
+id=tile_s0_c4 pattern=tile cluster=4 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=0 base_impl=0
+id=stencil_s1_c4 pattern=stencil cluster=4 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=1 intensity=2
+id=stencil_min_s1_c4 pattern=stencil cluster=4 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=1
+id=tile_s1_c4 pattern=tile cluster=4 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=1 base_impl=1
+id=tile_odd_c4 pattern=tile cluster=4 tpb=64 ept=1 bn=64 bk=8 gx=16 gy=2 kdim=200
+id=hist_c4 pattern=hist cluster=4 blocks=32 tpb=256 n=200000 bins=1000 skew=30 intensity=2
+id=hist_glob_c4 pattern=hist cluster=4 blocks=32 tpb=256 n=100000 bins=50000 base_impl=0
+id=rmw_add_c4 pattern=rmw cluster=4 blocks=8 tpb=256 table=1000 tx=20000 rmw_op=0 skew=20
+id=rmw_cas_c4 pattern=rmw cluster=4 blocks=4 tpb=256 table=777 tx=20000 rmw_op=1
+id=butterfly_c4 pattern=butterfly cluster=4 blocks=16 tpb=128 ept=2 op=0 intensity=2
+id=bitonic_c4 pattern=butterfly cluster=4 blocks=32 tpb=64 ept=4 op=1
+id=gather_c4 pattern=gather cluster=4 blocks=64 tpb=128 ept=2 deg=6 p_local=40 p_near=40 near_w=2
+id=scan_c4 pattern=scan cluster=4 blocks=256 tpb=128 ept=4 intensity=2
+id=indep_c8 pattern=indep cluster=8 blocks=64 tpb=128 ept=2 syncs=2 access=2 intensity=4
+id=stencil_s0_c8 pattern=stencil cluster=8 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=0 intensity=2
+id=stencil_min_s0_c8 pattern=stencil cluster=8 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=0
+id=tile_s0_c8 pattern=tile cluster=8 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=0 base_impl=0
+id=stencil_s1_c8 pattern=stencil cluster=8 blocks=32 tpb=128 tile=128 radius=2 steps=4 epochs=3 depth=4 op=0 style=1 intensity=2
+id=stencil_min_s1_c8 pattern=stencil cluster=8 blocks=16 tpb=64 tile=64 radius=1 steps=8 epochs=4 depth=1 op=1 style=1
+id=tile_s1_c8 pattern=tile cluster=8 tpb=128 ept=4 bn=32 bk=16 gx=16 gy=4 kdim=256 style=1 base_impl=1
+id=tile_odd_c8 pattern=tile cluster=8 tpb=64 ept=1 bn=64 bk=8 gx=16 gy=2 kdim=200
+id=hist_c8 pattern=hist cluster=8 blocks=32 tpb=256 n=200000 bins=1000 skew=30 intensity=2
+id=hist_glob_c8 pattern=hist cluster=8 blocks=32 tpb=256 n=100000 bins=50000 base_impl=0
+id=rmw_add_c8 pattern=rmw cluster=8 blocks=16 tpb=256 table=1000 tx=20000 rmw_op=0 skew=20
+id=rmw_cas_c8 pattern=rmw cluster=8 blocks=8 tpb=256 table=777 tx=20000 rmw_op=1
+id=butterfly_c8 pattern=butterfly cluster=8 blocks=16 tpb=128 ept=2 op=0 intensity=2
+id=bitonic_c8 pattern=butterfly cluster=8 blocks=32 tpb=64 ept=4 op=1
+id=gather_c8 pattern=gather cluster=8 blocks=64 tpb=128 ept=2 deg=6 p_local=40 p_near=40 near_w=2
+id=scan_c8 pattern=scan cluster=8 blocks=256 tpb=128 ept=4 intensity=2

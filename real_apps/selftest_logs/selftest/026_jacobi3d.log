@@ -1,0 +1,13 @@
+app: jacobi3d - 3-D Jacobi 7-point relaxation, 2.5-D streaming blocks
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=20 ny=30 nz=7 iters=3 bx=32 by=2 zchunk=3 cluster=2 cshape=2 reps=1 warmup=0 check=2 run=0 seed=1
+
+baseline_non_dsm_kernel  grid 1x15x3  block 32x2x1  smem 544 B
+    3 launches  blocks/SM 16  time 0.0199 ms (min 0.0199 ms)
+    check vs CPU reference: ✓ OK (4200 values, max abs diff 0)
+dsm_implemented_kernel   grid 1x16x3  block 32x2x1  cluster 1x2x1  smem 1088 B
+    3 launches  max active clusters 70  time 0.0187 ms (min 0.0187 ms)
+    check vs CPU reference: ✓ OK (4200 values, max abs diff 0)
+    check vs baseline:      ✓ OK (4200 values, max abs diff 0)
+speedup (baseline time / DSM time): 1.0668
+RESULT app=jacobi3d status=OK base_ms=0.01994 dsm_ms=0.01869 speedup=1.06678 base_launches=3 dsm_launches=3 base_smem=544 dsm_smem=1088 cluster_dims=1x2x1 max_active_clusters=70 base_blocks_per_sm=16 nx=20 ny=30 nz=7 iters=3 bx=32 by=2 zchunk=3 cluster=2 cshape=2 reps=1 warmup=0 check=2 run=0 seed=1

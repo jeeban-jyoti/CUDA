@@ -1,0 +1,207 @@
+dataset,id,group,cluster_size,base_status,dsm_status,reason
+real,P00001,jacobi2d,1,OK,OK,cluster size 1
+real,P00005,jacobi2d,1,OK,OK,cluster size 1
+real,P00009,jacobi2d,1,OK,OK,cluster size 1
+real,P00013,jacobi2d,1,OK,OK,cluster size 1
+real,P00017,jacobi2d,1,OK,OK,cluster size 1
+real,P00021,jacobi2d,1,OK,OK,cluster size 1
+real,P00025,jacobi3d,1,OK,OK,cluster size 1
+real,P00029,jacobi3d,1,OK,OK,cluster size 1
+real,P00033,jacobi3d,1,OK,OK,cluster size 1
+real,P00037,jacobi3d,1,OK,OK,cluster size 1
+real,P00041,jacobi3d,1,OK,OK,cluster size 1
+real,P00045,jacobi3d,1,OK,OK,cluster size 1
+real,P00049,wave_fd,1,OK,OK,cluster size 1
+real,P00053,wave_fd,1,OK,OK,cluster size 1
+real,P00057,wave_fd,1,OK,OK,cluster size 1
+real,P00061,wave_fd,1,OK,OK,cluster size 1
+real,P00065,wave_fd,1,OK,OK,cluster size 1
+real,P00069,wave_fd,1,OK,OK,cluster size 1
+real,P00073,game_of_life,1,OK,OK,cluster size 1
+real,P00077,game_of_life,1,OK,OK,cluster size 1
+real,P00081,game_of_life,1,OK,OK,cluster size 1
+real,P00085,game_of_life,1,OK,OK,cluster size 1
+real,P00089,game_of_life,1,OK,OK,cluster size 1
+real,P00093,game_of_life,1,OK,OK,cluster size 1
+real,P00097,hotspot,1,OK,OK,cluster size 1
+real,P00101,hotspot,1,OK,OK,cluster size 1
+real,P00105,hotspot,1,OK,WRONG,dsm_status=WRONG
+real,P00106,hotspot,2,OK,WRONG,dsm_status=WRONG
+real,P00107,hotspot,4,OK,WRONG,dsm_status=WRONG
+real,P00108,hotspot,8,OK,WRONG,dsm_status=WRONG
+real,P00109,hotspot,1,OK,WRONG,dsm_status=WRONG
+real,P00110,hotspot,2,OK,WRONG,dsm_status=WRONG
+real,P00111,hotspot,4,OK,WRONG,dsm_status=WRONG
+real,P00112,hotspot,8,OK,WRONG,dsm_status=WRONG
+real,P00113,hotspot,1,OK,WRONG,dsm_status=WRONG
+real,P00114,hotspot,2,OK,WRONG,dsm_status=WRONG
+real,P00115,hotspot,4,OK,WRONG,dsm_status=WRONG
+real,P00116,hotspot,8,OK,WRONG,dsm_status=WRONG
+real,P00117,hotspot,1,OK,WRONG,dsm_status=WRONG
+real,P00118,hotspot,2,OK,WRONG,dsm_status=WRONG
+real,P00119,hotspot,4,OK,WRONG,dsm_status=WRONG
+real,P00120,hotspot,8,OK,WRONG,dsm_status=WRONG
+real,P00121,srad,1,OK,OK,cluster size 1
+real,P00125,srad,1,OK,OK,cluster size 1
+real,P00129,srad,1,OK,OK,cluster size 1
+real,P00133,srad,1,OK,OK,cluster size 1
+real,P00137,srad,1,OK,OK,cluster size 1
+real,P00141,srad,1,OK,OK,cluster size 1
+real,P00145,lbm_d2q9,1,OK,OK,cluster size 1
+real,P00149,lbm_d2q9,1,OK,OK,cluster size 1
+real,P00153,lbm_d2q9,1,OK,OK,cluster size 1
+real,P00157,lbm_d2q9,1,OK,OK,cluster size 1
+real,P00161,lbm_d2q9,1,OK,OK,cluster size 1
+real,P00165,lbm_d2q9,1,OK,OK,cluster size 1
+real,P00169,shallow_water,1,OK,OK,cluster size 1
+real,P00173,shallow_water,1,OK,OK,cluster size 1
+real,P00177,shallow_water,1,OK,OK,cluster size 1
+real,P00181,shallow_water,1,OK,OK,cluster size 1
+real,P00185,shallow_water,1,OK,OK,cluster size 1
+real,P00189,shallow_water,1,OK,OK,cluster size 1
+real,P00193,gaussian_blur,1,OK,OK,cluster size 1
+real,P00197,gaussian_blur,1,OK,OK,cluster size 1
+real,P00201,gaussian_blur,1,OK,OK,cluster size 1
+real,P00205,gaussian_blur,1,OK,OK,cluster size 1
+real,P00209,gaussian_blur,1,OK,OK,cluster size 1
+real,P00213,gaussian_blur,1,OK,OK,cluster size 1
+real,P00217,box_blur,1,OK,OK,cluster size 1
+real,P00221,box_blur,1,OK,OK,cluster size 1
+real,P00225,box_blur,1,OK,OK,cluster size 1
+real,P00229,box_blur,1,OK,OK,cluster size 1
+real,P00233,box_blur,1,OK,OK,cluster size 1
+real,P00237,box_blur,1,OK,OK,cluster size 1
+real,P00241,sobel,1,OK,OK,cluster size 1
+real,P00245,sobel,1,OK,OK,cluster size 1
+real,P00249,sobel,1,OK,OK,cluster size 1
+real,P00253,sobel,1,OK,OK,cluster size 1
+real,P00257,sobel,1,OK,OK,cluster size 1
+real,P00261,sobel,1,OK,OK,cluster size 1
+real,P00265,laplacian,1,OK,OK,cluster size 1
+real,P00269,laplacian,1,OK,OK,cluster size 1
+real,P00273,laplacian,1,OK,OK,cluster size 1
+real,P00277,laplacian,1,OK,OK,cluster size 1
+real,P00281,laplacian,1,OK,OK,cluster size 1
+real,P00285,laplacian,1,OK,OK,cluster size 1
+real,P00289,conv2d,1,OK,OK,cluster size 1
+real,P00293,conv2d,1,OK,OK,cluster size 1
+real,P00297,conv2d,1,OK,OK,cluster size 1
+real,P00301,conv2d,1,OK,OK,cluster size 1
+real,P00305,conv2d,1,OK,OK,cluster size 1
+real,P00309,conv2d,1,OK,OK,cluster size 1
+real,P00313,separable_conv,1,OK,OK,cluster size 1
+real,P00317,separable_conv,1,OK,OK,cluster size 1
+real,P00321,separable_conv,1,OK,OK,cluster size 1
+real,P00325,separable_conv,1,OK,OK,cluster size 1
+real,P00329,separable_conv,1,OK,OK,cluster size 1
+real,P00333,separable_conv,1,OK,OK,cluster size 1
+real,P00337,transpose,1,OK,OK,cluster size 1
+real,P00341,transpose,1,OK,OK,cluster size 1
+real,P00345,transpose,1,OK,OK,cluster size 1
+real,P00349,transpose,1,OK,OK,cluster size 1
+real,P00353,transpose,1,OK,OK,cluster size 1
+real,P00357,transpose,1,OK,OK,cluster size 1
+real,P00361,lu_decomp,1,OK,OK,cluster size 1
+real,P00365,lu_decomp,1,OK,OK,cluster size 1
+real,P00369,lu_decomp,1,OK,OK,cluster size 1
+real,P00373,lu_decomp,1,OK,OK,cluster size 1
+real,P00377,lu_decomp,1,OK,OK,cluster size 1
+real,P00381,lu_decomp,1,OK,OK,cluster size 1
+real,P00385,cholesky,1,OK,OK,cluster size 1
+real,P00389,cholesky,1,OK,OK,cluster size 1
+real,P00393,cholesky,1,OK,OK,cluster size 1
+real,P00397,cholesky,1,OK,OK,cluster size 1
+real,P00401,cholesky,1,OK,OK,cluster size 1
+real,P00405,cholesky,1,OK,OK,cluster size 1
+real,P00409,mm,1,OK,OK,cluster size 1
+real,P00413,mm,1,OK,OK,cluster size 1
+real,P00417,mm,1,OK,OK,cluster size 1
+real,P00421,mm,1,OK,OK,cluster size 1
+real,P00425,mm,1,OK,OK,cluster size 1
+real,P00429,mm,1,OK,OK,cluster size 1
+real,P00433,dot_product,1,OK,OK,cluster size 1
+real,P00437,dot_product,1,OK,OK,cluster size 1
+real,P00441,dot_product,1,OK,OK,cluster size 1
+real,P00445,dot_product,1,OK,OK,cluster size 1
+real,P00449,dot_product,1,OK,OK,cluster size 1
+real,P00453,dot_product,1,OK,OK,cluster size 1
+real,P00457,prefix_sum,1,OK,OK,cluster size 1
+real,P00461,prefix_sum,1,OK,OK,cluster size 1
+real,P00465,prefix_sum,1,OK,OK,cluster size 1
+real,P00469,prefix_sum,1,OK,OK,cluster size 1
+real,P00473,prefix_sum,1,OK,OK,cluster size 1
+real,P00477,prefix_sum,1,OK,OK,cluster size 1
+real,P00481,stats_reduce,1,OK,OK,cluster size 1
+real,P00485,stats_reduce,1,OK,OK,cluster size 1
+real,P00489,stats_reduce,1,OK,OK,cluster size 1
+real,P00493,stats_reduce,1,OK,OK,cluster size 1
+real,P00497,stats_reduce,1,OK,OK,cluster size 1
+real,P00501,stats_reduce,1,OK,OK,cluster size 1
+real,P00505,kmeans,1,OK,OK,cluster size 1
+real,P00509,kmeans,1,OK,OK,cluster size 1
+real,P00513,kmeans,1,OK,OK,cluster size 1
+real,P00517,kmeans,1,OK,OK,cluster size 1
+real,P00521,kmeans,1,OK,OK,cluster size 1
+real,P00525,kmeans,1,OK,OK,cluster size 1
+real,P00529,histogram,1,OK,OK,cluster size 1
+real,P00533,histogram,1,OK,OK,cluster size 1
+real,P00537,histogram,1,OK,OK,cluster size 1
+real,P00541,histogram,1,OK,OK,cluster size 1
+real,P00545,histogram,1,OK,OK,cluster size 1
+real,P00549,histogram,1,OK,OK,cluster size 1
+real,P00553,needleman_wunsch,1,OK,OK,cluster size 1
+real,P00557,needleman_wunsch,1,OK,OK,cluster size 1
+real,P00561,needleman_wunsch,1,OK,OK,cluster size 1
+real,P00565,needleman_wunsch,1,OK,OK,cluster size 1
+real,P00569,needleman_wunsch,1,OK,OK,cluster size 1
+real,P00573,needleman_wunsch,1,OK,OK,cluster size 1
+real,P00577,smith_waterman,1,OK,OK,cluster size 1
+real,P00581,smith_waterman,1,OK,OK,cluster size 1
+real,P00585,smith_waterman,1,OK,OK,cluster size 1
+real,P00589,smith_waterman,1,OK,OK,cluster size 1
+real,P00593,smith_waterman,1,OK,OK,cluster size 1
+real,P00597,smith_waterman,1,OK,OK,cluster size 1
+real,P00601,pathfinder,1,OK,OK,cluster size 1
+real,P00605,pathfinder,1,OK,OK,cluster size 1
+real,P00609,pathfinder,1,OK,OK,cluster size 1
+real,P00613,pathfinder,1,OK,OK,cluster size 1
+real,P00617,pathfinder,1,OK,OK,cluster size 1
+real,P00621,pathfinder,1,OK,OK,cluster size 1
+real,P00625,nbody,1,OK,OK,cluster size 1
+real,P00629,nbody,1,OK,OK,cluster size 1
+real,P00633,nbody,1,OK,OK,cluster size 1
+real,P00637,nbody,1,OK,OK,cluster size 1
+real,P00641,nbody,1,OK,OK,cluster size 1
+real,P00645,nbody,1,OK,OK,cluster size 1
+real,P00649,lavamd,1,OK,OK,cluster size 1
+real,P00653,lavamd,1,OK,OK,cluster size 1
+real,P00657,lavamd,1,OK,OK,cluster size 1
+real,P00661,lavamd,1,OK,OK,cluster size 1
+real,P00665,lavamd,1,OK,OK,cluster size 1
+real,P00669,lavamd,1,OK,OK,cluster size 1
+real,P00673,bfs,1,OK,OK,cluster size 1
+real,P00677,bfs,1,OK,OK,cluster size 1
+real,P00681,bfs,1,OK,OK,cluster size 1
+real,P00685,bfs,1,OK,OK,cluster size 1
+real,P00689,bfs,1,OK,OK,cluster size 1
+real,P00693,bfs,1,OK,OK,cluster size 1
+real,P00697,spmv,1,OK,OK,cluster size 1
+real,P00701,spmv,1,OK,OK,cluster size 1
+real,P00705,spmv,1,OK,OK,cluster size 1
+real,P00709,spmv,1,OK,OK,cluster size 1
+real,P00713,spmv,1,OK,OK,cluster size 1
+real,P00717,spmv,1,OK,OK,cluster size 1
+real,P00721,atm,1,OK,OK,cluster size 1
+real,P00725,atm,1,OK,OK,cluster size 1
+real,P00729,atm,1,OK,OK,cluster size 1
+real,P00733,atm,1,OK,OK,cluster size 1
+real,P00737,atm,1,OK,DSM_SKIPPED,dsm_status=DSM_SKIPPED
+real,P00738,atm,2,OK,DSM_SKIPPED,dsm_status=DSM_SKIPPED
+real,P00741,atm,1,OK,DSM_SKIPPED,dsm_status=DSM_SKIPPED
+real,P00742,atm,2,OK,DSM_SKIPPED,dsm_status=DSM_SKIPPED
+real,P00745,fft,1,OK,OK,cluster size 1
+real,P00749,fft,1,OK,OK,cluster size 1
+real,P00753,fft,1,OK,OK,cluster size 1
+real,P00757,fft,1,OK,OK,cluster size 1
+real,P00761,fft,1,NO_FIT,DSM_SKIPPED,dsm_status=DSM_SKIPPED
+real,P00765,fft,1,NO_FIT,DSM_SKIPPED,dsm_status=DSM_SKIPPED

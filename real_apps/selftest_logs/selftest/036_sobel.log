@@ -1,0 +1,14 @@
+app: sobel - Sobel gradient magnitude (3x3 or 5x5) of an 8-bit image
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=37 ny=29 ksize=5 tile_x=12 tile_y=10 bx=32 by=2 cluster=1 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1
+filter: radius 2, tile 12x10 (+halo 16x14), cluster 1x1 covers 12x10 pixels
+
+baseline_non_dsm_kernel  grid 4x3x1  block 32x2x1  smem 264 B
+    1 launches  blocks/SM 18  time 0.0142 ms (min 0.0142 ms)
+    check vs CPU reference: ✓ OK (1073 values, max abs diff 0)
+dsm_implemented_kernel   grid 4x3x1  block 32x2x1  cluster 1x1x1  smem 264 B
+    1 launches  max active clusters 140  time 0.0105 ms (min 0.0105 ms)
+    check vs CPU reference: ✓ OK (1073 values, max abs diff 0)
+    check vs baseline:      ✓ OK (1073 values, max abs diff 0)
+speedup (baseline time / DSM time): 1.3495
+RESULT app=sobel status=OK base_ms=0.01421 dsm_ms=0.01053 speedup=1.34954 base_launches=1 dsm_launches=1 base_smem=264 dsm_smem=264 cluster_dims=1x1x1 max_active_clusters=140 base_blocks_per_sm=18 nx=37 ny=29 ksize=5 tile_x=12 tile_y=10 bx=32 by=2 cluster=1 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1

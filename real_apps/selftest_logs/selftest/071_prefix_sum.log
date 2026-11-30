@@ -1,0 +1,11 @@
+app: prefix_sum - single-pass inclusive scan (decoupled look-back)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=100000 bx=128 ipt=16 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1
+scan: 100000 items, tile 2048 items, 49 tiles, 4 clusters of 16
+
+baseline_non_dsm_kernel  grid 49x1x1  block 128x1x1  smem 8704 B
+    1 launches  blocks/SM 9  time 0.0132 ms (min 0.0132 ms)
+    check vs CPU reference: ✓ OK (100000 values, max abs diff 0)
+dsm_implemented_kernel   grid 64x1x1  block 128x1x1  cluster 16x1x1  smem 8704 B
+    SKIPPED: a 16x1x1 cluster cannot be scheduled (max active clusters 0)
+RESULT app=prefix_sum status=DSM_SKIPPED base_ms=0.01325 dsm_ms=-1.00000 speedup=-1.00000 base_launches=1 dsm_launches=0 base_smem=8704 dsm_smem=8704 cluster_dims=16x1x1 max_active_clusters=0 base_blocks_per_sm=9 n=100000 bx=128 ipt=16 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1

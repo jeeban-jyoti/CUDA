@@ -1,0 +1,14 @@
+app: laplacian - high-order 2-D Laplacian operator (star stencil, radius 1..8)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=37 ny=29 radius=1 tile_x=12 tile_y=10 bx=32 by=2 cluster=2 cshape=2 reps=1 warmup=0 check=2 run=0 seed=1
+filter: radius 1, tile 12x10 (+halo 14x12), cluster 1x2 covers 12x20 pixels
+
+baseline_non_dsm_kernel  grid 4x3x1  block 32x2x1  smem 708 B
+    1 launches  blocks/SM 16  time 0.0124 ms (min 0.0124 ms)
+    check vs CPU reference: ✓ OK (1073 values, max abs diff 0)
+dsm_implemented_kernel   grid 4x4x1  block 32x2x1  cluster 1x2x1  smem 708 B
+    1 launches  max active clusters 70  time 0.0083 ms (min 0.0083 ms)
+    check vs CPU reference: ✓ OK (1073 values, max abs diff 0)
+    check vs baseline:      ✓ OK (1073 values, max abs diff 0)
+speedup (baseline time / DSM time): 1.4962
+RESULT app=laplacian status=OK base_ms=0.01245 dsm_ms=0.00832 speedup=1.49615 base_launches=1 dsm_launches=1 base_smem=708 dsm_smem=708 cluster_dims=1x2x1 max_active_clusters=70 base_blocks_per_sm=16 nx=37 ny=29 radius=1 tile_x=12 tile_y=10 bx=32 by=2 cluster=2 cshape=2 reps=1 warmup=0 check=2 run=0 seed=1

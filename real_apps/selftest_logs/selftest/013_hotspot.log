@@ -1,0 +1,11 @@
+app: hotspot - Rodinia HotSpot thermal simulation (pyramid temporal blocking)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=64 ny=64 iters=4 steps=1 tile_x=16 tile_y=16 bx=32 by=2 cluster=16 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1
+stencil: radius 1, 1 steps per launch (ghost zone 1), 4 launches; cluster 4x4 covers 64x64 cells
+
+baseline_non_dsm_kernel  grid 4x4x1  block 32x2x1  smem 3888 B
+    4 launches  blocks/SM 20  time 0.0444 ms (min 0.0444 ms)
+    check vs CPU reference: ✓ OK (4096 values, max abs diff 3.05e-05)
+dsm_implemented_kernel   grid 4x4x1  block 32x2x1  cluster 4x4x1  smem 4332 B
+    SKIPPED: a 4x4x1 cluster cannot be scheduled (max active clusters 0)
+RESULT app=hotspot status=DSM_SKIPPED base_ms=0.04435 dsm_ms=-1.00000 speedup=-1.00000 base_launches=4 dsm_launches=0 base_smem=3888 dsm_smem=4332 cluster_dims=4x4x1 max_active_clusters=0 base_blocks_per_sm=20 nx=64 ny=64 iters=4 steps=1 tile_x=16 tile_y=16 bx=32 by=2 cluster=16 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1

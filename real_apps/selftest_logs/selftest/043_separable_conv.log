@@ -1,0 +1,13 @@
+app: separable_conv - separable 2-D convolution, fused row+column passes
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=70 ny=90 radius=5 tile_x=16 tile_y=8 bx=16 by=4 cluster=4 reps=1 warmup=0 check=2 run=0 seed=1
+
+baseline_non_dsm_kernel  grid 5x12x1  block 16x4x1  smem 3024 B
+    1 launches  blocks/SM 20  time 0.0131 ms (min 0.0131 ms)
+    check vs CPU reference: ✓ OK (6300 values, max abs diff 1.19e-07)
+dsm_implemented_kernel   grid 5x12x1  block 16x4x1  cluster 1x4x1  smem 3024 B
+    1 launches  max active clusters 35  time 0.0085 ms (min 0.0085 ms)
+    check vs CPU reference: ✓ OK (6300 values, max abs diff 1.19e-07)
+    check vs baseline:      ✓ OK (6300 values, max abs diff 0)
+speedup (baseline time / DSM time): 1.5472
+RESULT app=separable_conv status=OK base_ms=0.01312 dsm_ms=0.00848 speedup=1.54717 base_launches=1 dsm_launches=1 base_smem=3024 dsm_smem=3024 cluster_dims=1x4x1 max_active_clusters=35 base_blocks_per_sm=20 nx=70 ny=90 radius=5 tile_x=16 tile_y=8 bx=16 by=4 cluster=4 reps=1 warmup=0 check=2 run=0 seed=1

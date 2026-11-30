@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+lavamd,lavamd,baseline_non_dsm_kernel,boxes=12,2,lavamd_base_s1a1_c1,role=base point=s1a1 cluster=1 boxes=12 ppb=50,0.31068800,1.02281600,3.2921,
+lavamd,lavamd,baseline_non_dsm_kernel,boxes=16,2,lavamd_base_s2a1_c1,role=base point=s2a1 cluster=1 boxes=16 ppb=50,0.71814400,2.40835200,3.3536,
+lavamd,lavamd,baseline_non_dsm_kernel,boxes=8,2,lavamd_base_s0a1_c1,role=base point=s0a1 cluster=1 boxes=8 ppb=50,0.11577600,0.35120000,3.0334,
+lavamd,lavamd,dsm_implemented_kernel,boxes=12,8,lavamd_dsm_s1a1_c1,role=dsm point=s1a1 cluster=1 boxes=12 ppb=50 cshape=3,0.75603200,1.77782400,2.3515,
+lavamd,lavamd,dsm_implemented_kernel,boxes=16,8,lavamd_dsm_s2a1_c1,role=dsm point=s2a1 cluster=1 boxes=16 ppb=50 cshape=3,1.84595200,3.98492800,2.1587,
+lavamd,lavamd,dsm_implemented_kernel,boxes=8,8,lavamd_dsm_s0a1_c1,role=dsm point=s0a1 cluster=1 boxes=8 ppb=50 cshape=3,0.22428800,0.53203200,2.3721,

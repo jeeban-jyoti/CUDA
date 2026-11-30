@@ -1,0 +1,13 @@
+app: cholesky - blocked Cholesky factorisation (POTRF/TRSM/SYRK tiles)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=96 tile=16 by=4 cluster=4 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1
+
+baseline_non_dsm_kernel  grid 5x5x1  block 16x4x1  smem 2176 B
+    16 launches  blocks/SM 16  time 0.1381 ms (min 0.1381 ms)
+    check vs CPU reference: ✓ OK (9216 values, max abs diff 3e-05) [L*L^T vs A, sampled]
+dsm_implemented_kernel   grid 6x6x1  block 16x4x1  cluster 2x2x1  smem 2176 B
+    16 launches  max active clusters 35  time 0.1385 ms (min 0.1385 ms)
+    check vs CPU reference: ✓ OK (9216 values, max abs diff 3e-05) [L*L^T vs A, sampled]
+    check vs baseline:      ✓ OK (9216 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.9970
+RESULT app=cholesky status=OK base_ms=0.13808 dsm_ms=0.13850 speedup=0.99700 base_launches=16 dsm_launches=16 base_smem=2176 dsm_smem=2176 cluster_dims=2x2x1 max_active_clusters=35 base_blocks_per_sm=16 n=96 tile=16 by=4 cluster=4 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1

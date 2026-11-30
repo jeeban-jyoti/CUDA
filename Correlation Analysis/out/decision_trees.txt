@@ -1,0 +1,155 @@
+{'rule': 'tree depth 1', 'feats': 'all', 'threshold': 1.0, 'features': 90, 'AUC': 0.8670527670527671, 'bal_acc': 0.4477477477477477, 'TN': np.int64(497), 'FP': np.int64(58), 'FN': np.int64(7), 'TP': np.int64(0)}
+{'rule': 'tree depth 1', 'feats': 'top8+cluster', 'threshold': 1.0, 'features': 9, 'AUC': 0.023809523809523798, 'bal_acc': 0.37567567567567567, 'TN': np.int64(417), 'FP': np.int64(138), 'FN': np.int64(7), 'TP': np.int64(0)}
+{'rule': 'tree depth 2', 'feats': 'all', 'threshold': 1.0, 'features': 90, 'AUC': 0.8346203346203346, 'bal_acc': 0.46216216216216216, 'TN': np.int64(513), 'FP': np.int64(42), 'FN': np.int64(7), 'TP': np.int64(0)}
+{'rule': 'tree depth 2', 'feats': 'top8+cluster', 'threshold': 1.0, 'features': 9, 'AUC': 0.6763191763191763, 'bal_acc': 0.3864864864864865, 'TN': np.int64(429), 'FP': np.int64(126), 'FN': np.int64(7), 'TP': np.int64(0)}
+{'rule': 'tree depth 3', 'feats': 'all', 'threshold': 1.0, 'features': 90, 'AUC': 0.8148005148005147, 'bal_acc': 0.46396396396396394, 'TN': np.int64(515), 'FP': np.int64(40), 'FN': np.int64(7), 'TP': np.int64(0)}
+{'rule': 'tree depth 3', 'feats': 'top8+cluster', 'threshold': 1.0, 'features': 9, 'AUC': 0.701029601029601, 'bal_acc': 0.3945945945945946, 'TN': np.int64(438), 'FP': np.int64(117), 'FN': np.int64(7), 'TP': np.int64(0)}
+{'rule': 'tree depth 1', 'feats': 'all', 'threshold': 0.9, 'features': 90, 'AUC': 0.5557511954628015, 'bal_acc': 0.5760833302442822, 'TN': np.int64(452), 'FP': np.int64(57), 'FN': np.int64(39), 'TP': np.int64(14)}
+{'rule': 'tree depth 1', 'feats': 'top8+cluster', 'threshold': 0.9, 'features': 9, 'AUC': 0.3709270860362531, 'bal_acc': 0.6275901694035659, 'TN': np.int64(418), 'FP': np.int64(91), 'FN': np.int64(30), 'TP': np.int64(23)}
+{'rule': 'tree depth 2', 'feats': 'all', 'threshold': 0.9, 'features': 90, 'AUC': 0.6677169440634615, 'bal_acc': 0.5839418764132409, 'TN': np.int64(460), 'FP': np.int64(49), 'FN': np.int64(39), 'TP': np.int64(14)}
+{'rule': 'tree depth 2', 'feats': 'top8+cluster', 'threshold': 0.9, 'features': 9, 'AUC': 0.3753753197167958, 'bal_acc': 0.5971383029988508, 'TN': np.int64(387), 'FP': np.int64(122), 'FN': np.int64(30), 'TP': np.int64(23)}
+{'rule': 'tree depth 3', 'feats': 'all', 'threshold': 0.9, 'features': 90, 'AUC': 0.5978055380509323, 'bal_acc': 0.5291173963005523, 'TN': np.int64(433), 'FP': np.int64(76), 'FN': np.int64(42), 'TP': np.int64(11)}
+{'rule': 'tree depth 3', 'feats': 'top8+cluster', 'threshold': 0.9, 'features': 9, 'AUC': 0.522352374244727, 'bal_acc': 0.5253920005930979, 'TN': np.int64(410), 'FP': np.int64(99), 'FN': np.int64(40), 'TP': np.int64(13)}
+
+=== thr 1.0 depth 2 feats 90 (values are slog10 = log10(1+x)) ===
+|--- l1tex__throughput.avg.pct_of_peak_sustained_elapsed <= 1.164
+|   |--- derived__memory_l1_wavefronts_shared_excessive <= 0.628
+|   |   |--- weights: [326.247, 1105.157] class: 1
+|   |--- derived__memory_l1_wavefronts_shared_excessive >  0.628
+|   |   |--- weights: [230.701, 58.391] class: 0
+|--- l1tex__throughput.avg.pct_of_peak_sustained_elapsed >  1.164
+|   |--- lts__throughput.avg.pct_of_peak_sustained_elapsed <= 0.408
+|   |   |--- weights: [19.738, 36.147] class: 1
+|   |--- lts__throughput.avg.pct_of_peak_sustained_elapsed >  0.408
+|   |   |--- weights: [1578.312, 100.098] class: 0
+
+
+=== thr 1.0 depth 3 feats 90 (values are slog10 = log10(1+x)) ===
+|--- l1tex__throughput.avg.pct_of_peak_sustained_elapsed <= 1.164
+|   |--- derived__memory_l1_wavefronts_shared_excessive <= 0.628
+|   |   |--- l1tex__t_sector_pipe_lsu_mem_global_op_ld_hit_rate.pct <= 0.567
+|   |   |   |--- weights: [207.700, 1021.742] class: 1
+|   |   |--- l1tex__t_sector_pipe_lsu_mem_global_op_ld_hit_rate.pct >  0.567
+|   |   |   |--- weights: [118.547, 83.415] class: 0
+|   |--- derived__memory_l1_wavefronts_shared_excessive >  0.628
+|   |   |--- smsp__issue_active.avg.pct_of_peak_sustained_active <= 0.936
+|   |   |   |--- weights: [37.919, 44.488] class: 1
+|   |   |--- smsp__issue_active.avg.pct_of_peak_sustained_active >  0.936
+|   |   |   |--- weights: [192.782, 13.903] class: 0
+|--- l1tex__throughput.avg.pct_of_peak_sustained_elapsed >  1.164
+|   |--- lts__throughput.avg.pct_of_peak_sustained_elapsed <= 0.408
+|   |   |--- weights: [19.738, 36.147] class: 1
+|   |--- lts__throughput.avg.pct_of_peak_sustained_elapsed >  0.408
+|   |   |--- smsp__average_warps_issue_stalled_lg_throttle_per_issue_active.ratio <= 1.460
+|   |   |   |--- weights: [1544.724, 69.513] class: 0
+|   |   |--- smsp__average_warps_issue_stalled_lg_throttle_per_issue_active.ratio >  1.460
+|   |   |   |--- weights: [33.588, 30.586] class: 0
+
+
+=== thr 1.0 depth 2 feats 9 (values are slog10 = log10(1+x)) ===
+|--- lts__throughput.avg.pct_of_peak_sustained_elapsed <= 0.969
+|   |--- launch__registers_per_thread <= 1.709
+|   |   |--- weights: [455.269, 1014.885] class: 1
+|   |--- launch__registers_per_thread >  1.709
+|   |   |--- weights: [92.321, 0.000] class: 0
+|--- lts__throughput.avg.pct_of_peak_sustained_elapsed >  0.969
+|   |--- smsp__average_warp_latency_per_inst_issued.ratio <= 1.876
+|   |   |--- weights: [1373.268, 108.440] class: 0
+|   |--- smsp__average_warp_latency_per_inst_issued.ratio >  1.876
+|   |   |--- weights: [234.140, 176.468] class: 0
+
+
+=== thr 1.0 depth 3 feats 9 (values are slog10 = log10(1+x)) ===
+|--- lts__throughput.avg.pct_of_peak_sustained_elapsed <= 0.969
+|   |--- launch__registers_per_thread <= 1.709
+|   |   |--- smsp__inst_executed_op_shared_atom.sum <= 0.709
+|   |   |   |--- weights: [383.746, 1014.885] class: 1
+|   |   |--- smsp__inst_executed_op_shared_atom.sum >  0.709
+|   |   |   |--- weights: [71.522, 0.000] class: 0
+|   |--- launch__registers_per_thread >  1.709
+|   |   |--- weights: [92.321, 0.000] class: 0
+|--- lts__throughput.avg.pct_of_peak_sustained_elapsed >  0.969
+|   |--- smsp__average_warp_latency_per_inst_issued.ratio <= 1.876
+|   |   |--- lts__throughput.avg.pct_of_peak_sustained_elapsed <= 1.045
+|   |   |   |--- weights: [124.012, 50.049] class: 0
+|   |   |--- lts__throughput.avg.pct_of_peak_sustained_elapsed >  1.045
+|   |   |   |--- weights: [1249.257, 58.391] class: 0
+|   |--- smsp__average_warp_latency_per_inst_issued.ratio >  1.876
+|   |   |--- launch__registers_per_thread <= 1.592
+|   |   |   |--- weights: [162.334, 52.830] class: 0
+|   |   |--- launch__registers_per_thread >  1.592
+|   |   |   |--- weights: [71.805, 123.639] class: 1
+
+
+=== thr 0.9 depth 2 feats 90 (values are slog10 = log10(1+x)) ===
+|--- l1tex__throughput.avg.pct_of_peak_sustained_elapsed <= 1.162
+|   |--- smsp__inst_executed_op_shared_atom.sum <= 0.709
+|   |   |--- weights: [313.365, 990.956] class: 1
+|   |--- smsp__inst_executed_op_shared_atom.sum >  0.709
+|   |   |--- weights: [183.991, 7.365] class: 0
+|--- l1tex__throughput.avg.pct_of_peak_sustained_elapsed >  1.162
+|   |--- smsp__thread_inst_executed_per_inst_executed.ratio <= 1.518
+|   |   |--- weights: [1178.041, 141.013] class: 0
+|   |--- smsp__thread_inst_executed_per_inst_executed.ratio >  1.518
+|   |   |--- weights: [551.651, 404.501] class: 0
+
+
+=== thr 0.9 depth 3 feats 90 (values are slog10 = log10(1+x)) ===
+|--- l1tex__throughput.avg.pct_of_peak_sustained_elapsed <= 1.162
+|   |--- smsp__inst_executed_op_shared_atom.sum <= 0.709
+|   |   |--- derived__memory_l2_theoretical_sectors_global_excessive <= 2.810
+|   |   |   |--- weights: [131.886, 901.346] class: 1
+|   |   |--- derived__memory_l2_theoretical_sectors_global_excessive >  2.810
+|   |   |   |--- weights: [181.479, 89.610] class: 0
+|   |--- smsp__inst_executed_op_shared_atom.sum >  0.709
+|   |   |--- l1tex__m_l1tex2xbar_write_bytes.sum <= 6.783
+|   |   |   |--- weights: [169.226, 0.000] class: 0
+|   |   |--- l1tex__m_l1tex2xbar_write_bytes.sum >  6.783
+|   |   |   |--- weights: [14.765, 7.365] class: 0
+|--- l1tex__throughput.avg.pct_of_peak_sustained_elapsed >  1.162
+|   |--- smsp__thread_inst_executed_per_inst_executed.ratio <= 1.518
+|   |   |--- smsp__average_warps_issue_stalled_mio_throttle_per_issue_active.ratio <= 1.156
+|   |   |   |--- weights: [1146.174, 86.862] class: 0
+|   |   |--- smsp__average_warps_issue_stalled_mio_throttle_per_issue_active.ratio >  1.156
+|   |   |   |--- weights: [31.867, 54.151] class: 1
+|   |--- smsp__thread_inst_executed_per_inst_executed.ratio >  1.518
+|   |   |--- launch__occupancy_limit_registers <= 0.998
+|   |   |   |--- weights: [370.929, 392.225] class: 1
+|   |   |--- launch__occupancy_limit_registers >  0.998
+|   |   |   |--- weights: [180.721, 12.275] class: 0
+
+
+=== thr 0.9 depth 2 feats 9 (values are slog10 = log10(1+x)) ===
+|--- lts__throughput.avg.pct_of_peak_sustained_elapsed <= 0.823
+|   |--- smsp__inst_executed_op_shared_atom.sum <= 0.709
+|   |   |--- weights: [305.759, 805.389] class: 1
+|   |--- smsp__inst_executed_op_shared_atom.sum >  0.709
+|   |   |--- weights: [75.892, 0.000] class: 0
+|--- lts__throughput.avg.pct_of_peak_sustained_elapsed >  0.823
+|   |--- smsp__average_warp_latency_per_inst_issued.ratio <= 1.876
+|   |   |--- weights: [1639.334, 420.319] class: 0
+|   |--- smsp__average_warp_latency_per_inst_issued.ratio >  1.876
+|   |   |--- weights: [206.062, 318.128] class: 1
+
+
+=== thr 0.9 depth 3 feats 9 (values are slog10 = log10(1+x)) ===
+|--- lts__throughput.avg.pct_of_peak_sustained_elapsed <= 0.823
+|   |--- smsp__inst_executed_op_shared_atom.sum <= 0.709
+|   |   |--- sm__warps_active.avg.pct_of_peak_sustained_active <= 0.713
+|   |   |   |--- weights: [48.212, 24.551] class: 0
+|   |   |--- sm__warps_active.avg.pct_of_peak_sustained_active >  0.713
+|   |   |   |--- weights: [257.548, 780.838] class: 1
+|   |--- smsp__inst_executed_op_shared_atom.sum >  0.709
+|   |   |--- weights: [75.892, 0.000] class: 0
+|--- lts__throughput.avg.pct_of_peak_sustained_elapsed >  0.823
+|   |--- smsp__average_warp_latency_per_inst_issued.ratio <= 1.876
+|   |   |--- launch__registers_per_thread <= 1.618
+|   |   |   |--- weights: [1014.038, 389.128] class: 0
+|   |   |--- launch__registers_per_thread >  1.618
+|   |   |   |--- weights: [625.296, 31.191] class: 0
+|   |--- smsp__average_warp_latency_per_inst_issued.ratio >  1.876
+|   |   |--- launch__registers_per_thread <= 1.525
+|   |   |   |--- weights: [117.986, 25.778] class: 0
+|   |   |--- launch__registers_per_thread >  1.525
+|   |   |   |--- weights: [88.076, 292.350] class: 1
+

@@ -1,0 +1,14 @@
+app: gaussian_blur - separable Gaussian blur of an RGBA8 image
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=37 ny=29 radius=8 tile_x=12 tile_y=10 bx=32 by=2 cluster=2 cshape=2 reps=1 warmup=0 check=2 run=0 seed=1
+filter: radius 8, tile 12x10 (+halo 28x26), cluster 1x2 covers 12x20 pixels
+
+baseline_non_dsm_kernel  grid 4x3x1  block 32x2x1  smem 7904 B
+    1 launches  blocks/SM 11  time 0.0189 ms (min 0.0189 ms)
+    check vs CPU reference: ✓ OK (4292 values, max abs diff 0)
+dsm_implemented_kernel   grid 4x4x1  block 32x2x1  cluster 1x2x1  smem 7904 B
+    1 launches  max active clusters 70  time 0.0190 ms (min 0.0190 ms)
+    check vs CPU reference: ✓ OK (4292 values, max abs diff 0)
+    check vs baseline:      ✓ OK (4292 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.9933
+RESULT app=gaussian_blur status=OK base_ms=0.01888 dsm_ms=0.01901 speedup=0.99327 base_launches=1 dsm_launches=1 base_smem=7904 dsm_smem=7904 cluster_dims=1x2x1 max_active_clusters=70 base_blocks_per_sm=11 nx=37 ny=29 radius=8 tile_x=12 tile_y=10 bx=32 by=2 cluster=2 cshape=2 reps=1 warmup=0 check=2 run=0 seed=1

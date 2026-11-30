@@ -1,0 +1,145 @@
+# app  key=value ...   (see tools/emu_test.py; "!3" = must be DSM_SKIPPED)
+jacobi2d nx=100 ny=70 iters=7 steps=3 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+jacobi2d nx=64 ny=64 iters=5 steps=1 tile_x=16 tile_y=16 bx=32 by=2 cluster=2 cshape=2
+jacobi2d nx=50 ny=45 iters=9 steps=4 tile_x=8 tile_y=8 bx=32 by=1 cluster=8 cshape=1
+jacobi2d nx=50 ny=45 iters=9 steps=9 tile_x=12 tile_y=10 bx=32 by=1 cluster=1
+jacobi2d nx=90 ny=40 iters=6 steps=2 tile_x=10 tile_y=10 bx=32 by=2 cluster=16
+wave_fd nx=90 ny=70 iters=6 steps=2 radius=4 tile_x=16 tile_y=16 bx=16 by=4 cluster=4
+wave_fd nx=64 ny=40 iters=5 steps=3 radius=2 tile_x=8 tile_y=8 bx=32 by=1 cluster=8 cshape=1
+wave_fd nx=50 ny=50 iters=4 steps=1 radius=1 tile_x=12 tile_y=10 bx=32 by=2 cluster=2 cshape=2
+game_of_life nx=100 ny=60 iters=9 steps=4 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+game_of_life nx=64 ny=64 iters=7 steps=7 tile_x=16 tile_y=16 bx=32 by=2 cluster=8
+game_of_life nx=45 ny=37 iters=5 steps=2 tile_x=8 tile_y=8 bx=32 by=1 cluster=2 cshape=2
+hotspot nx=100 ny=70 iters=7 steps=3 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+hotspot nx=64 ny=64 iters=4 steps=1 tile_x=16 tile_y=16 bx=32 by=2 cluster=16
+hotspot nx=33 ny=47 iters=6 steps=6 tile_x=8 tile_y=8 bx=32 by=1 cluster=2 cshape=1
+lbm_d2q9 nx=64 ny=48 iters=5 steps=2 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+lbm_d2q9 nx=40 ny=33 iters=4 steps=4 tile_x=8 tile_y=8 bx=32 by=1 cluster=8 cshape=1
+lbm_d2q9 nx=50 ny=50 iters=3 steps=1 tile_x=10 tile_y=12 bx=32 by=2 cluster=2 cshape=2
+shallow_water nx=80 ny=60 iters=8 steps=3 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+shallow_water nx=64 ny=64 iters=4 steps=4 tile_x=16 tile_y=16 bx=32 by=2 cluster=16
+shallow_water nx=37 ny=45 iters=5 steps=2 tile_x=8 tile_y=8 bx=32 by=1 cluster=2 cshape=1
+srad nx=80 ny=60 iters=3 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+srad nx=64 ny=64 iters=2 tile_x=16 tile_y=16 bx=32 by=2 cluster=8 cshape=1
+srad nx=37 ny=45 iters=4 tile_x=8 tile_y=8 bx=32 by=1 cluster=2 cshape=2
+jacobi3d nx=40 ny=20 nz=12 iters=3 bx=16 by=4 zchunk=5 cluster=4
+jacobi3d nx=33 ny=17 nz=9 iters=2 bx=8 by=4 zchunk=9 cluster=8 cshape=1
+jacobi3d nx=20 ny=30 nz=7 iters=3 bx=32 by=2 zchunk=3 cluster=2 cshape=2
+jacobi3d nx=20 ny=20 nz=6 iters=2 bx=8 by=4 zchunk=4 cluster=16
+gaussian_blur nx=70 ny=45 radius=5 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+gaussian_blur nx=50 ny=40 radius=2 tile_x=8 tile_y=8 bx=32 by=1 cluster=8 cshape=1
+gaussian_blur nx=37 ny=29 radius=8 tile_x=12 tile_y=10 bx=32 by=2 cluster=2 cshape=2
+box_blur nx=70 ny=45 radius=6 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+box_blur nx=64 ny=64 radius=12 tile_x=16 tile_y=16 bx=32 by=2 cluster=16
+box_blur nx=33 ny=41 radius=3 tile_x=8 tile_y=8 bx=32 by=1 cluster=2 cshape=1
+sobel nx=70 ny=45 ksize=3 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+sobel nx=50 ny=40 ksize=5 tile_x=8 tile_y=8 bx=32 by=1 cluster=8 cshape=2
+sobel nx=37 ny=29 ksize=5 tile_x=12 tile_y=10 bx=32 by=2 cluster=1
+laplacian nx=70 ny=45 radius=4 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+laplacian nx=50 ny=40 radius=8 tile_x=8 tile_y=8 bx=32 by=1 cluster=8 cshape=1
+laplacian nx=37 ny=29 radius=1 tile_x=12 tile_y=10 bx=32 by=2 cluster=2 cshape=2
+conv2d nx=70 ny=45 radius=3 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+conv2d nx=50 ny=40 radius=8 tile_x=8 tile_y=8 bx=32 by=1 cluster=8 cshape=1
+conv2d nx=37 ny=29 radius=1 tile_x=12 tile_y=10 bx=32 by=2 cluster=2 cshape=2
+separable_conv nx=70 ny=90 radius=5 tile_x=16 tile_y=8 bx=16 by=4 cluster=4
+separable_conv nx=50 ny=77 radius=12 tile_x=8 tile_y=4 bx=32 by=1 cluster=8
+separable_conv nx=37 ny=29 radius=2 tile_x=12 tile_y=10 bx=32 by=2 cluster=2
+separable_conv nx=40 ny=64 radius=3 tile_x=16 tile_y=4 bx=32 by=2 cluster=16
+separable_conv nx=40 ny=30 radius=3 tile_x=16 tile_y=4 bx=32 by=2 cluster=1
+transpose rows=100 cols=70 tile=16 by=4 cluster=4
+transpose rows=64 cols=130 tile=32 by=4 cluster=8
+transpose rows=33 cols=33 tile=8 by=4 cluster=2
+transpose rows=70 cols=50 tile=16 by=2 cluster=16
+transpose rows=40 cols=20 tile=16 by=2 cluster=1
+lu_decomp n=96 tile=16 by=4 cluster=4
+lu_decomp n=128 tile=32 by=4 cluster=8 cshape=1
+lu_decomp n=64 tile=16 by=2 cluster=2 cshape=2
+lu_decomp n=64 tile=16 by=2 cluster=16
+lu_decomp n=48 tile=16 by=4 cluster=1
+cholesky n=96 tile=16 by=4 cluster=4
+cholesky n=128 tile=32 by=4 cluster=8 cshape=1
+cholesky n=80 tile=16 by=2 cluster=2 cshape=2
+cholesky n=64 tile=16 by=2 cluster=16
+cholesky n=48 tile=16 by=4 cluster=1
+cholesky n=128 tile=64 by=4 cluster=4
+dot_product n=10000 batch=5 bx=64 cluster=4
+dot_product n=4099 batch=3 bx=32 cluster=2 split=6
+dot_product n=8192 batch=2 bx=128 cluster=16
+dot_product n=777 batch=4 bx=64 cluster=1 split=3
+dot_product n=2048 batch=3 bx=32 cluster=8 split=16
+prefix_sum n=50000 bx=64 ipt=8 cluster=4
+prefix_sum n=12345 bx=32 ipt=3 cluster=2
+prefix_sum n=100000 bx=128 ipt=16 cluster=16
+prefix_sum n=9999 bx=64 ipt=1 cluster=1
+prefix_sum n=70000 bx=32 ipt=5 cluster=8
+stats_reduce nseg=7 len=5000 bx=64 cluster=4
+stats_reduce nseg=3 len=1001 bx=32 cluster=2
+stats_reduce nseg=4 len=8192 bx=128 cluster=16
+stats_reduce nseg=5 len=333 bx=64 cluster=1
+stats_reduce nseg=2 len=4096 bx=32 cluster=8
+kmeans n=3000 d=5 k=7 iters=3 bx=64 grid=8 cluster=4
+kmeans n=2000 d=34 k=16 iters=2 bx=32 grid=6 cluster=2
+kmeans n=1500 d=3 k=20 iters=3 bx=64 grid=16 cluster=16
+kmeans n=1000 d=8 k=5 iters=4 bx=32 grid=3 cluster=1
+kmeans n=2500 d=4 k=9 iters=2 bx=32 cluster=8
+kmeans n=2000 d=100 k=160 iters=1 bx=64 grid=8 cluster=8
+needleman_wunsch n=256 tile=16 cluster=4
+needleman_wunsch n=320 tile=32 cluster=2
+needleman_wunsch n=208 tile=16 cluster=16
+needleman_wunsch n=192 tile=64 cluster=1
+needleman_wunsch n=272 tile=16 cluster=8 pen=4
+smith_waterman n=256 tile=16 cluster=4
+smith_waterman n=320 tile=32 cluster=2
+smith_waterman n=208 tile=16 cluster=16
+smith_waterman n=192 tile=64 cluster=1
+smith_waterman n=272 tile=16 cluster=8 open=5 ext=2
+nbody n=1000 iters=2 bx=64 tile=256 cluster=4
+nbody n=777 iters=3 bx=32 tile=64 cluster=2
+nbody n=2048 iters=1 bx=64 tile=512 cluster=16
+nbody n=500 iters=2 bx=128 tile=128 cluster=1
+nbody n=1500 iters=2 bx=32 tile=128 cluster=8
+lavamd boxes=4 ppb=20 bx=32 cluster=8 cshape=3
+lavamd boxes=5 ppb=33 bx=32 cluster=4 cshape=3
+lavamd boxes=3 ppb=10 bx=32 cluster=16 cshape=3
+lavamd boxes=4 ppb=40 bx=64 cluster=2 cshape=1
+lavamd boxes=3 ppb=70 bx=32 cluster=1
+lavamd boxes=5 ppb=16 bx=32 cluster=4 cshape=0
+bfs side=32 rewire=10000 vb=64 bx=32 cluster=4
+bfs side=64 rewire=0 vb=128 bx=64 cluster=2 src=2000
+bfs side=32 rewire=50000 vb=32 bx=32 cluster=16 src=517
+bfs side=16 rewire=0 vb=40 bx=32 cluster=1
+bfs side=64 rewire=2000 vb=96 bx=32 cluster=8 src=4095
+spmv n=5000 nnz=9 band=100 far=20000 rpb=128 bx=64 tpr=4 cluster=4
+spmv n=3000 nnz=17 band=300 far=0 rpb=100 bx=32 tpr=8 cluster=2
+spmv n=4096 nnz=5 band=50 rpb=64 bx=64 tpr=1 cluster=16 halo=20
+spmv n=2000 nnz=33 band=1000 rpb=300 bx=64 tpr=32 cluster=1
+spmv n=6000 nnz=8 band=64 far=100000 rpb=77 bx=32 tpr=2 cluster=8 halo=0
+mm m=256 n=256 k=64 tile=64 bk=16 cluster=4
+mm m=128 n=384 k=48 tile=128 bk=16 cluster=2 cshape=1
+mm m=320 n=192 k=32 tile=64 bk=8 cluster=8 cshape=2
+mm m=256 n=256 k=64 tile=64 bk=32 cluster=16
+mm m=192 n=128 k=40 tile=64 bk=8 cluster=1
+mm m=384 n=256 k=32 tile=128 bk=16 cluster=8
+atm accounts=64 branches=3 tx=2000 bx=64 cluster=4
+atm accounts=16 branches=2 tx=1500 bx=32 cluster=2 hot=50
+atm accounts=300 branches=2 tx=3000 bx=64 cluster=16 dist=0
+atm accounts=50 branches=4 tx=999 bx=32 cluster=1
+atm accounts=128 branches=2 tx=4000 bx=32 cluster=8 hot=90
+histogram n=50000 bins=256 bx=64 grid=8 cluster=4
+histogram n=33333 bins=1000 skew=20 bx=32 grid=6 cluster=2
+histogram n=40000 bins=5000 bx=64 grid=16 cluster=16
+histogram n=9999 bins=77 bx=32 grid=3 cluster=1 skew=5
+histogram n=30000 bins=40000 bx=32 cluster=8
+fft n=1024 batch=64 bx=256 cluster=2
+fft n=1024 batch=3 bx=64 cluster=4
+fft n=256 batch=5 bx=32 cluster=2
+fft n=4096 batch=2 bx=128 cluster=16
+fft n=512 batch=3 bx=64 cluster=1
+fft n=64 batch=4 bx=32 cluster=8
+fft n=32 batch=2 bx=32 cluster=16
+pathfinder cols=3000 rows=50 ph=5 bx=64 cluster=4
+pathfinder cols=777 rows=33 ph=10 bx=32 cluster=2
+pathfinder cols=5000 rows=20 ph=3 bx=64 cluster=16
+pathfinder cols=1000 rows=41 ph=7 bx=32 cluster=1
+pathfinder cols=2049 rows=60 ph=15 bx=32 cluster=8
+pathfinder cols=40 rows=30 ph=4 bx=32 cluster=4

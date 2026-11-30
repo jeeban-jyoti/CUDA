@@ -1,0 +1,15 @@
+app: bfs - BFS distances, region-local asynchronous relaxation (grid + shortcuts)
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: side=16 rewire=0 vb=40 bx=32 src=0 cluster=1 reps=1 warmup=0 check=2 run=0 seed=1
+bfs: 256 vertices, 960 edge entries (0 shortcuts), regions of 40 (baseline) / 40 (DSM) vertices
+bfs: 256 vertices reached, eccentricity of the source 30
+
+baseline_non_dsm_kernel  grid 7x1x1  block 32x1x1  smem 256 B
+    5 launches  blocks/SM 24  time 0.1854 ms (min 0.1854 ms)
+    check vs CPU reference: ✓ OK (256 values, max abs diff 0) [5 rounds]
+dsm_implemented_kernel   grid 7x1x1  block 32x1x1  cluster 1x1x1  smem 256 B
+    5 launches  max active clusters 140  time 0.2085 ms (min 0.2085 ms)
+    check vs CPU reference: ✓ OK (256 values, max abs diff 0) [5 rounds]
+    check vs baseline:      ✓ OK (256 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.8892
+RESULT app=bfs status=OK base_ms=0.18538 dsm_ms=0.20848 speedup=0.88918 base_launches=5 dsm_launches=5 base_smem=256 dsm_smem=256 cluster_dims=1x1x1 max_active_clusters=140 base_blocks_per_sm=24 side=16 rewire=0 vb=40 bx=32 src=0 cluster=1 reps=1 warmup=0 check=2 run=0 seed=1

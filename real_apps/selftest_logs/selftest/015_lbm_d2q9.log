@@ -1,0 +1,14 @@
+app: lbm_d2q9 - Lattice Boltzmann D2Q9 BGK, fused stream+collide, temporal blocking
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: nx=64 ny=48 iters=5 steps=2 tile_x=16 tile_y=8 bx=16 by=4 tau=600 cluster=4 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1
+stencil: radius 1, 2 steps per launch (ghost zone 2), 3 launches; cluster 2x2 covers 32x16 cells
+
+baseline_non_dsm_kernel  grid 4x6x1  block 16x4x1  smem 17280 B
+    3 launches  blocks/SM 5  time 0.0272 ms (min 0.0272 ms)
+    check vs CPU reference: ✓ OK (27648 values, max abs diff 2.38e-07)
+dsm_implemented_kernel   grid 4x6x1  block 16x4x1  cluster 2x2x1  smem 17280 B
+    3 launches  max active clusters 35  time 0.0333 ms (min 0.0333 ms)
+    check vs CPU reference: ✓ OK (27648 values, max abs diff 2.38e-07)
+    check vs baseline:      ✓ OK (27648 values, max abs diff 0)
+speedup (baseline time / DSM time): 0.8183
+RESULT app=lbm_d2q9 status=OK base_ms=0.02723 dsm_ms=0.03328 speedup=0.81827 base_launches=3 dsm_launches=3 base_smem=17280 dsm_smem=17280 cluster_dims=2x2x1 max_active_clusters=35 base_blocks_per_sm=5 nx=64 ny=48 iters=5 steps=2 tile_x=16 tile_y=8 bx=16 by=4 tau=600 cluster=4 cshape=0 reps=1 warmup=0 check=2 run=0 seed=1

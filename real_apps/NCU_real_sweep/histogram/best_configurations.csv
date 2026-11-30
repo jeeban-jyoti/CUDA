@@ -1,0 +1,7 @@
+app,variant,kernel_base,problem_size,configs_compared,best_tag,best_params,best_gpu_time_ms,worst_gpu_time_ms,best_vs_worst_speedup,gflops
+histogram,histogram,baseline_non_dsm_kernel,n=16777216,8,histogram_base_s1a0_c4,role=base point=s1a0 cluster=4 n=16777216 bins=4096,0.11411200,0.13136000,1.1511,
+histogram,histogram,baseline_non_dsm_kernel,n=4194304,8,histogram_base_s0a0_c2,role=base point=s0a0 cluster=2 n=4194304 bins=4096,0.03107200,0.03891200,1.2523,
+histogram,histogram,baseline_non_dsm_kernel,n=67108864,8,histogram_base_s2a0_c2,role=base point=s2a0 cluster=2 n=67108864 bins=4096,0.44214400,0.48617600,1.0996,
+histogram,histogram,dsm_implemented_kernel,n=16777216,8,histogram_dsm_s1a0_c1,role=dsm point=s1a0 cluster=1 n=16777216 bins=4096,0.11584000,3.45558400,29.8307,
+histogram,histogram,dsm_implemented_kernel,n=4194304,8,histogram_dsm_s0a0_c1,role=dsm point=s0a0 cluster=1 n=4194304 bins=4096,0.03244800,0.87033600,26.8225,
+histogram,histogram,dsm_implemented_kernel,n=67108864,8,histogram_dsm_s2a0_c1,role=dsm point=s2a0 cluster=1 n=67108864 bins=4096,0.44281600,13.83939200,31.2531,

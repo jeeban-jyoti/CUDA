@@ -1,0 +1,11 @@
+app: fft - batched complex FFT, n = cluster x per-block FFT size
+gpu: NVIDIA RTX PRO 4000 Blackwell (sm_120, 70 SMs, 101376 B opt-in shared memory per block)
+config: n=32 batch=2 bx=32 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1
+fft: 2 transforms of 32 points = 16 x 2-point sub-FFTs (152 B shared memory per block)
+
+baseline_non_dsm_kernel  grid 16x2x1  block 32x1x1  smem 152 B
+    2 launches  blocks/SM 24  time 0.0453 ms (min 0.0453 ms)
+    check vs CPU reference: ✓ OK (128 values, max abs diff 9.54e-07)
+dsm_implemented_kernel   grid 16x2x1  block 32x1x1  cluster 16x1x1  smem 152 B
+    SKIPPED: a 16x1x1 cluster cannot be scheduled (max active clusters 0)
+RESULT app=fft status=DSM_SKIPPED base_ms=0.04531 dsm_ms=-1.00000 speedup=-1.00000 base_launches=2 dsm_launches=0 base_smem=152 dsm_smem=152 cluster_dims=16x1x1 max_active_clusters=0 base_blocks_per_sm=24 n=32 batch=2 bx=32 cluster=16 reps=1 warmup=0 check=2 run=0 seed=1
